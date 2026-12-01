@@ -1,3 +1,101 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Endovascular Grafts (EVAR/TEVAR) — preview</title><meta name="robots" content="noindex">
-<style>body{font:15px/1.5 system-ui,sans-serif;background:#f5f7fa;color:#1d2433;margin:0}header{background:#111827;color:#fff;padding:14px 18px}main{padding:24px 18px;max-width:640px}a{color:#2563eb}</style></head>
-<body><header><b>Endovascular Grafts (EVAR/TEVAR)</b></header><main><p>This comparison guide is in preview and has not been released yet.</p><p><a href="preview/">Open the preview</a></p></main></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Endovascular Grafts (EVAR/TEVAR) — Comparison Guide</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827">
+<link rel="preload" href="data/core.json?v=5329714e" as="fetch" crossorigin>
+<style>:root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#8a93a3;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db}
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#111827;color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+header h1{font-size:18px;margin:0}header h1 a{color:#fff;text-decoration:none}.pass{font-size:11px;color:#9aa3b2;margin-right:auto}
+header nav.pg a{color:#cbd5e1;text-decoration:none;padding:7px 10px;border-radius:8px;background:#1f2937;white-space:nowrap}header nav.pg a.on{background:#2563eb;color:#fff}header nav.pg{display:flex;gap:6px;flex-wrap:wrap}
+#gd{position:relative}#gd summary{list-style:none;cursor:pointer;border-radius:8px;padding:7px 12px;background:#1f2937;color:#cbd5e1}#gd summary::-webkit-details-marker{display:none}#gd[open] summary{background:#2563eb;color:#fff}
+#gd ul{position:absolute;z-index:50;left:0;top:calc(100% + 4px);min-width:240px;max-width:calc(100vw - 24px);margin:0;padding:6px;list-style:none;background:#111827;border:1px solid #374151;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+#gd li{padding:8px 10px;border-radius:6px;line-height:1.3}#gd li a{color:#e5e7eb;text-decoration:none;display:block}#gd li a:hover{text-decoration:underline}
+#gd li.cur{background:#1e3a8a}#gd li.cur a{color:#fff;font-weight:600}#gd li.soon{color:#6b7280;cursor:default}#gd li.soon small{margin-left:6px;font-style:italic}
+@media(max-width:720px){#gd ul{left:0;right:auto;min-width:0;width:calc(100vw - 24px)}}
+select,input,button{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}label.tg{display:flex;gap:6px;align-items:center;cursor:pointer}
+.banner{background:#fef3c7;color:#78350f;padding:8px 18px;font-size:12.5px}
+main{padding:0 18px 40px}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;table-layout:fixed}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;word-wrap:break-word}
+.tw{overflow:auto;border-radius:10px;margin:8px 0}.tw table{table-layout:auto}.tw thead th{background:#eef1f6;font-size:12.5px}
+.note{font-size:12.5px;color:#5b6474}.lead{max-width:900px}.src-l{font-size:12px;color:#5b6474}.src-l a,.tw a{color:var(--acc);word-break:break-word}
+h2{font-size:16px;margin:24px 0 6px}h2 small{font-weight:400;color:var(--mut);font-size:12px}.toc{margin:8px 0 4px}.toc a{color:var(--acc)}
+@media(max-width:720px){.tw table,.tw tbody,.tw tr,.tw td{display:block;width:100%}.tw thead{display:none}.tw tr{border-bottom:2px solid var(--line)}.tw td{border:0;padding:4px 10px}.tw td:before{content:attr(data-v);display:block;font-size:11px;color:var(--mut)}}
+
+.bar{display:flex;flex-wrap:wrap;gap:10px;padding:12px 18px;align-items:flex-start}
+.pk{flex:1 1 180px;max-width:260px}.pk .vend{font-weight:700;font-size:13px;margin-bottom:4px;border-top:3px solid #475569;padding-top:4px}.pk select{width:100%}
+.pk[data-v="Medtronic"] .vend{border-top-color:#1d4ed8}.pk[data-v="Gore"] .vend{border-top-color:#7c3aed}.pk[data-v="Cook"] .vend{border-top-color:#b91c1c}.pk[data-v="Endologix"] .vend{border-top-color:#0f766e}.pk[data-v="Terumo Aortic"] .vend{border-top-color:#ea580c}.pk[data-v="Artivion"] .vend{border-top-color:#0ea5e9}
+.pk.hit{outline:3px solid var(--acc);outline-offset:2px;border-radius:8px}
+th.a{width:22%;color:#475569;font-weight:600}tbody.sec tr:nth-child(even) td,tbody.sec tr:nth-child(even) th{background:#fafbfd}tr.d td{background:var(--diff)!important}
+tr.sh th{background:#e8edf5;cursor:pointer;font-size:13px}tr.sh th:before{content:'▾ '}tbody.col tr:not(.sh){display:none}tbody.col tr.sh th:before{content:'▸ '}
+body.dif tr.same{display:none}.na{color:var(--mut)}
+.src{display:inline-block;margin-left:5px;width:16px;height:16px;border-radius:50%;background:#dbeafe;color:#1d4ed8;font-size:10px;text-align:center;line-height:16px;cursor:pointer;vertical-align:middle;border:0;padding:0}
+.pop{position:fixed;z-index:60;max-width:400px;background:#111827;color:#fff;padding:10px 12px;border-radius:8px;font-size:12px;box-shadow:0 8px 24px #0004}.pop a{color:#93c5fd;word-break:break-all}.pop div+div{margin-top:6px}
+.bdg{display:inline-block;font-size:10.5px;font-weight:700;border-radius:999px;padding:2px 8px;margin-top:4px;line-height:1.4}.b-ok{background:#dcfce7;color:#166534}.b-no{background:#fee2e2;color:#991b1b}.b-mid{background:#fef3c7;color:#92400e}
+thead th small{display:block;font-weight:400;color:var(--mut)}.empty{padding:40px;text-align:center;color:var(--mut)}
+body.dsk main{overflow:auto;max-height:calc(100vh - 40px);padding:0;margin:0 18px 40px;border-radius:10px}body.dsk table{min-width:900px}body.dsk th.a{width:210px;position:sticky;left:0;z-index:2;background:#fff}body.dsk thead th{position:sticky;top:0;z-index:3;background:#fff;box-shadow:0 1px 0 var(--line)}body.dsk thead th.a{z-index:4}body.dsk tr.sh th{position:sticky;left:0}
+@media(max-width:720px){body.stk table,body.stk thead,body.stk tbody,body.stk tr,body.stk td,body.stk th{display:block;width:100%!important}body.stk thead{display:none}body.stk tr.sh th{position:sticky;top:0}body.stk td:before{content:attr(data-v);display:block;font-size:11px;color:var(--mut)}body.cmp th,body.cmp td{padding:5px 6px;font-size:12px}body.cmp th.a{width:30%}body.cmp .bdg{font-size:9.5px;padding:1px 5px;border-radius:6px}.bar{padding:8px;gap:8px}.pk{flex:1 1 calc(50% - 8px);max-width:none}}
+#q{width:230px}.qw{position:relative}#qr{position:absolute;top:100%;right:0;z-index:50;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px #0003;width:min(440px,92vw);max-height:60vh;overflow:auto;margin-top:4px}#qr[hidden]{display:none}#qr .g{font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;padding:8px 12px 2px}#qr button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 12px;cursor:pointer;border-radius:0}#qr button:hover,#qr button.on{background:#eef3ff}#qr small{color:var(--mut)}#qr .no{padding:10px 12px;color:var(--mut)}
+@media(max-width:720px){.qw{flex:1 1 100%}#q{width:100%;font-size:16px}#qr{left:0;right:auto}}
+#xb{cursor:pointer}body.xm #xb{background:var(--acc);color:#fff;border-color:var(--acc)}body.xm #pk,body.xm #m{display:none}#xr{max-width:900px;margin:16px auto;padding:0 18px}#xr[hidden]{display:none}#xin{width:min(360px,100%);font-size:16px}.xc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0}.xc b{font-size:14px}.xc a{color:var(--acc)}
+</style></head><body class="cmp">
+<header><h1>Endovascular Grafts (EVAR/TEVAR)</h1><span class="pass">v1.0 · pass 02 · built 2026-12-01</span><details id="gd"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list"><li><a href="https://jeffmcd83.github.io/crm-compare/">Cardiac Rhythm Management</a></li><li><a href="https://jeffmcd83.github.io/coronary-compare/">Coronary Products and Accessories</a></li><li><a href="https://jeffmcd83.github.io/structural-compare/">Structural Heart (TAVI/TEER)</a></li><li><a href="https://jeffmcd83.github.io/ep-compare/">EP Ablation Catheter Comparison Guide</a></li><li class="cur"><a href="https://jeffmcd83.github.io/endovascular-compare/" aria-current="page">Endovascular Grafts (EVAR/TEVAR)</a></li></ul></details><nav class="pg"><a href="./" class="on" aria-current="page">Compare</a><a href="pieces.html">Pieces per case</a><a href="codes.html">Codes</a></nav>
+<span class="qw"><input id="q" type="search" placeholder="Search products, catalog #, PMA (e.g. ETBF, P100021)" aria-label="Search products" autocomplete="off"><div id="qr" hidden role="listbox"></div></span>
+<button id="xb" type="button" aria-pressed="false">Catalog # decoder</button><select id="cat" aria-label="Device category"></select>
+<label class="tg"><input type="checkbox" id="diff"> Differences only</label>
+<select id="vw" aria-label="View"><option value="cmp">Compact</option><option value="stk">Stacked</option><option value="dsk">Desktop</option></select></header>
+<div class="banner">Every value links to an official source (FDA PMA/SSED, AccessGUDID, manufacturer page or IFU). A blank cell means not verified. No pricing or contract terms. CE-mark details are not shown yet.</div>
+<section id="xr" hidden><h2>Catalog number cross-reference</h2><p class="note">Enter a catalog or model number. It is matched only against catalog-number prefixes verified in AccessGUDID or on the manufacturer's page, and the product family is shown with its source. Sizes are <b>not</b> decoded from catalog numbers.</p><input id="xin" type="search" placeholder="e.g. ETBF2316C124EE" aria-label="Catalog number" autocomplete="off"><div id="xo"></div></section>
+<div class="bar" id="pk"></div><main id="m"><div class="empty">Loading…</div></main>
+<script>
+const $=s=>document.querySelector(s);let D,sel={},V=[];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nz=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+function badge(s){if(!s)return'';const c=/^Not |Recalled/.test(s)?'b-no':/in commercial distribution per GUDID$/.test(s)?'b-ok':'b-mid';return `<span class="bdg ${c}">${esc(s)}</span>`}
+function sups(c){const L=[...new Set(D.rows.filter(r=>r.category===c).map(r=>r.supplier))];return L.sort((a,b)=>((D.suporder.indexOf(a)+1)||99)-((D.suporder.indexOf(b)+1)||99))}
+function prods(c,v){return D.rows.filter(r=>r.category===c&&r.supplier===v)}
+function setCat(ids){const c=$('#cat').value;V=sups(c);sel={};
+ V.forEach(v=>{const L=prods(c,v);const want=ids&&L.find(r=>ids.includes(r.id));sel[v]=want?want.id:(ids?'':(L.find(r=>/per GUDID$/.test(r.f.status||'')&&!/^Not|Recalled/.test(r.f.status))||L[0]).id)});
+ pickers();render()}
+function pickers(){const c=$('#cat').value;$('#pk').innerHTML=V.map((v,i)=>`<div class="pk" data-v="${esc(v)}"><div class="vend">${esc(v)}</div><select data-i="${i}" aria-label="${esc(v)} product"><option value="">— none —</option>${prods(c,v).map(r=>`<option value="${esc(r.id)}"${sel[v]===r.id?' selected':''}>${esc(r.model)}</option>`).join('')}</select></div>`).join('');
+ $('#pk').querySelectorAll('select').forEach(s=>s.onchange=()=>{sel[V[+s.dataset.i]]=s.value;render()})}
+function cols(){return V.map(v=>D.rows.find(r=>r.id===sel[v])).filter(Boolean)}
+function render(){const C=cols(),c=$('#cat').value;location.hash='c='+encodeURIComponent(c)+(C.length?'&m='+C.map(r=>r.id).join('~'):'');
+ if(!C.length){$('#m').innerHTML='<div class="empty">Pick at least one product above.</div>';return}
+ let h=`<table><thead><tr><th class="a">Attribute</th>${C.map(r=>`<th>${esc(r.model)}<small>${esc(r.supplier)}</small>${badge(r.f.status)}</th>`).join('')}</tr></thead>`;
+ D.sect.forEach(([t,fs],si)=>{const F=fs.filter(f=>C.some(r=>r.f[f]));if(!F.length)return;
+  h+=`<tbody class="sec" data-s="${si}"><tr class="sh"><th colspan="${C.length+1}">${esc(t)}</th></tr>`+F.map(f=>{const vals=C.map(r=>r.f[f]||'');const same=C.length>1&&vals.every(x=>x===vals[0]);
+   return `<tr class="${C.length>1&&!same?'d':'same'}"><th class="a">${esc(D.labels[f]||f)}</th>${C.map(r=>{const v=r.f[f],p=r._p[f];return `<td data-v="${esc(r.model)}">${v?esc(v)+(p?`<button class="src" type="button" data-p="${p.join(',')}" aria-label="Source">i</button>`:''):'<span class="na">—</span>'}</td>`}).join('')}</tr>`}).join('')+'</tbody>'});
+ $('#m').innerHTML=h+'</table>';
+ $('#m').querySelectorAll('tr.sh').forEach(t=>t.onclick=()=>t.parentNode.classList.toggle('col'))}
+let pop;document.addEventListener('click',e=>{const b=e.target.closest('.src');if(pop){pop.remove();pop=null}if(!b)return;e.stopPropagation();
+ pop=document.createElement('div');pop.className='pop';pop.innerHTML=b.dataset.p.split(',').map(i=>{const[t,u]=D.ps[+i];return `<div>${esc(t)}${u?`<br><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`:''}</div>`}).join('');
+ document.body.appendChild(pop);const r=b.getBoundingClientRect();pop.style.left=Math.max(8,Math.min(innerWidth-410,r.left-180))+'px';pop.style.top=(r.bottom+6+pop.offsetHeight>innerHeight?Math.max(8,r.top-6-pop.offsetHeight):r.bottom+6)+'px';pop.onclick=ev=>ev.stopPropagation()});
+function search(q){const n=nz(q);if(!n)return[];const hits=[];
+ D.rows.forEach(r=>{let sc=0;const pre=r.pre.map(nz);
+  if(nz(r.model)===n||r.pma.some(p=>nz(p)===n))sc=4;else if(pre.some(p=>p&&(n.startsWith(p)||p.startsWith(n))))sc=3;else if(nz(r.model).includes(n)||nz(r.brand).includes(n))sc=2;else if([r.supplier,r.f.device_type,r.f.procedure,r.category].some(a=>nz(a).includes(n))||r.pma.some(p=>nz(p).includes(n)))sc=1;
+  if(sc)hits.push([sc,r])});
+ hits.sort((a,b)=>b[0]-a[0]||D.cats.indexOf(a[1].category)-D.cats.indexOf(b[1].category));
+ const g=[];hits.forEach(([,r])=>{let x=g.find(y=>y[0]===r.category);if(!x)g.push(x=[r.category,[]]);x[1].push(r)});return g}
+function showQ(){const q=$('#q').value,g=search(q),R=$('#qr');if(!q.trim()){R.hidden=true;return}
+ R.innerHTML=g.length?g.map(([c,L])=>`<div class="g">${esc(c)}</div>`+L.map(r=>`<button type="button" role="option" data-m="${esc(r.id)}">${esc(r.model)} <small>${esc(r.supplier)}</small></button>`).join('')).join(''):'<div class="no">No matching products</div>';R.hidden=false}
+function pick(id){const r=D.rows.find(x=>x.id===id);$('#q').value='';$('#qr').hidden=true;toggleX(false);
+ if($('#cat').value!==r.category){$('#cat').value=r.category;setCat()}sel[r.supplier]=r.id;pickers();render();
+ const el=document.querySelector(`.pk[data-v="${CSS.escape(r.supplier)}"]`);if(el){el.classList.add('hit');setTimeout(()=>el.classList.remove('hit'),1500)}}
+function toggleX(on){document.body.classList.toggle('xm',on);$('#xr').hidden=!on;$('#xb').setAttribute('aria-pressed',on);if(on)$('#xin').focus()}
+function decode(){const n=nz($('#xin').value);if(!n){$('#xo').innerHTML='';return}
+ const M=[];D.rows.forEach(r=>r.pre.forEach(p=>{const k=nz(p);if(k&&n.startsWith(k))M.push([k.length,p,r])}));M.sort((a,b)=>b[0]-a[0]);
+ $('#xo').innerHTML=M.length?M.map(([,p,r])=>{const s=r._p.catalog_prefixes||[];return `<div class="xc"><b>${esc(r.model)}</b> · ${esc(r.supplier)} · ${esc(r.category)}<br>Matched verified prefix <code>${esc(p)}</code> ${badge(r.f.status)}<div class="note">${s.map(i=>{const[t,u]=D.ps[i];return `Source: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`}).join('<br>')}</div><button type="button" data-m="${esc(r.id)}">Show in comparison</button></div>`}).join(''):'<div class="xc">No verified catalog prefix matches. Not every product has verified prefixes yet.</div>';
+ $('#xo').querySelectorAll('button[data-m]').forEach(b=>b.onclick=()=>pick(b.dataset.m))}
+fetch('data/core.json?v=5329714e').then(r=>r.json()).then(d=>{D=d;document.querySelector('.pass').textContent='v1.0 · pass '+d.pass+' · built '+d.built;
+ const cats=d.cats.filter(c=>d.rows.some(r=>r.category===c));$('#cat').innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join('');
+ const h=new URLSearchParams(location.hash.slice(1));if(h.get('c')&&cats.includes(h.get('c')))$('#cat').value=h.get('c');
+ $('#cat').onchange=()=>setCat();$('#diff').onchange=e=>document.body.classList.toggle('dif',e.target.checked);
+ $('#vw').onchange=e=>{document.body.classList.remove('cmp','stk','dsk');document.body.classList.add(e.target.value)};
+ $('#q').oninput=showQ;$('#q').onfocus=showQ;$('#q').onkeydown=e=>{const B=[...$('#qr').querySelectorAll('button')];let i=B.findIndex(b=>b.classList.contains('on'));
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();B.forEach(b=>b.classList.remove('on'));i=e.key==='ArrowDown'?Math.min(B.length-1,i+1):Math.max(0,i-1);if(B[i])B[i].classList.add('on')}
+  else if(e.key==='Enter'){const b=B[i>=0?i:0];if(b)pick(b.dataset.m)}else if(e.key==='Escape')$('#qr').hidden=true};
+ $('#qr').onclick=e=>{const b=e.target.closest('button');if(b)pick(b.dataset.m)};document.addEventListener('click',e=>{if(!e.target.closest('.qw'))$('#qr').hidden=true});
+ $('#xb').onclick=()=>toggleX(!document.body.classList.contains('xm'));$('#xin').oninput=decode;
+ setCat(h.get('m')?h.get('m').split('~'):null)});
+if(matchMedia('(max-width:720px)').matches){$('#vw').value='stk';document.body.classList.remove('cmp');document.body.classList.add('stk')}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
