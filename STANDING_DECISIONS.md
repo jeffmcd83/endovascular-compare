@@ -12,3 +12,4 @@
 - Release to root, guides.json registration and rebuilding other guides only with Jeff's approval.
 - 2026-12-01 Priority: CE-mark and non-US device data are lowest priority (Jeff). Released as v1.0 on 2026-12-01 with Jeff's approval; registered in /workspace/guides.json.
 - 2026-12-01 Preview pass 04: common header layout from /workspace/guide-layout-audit/LAYOUT_SPEC.md applied to this guide only (preview). Root not released.
+- 2026-12-01 Preview pass 05 / v1.1: Compact view at ≥768px gives vendor columns a 176px min-width, extra padding and horizontal scroll so they are no longer cramped; phone compact is unchanged.
