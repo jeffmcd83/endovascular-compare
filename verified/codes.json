@@ -1,0 +1,590 @@
+{
+ "_note": "Built from CMS official files only. CPT long descriptors are AMA-copyrighted and not reproduced; the CMS PFS short descriptor is shown. PFS status: A=active, B=bundled, C=carrier priced. No payment amounts included.",
+ "icd10cm": {
+  "version": "FY2027 (effective 2026-10-01)",
+  "source": "https://www.cms.gov/files/zip/2027-code-descriptions-tabular-order.zip",
+  "codes": [
+   {
+    "code": "I71.00",
+    "description": "Dissection of unspecified site of aorta"
+   },
+   {
+    "code": "I71.010",
+    "description": "Dissection of ascending aorta"
+   },
+   {
+    "code": "I71.011",
+    "description": "Dissection of aortic arch"
+   },
+   {
+    "code": "I71.012",
+    "description": "Dissection of descending thoracic aorta"
+   },
+   {
+    "code": "I71.019",
+    "description": "Dissection of thoracic aorta, unspecified"
+   },
+   {
+    "code": "I71.02",
+    "description": "Dissection of abdominal aorta"
+   },
+   {
+    "code": "I71.03",
+    "description": "Dissection of thoracoabdominal aorta"
+   },
+   {
+    "code": "I71.10",
+    "description": "Thoracic aortic aneurysm, ruptured, unspecified"
+   },
+   {
+    "code": "I71.11",
+    "description": "Aneurysm of the ascending aorta, ruptured"
+   },
+   {
+    "code": "I71.12",
+    "description": "Aneurysm of the aortic arch, ruptured"
+   },
+   {
+    "code": "I71.13",
+    "description": "Aneurysm of the descending thoracic aorta, ruptured"
+   },
+   {
+    "code": "I71.20",
+    "description": "Thoracic aortic aneurysm, without rupture, unspecified"
+   },
+   {
+    "code": "I71.21",
+    "description": "Aneurysm of the ascending aorta, without rupture"
+   },
+   {
+    "code": "I71.22",
+    "description": "Aneurysm of the aortic arch, without rupture"
+   },
+   {
+    "code": "I71.23",
+    "description": "Aneurysm of the descending thoracic aorta, without rupture"
+   },
+   {
+    "code": "I71.30",
+    "description": "Abdominal aortic aneurysm, ruptured, unspecified"
+   },
+   {
+    "code": "I71.31",
+    "description": "Pararenal abdominal aortic aneurysm, ruptured"
+   },
+   {
+    "code": "I71.32",
+    "description": "Juxtarenal abdominal aortic aneurysm, ruptured"
+   },
+   {
+    "code": "I71.33",
+    "description": "Infrarenal abdominal aortic aneurysm, ruptured"
+   },
+   {
+    "code": "I71.40",
+    "description": "Abdominal aortic aneurysm, without rupture, unspecified"
+   },
+   {
+    "code": "I71.41",
+    "description": "Pararenal abdominal aortic aneurysm, without rupture"
+   },
+   {
+    "code": "I71.42",
+    "description": "Juxtarenal abdominal aortic aneurysm, without rupture"
+   },
+   {
+    "code": "I71.43",
+    "description": "Infrarenal abdominal aortic aneurysm, without rupture"
+   },
+   {
+    "code": "I71.50",
+    "description": "Thoracoabdominal aortic aneurysm, ruptured, unspecified"
+   },
+   {
+    "code": "I71.51",
+    "description": "Supraceliac aneurysm of the thoracoabdominal aorta, ruptured"
+   },
+   {
+    "code": "I71.52",
+    "description": "Paravisceral aneurysm of the thoracoabdominal aorta, ruptured"
+   },
+   {
+    "code": "I71.60",
+    "description": "Thoracoabdominal aortic aneurysm, without rupture, unspecified"
+   },
+   {
+    "code": "I71.61",
+    "description": "Supraceliac aneurysm of the thoracoabdominal aorta, without rupture"
+   },
+   {
+    "code": "I71.62",
+    "description": "Paravisceral aneurysm of the thoracoabdominal aorta, without rupture"
+   },
+   {
+    "code": "I71.8",
+    "description": "Aortic aneurysm of unspecified site, ruptured"
+   },
+   {
+    "code": "I71.9",
+    "description": "Aortic aneurysm of unspecified site, without rupture"
+   },
+   {
+    "code": "I72.3",
+    "description": "Aneurysm of iliac artery"
+   },
+   {
+    "code": "I77.72",
+    "description": "Dissection of iliac artery"
+   },
+   {
+    "code": "S25.00XA",
+    "description": "Unspecified injury of thoracic aorta, initial encounter"
+   },
+   {
+    "code": "S25.01XA",
+    "description": "Minor laceration of thoracic aorta, initial encounter"
+   },
+   {
+    "code": "S25.02XA",
+    "description": "Major laceration of thoracic aorta, initial encounter"
+   },
+   {
+    "code": "S25.09XA",
+    "description": "Other specified injury of thoracic aorta, initial encounter"
+   },
+   {
+    "code": "T82.310A",
+    "description": "Breakdown (mechanical) of aortic (bifurcation) graft (replacement), initial encounter"
+   },
+   {
+    "code": "T82.320A",
+    "description": "Displacement of aortic (bifurcation) graft (replacement), initial encounter"
+   },
+   {
+    "code": "T82.330A",
+    "description": "Leakage of aortic (bifurcation) graft (replacement), initial encounter"
+   },
+   {
+    "code": "T82.390A",
+    "description": "Other mechanical complication of aortic (bifurcation) graft (replacement), initial encounter"
+   }
+  ]
+ },
+ "icd10pcs": {
+  "version": "FY2027 (effective 2026-10-01)",
+  "source": "https://www.cms.gov/files/zip/2027-icd-10-pcs-order-file-long-abbreviated-titles.zip",
+  "codes": [
+   {
+    "code": "02VW0DZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Intraluminal Device, Open Approach"
+   },
+   {
+    "code": "02VW0EZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Open Approach"
+   },
+   {
+    "code": "02VW0FZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Open Approach"
+   },
+   {
+    "code": "02VW3DZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Intraluminal Device, Percutaneous Approach"
+   },
+   {
+    "code": "02VW3EZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Approach"
+   },
+   {
+    "code": "02VW3FZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Percutaneous Approach"
+   },
+   {
+    "code": "02VW4DZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Intraluminal Device, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "02VW4EZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "02VW4FZ",
+    "description": "Restriction of Thoracic Aorta, Descending with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "02VX0DZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Intraluminal Device, Open Approach"
+   },
+   {
+    "code": "02VX0EZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Open Approach"
+   },
+   {
+    "code": "02VX0FZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Open Approach"
+   },
+   {
+    "code": "02VX3DZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Intraluminal Device, Percutaneous Approach"
+   },
+   {
+    "code": "02VX3EZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Approach"
+   },
+   {
+    "code": "02VX3FZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Percutaneous Approach"
+   },
+   {
+    "code": "02VX4DZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Intraluminal Device, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "02VX4EZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "02VX4FZ",
+    "description": "Restriction of Thoracic Aorta, Ascending/Arch with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "04V00DZ",
+    "description": "Restriction of Abdominal Aorta with Intraluminal Device, Open Approach"
+   },
+   {
+    "code": "04V00EZ",
+    "description": "Restriction of Abdominal Aorta with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Open Approach"
+   },
+   {
+    "code": "04V00FZ",
+    "description": "Restriction of Abdominal Aorta with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Open Approach"
+   },
+   {
+    "code": "04V03DZ",
+    "description": "Restriction of Abdominal Aorta with Intraluminal Device, Percutaneous Approach"
+   },
+   {
+    "code": "04V03EZ",
+    "description": "Restriction of Abdominal Aorta with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Approach"
+   },
+   {
+    "code": "04V03FZ",
+    "description": "Restriction of Abdominal Aorta with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Percutaneous Approach"
+   },
+   {
+    "code": "04V04DZ",
+    "description": "Restriction of Abdominal Aorta with Intraluminal Device, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "04V04EZ",
+    "description": "Restriction of Abdominal Aorta with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "04V04FZ",
+    "description": "Restriction of Abdominal Aorta with Branched or Fenestrated Intraluminal Device, Three or More Arteries, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "04VC0DZ",
+    "description": "Restriction of Right Common Iliac Artery with Intraluminal Device, Open Approach"
+   },
+   {
+    "code": "04VC0EZ",
+    "description": "Restriction of Right Common Iliac Artery with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Open Approach"
+   },
+   {
+    "code": "04VC3DZ",
+    "description": "Restriction of Right Common Iliac Artery with Intraluminal Device, Percutaneous Approach"
+   },
+   {
+    "code": "04VC3EZ",
+    "description": "Restriction of Right Common Iliac Artery with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Approach"
+   },
+   {
+    "code": "04VC4DZ",
+    "description": "Restriction of Right Common Iliac Artery with Intraluminal Device, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "04VC4EZ",
+    "description": "Restriction of Right Common Iliac Artery with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "04VD0DZ",
+    "description": "Restriction of Left Common Iliac Artery with Intraluminal Device, Open Approach"
+   },
+   {
+    "code": "04VD0EZ",
+    "description": "Restriction of Left Common Iliac Artery with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Open Approach"
+   },
+   {
+    "code": "04VD3DZ",
+    "description": "Restriction of Left Common Iliac Artery with Intraluminal Device, Percutaneous Approach"
+   },
+   {
+    "code": "04VD3EZ",
+    "description": "Restriction of Left Common Iliac Artery with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Approach"
+   },
+   {
+    "code": "04VD4DZ",
+    "description": "Restriction of Left Common Iliac Artery with Intraluminal Device, Percutaneous Endoscopic Approach"
+   },
+   {
+    "code": "04VD4EZ",
+    "description": "Restriction of Left Common Iliac Artery with Branched or Fenestrated Intraluminal Device, One or Two Arteries, Percutaneous Endoscopic Approach"
+   }
+  ]
+ },
+ "ms_drg": {
+  "version": "v44 FY2027 final rule definitions manual",
+  "source": "https://www.cms.gov/files/zip/fy2027-fr-icd10-ms-drg-definitions-manual-files-v44.zip",
+  "source_page": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/ms-drg-classifications-and-software",
+  "drgs": [
+   {
+    "drg": "209",
+    "title": "Complex Aortic Arch Procedures"
+   },
+   {
+    "drg": "213",
+    "title": "Endovascular Abdominal Aorta with Iliac Branch Procedures"
+   },
+   {
+    "drg": "219",
+    "title": "Cardiac Valve and Other Major Cardiothoracic Procedures without Cardiac Catheterization with MCC"
+   },
+   {
+    "drg": "220",
+    "title": "Cardiac Valve and Other Major Cardiothoracic Procedures without Cardiac Catheterization with CC"
+   },
+   {
+    "drg": "221",
+    "title": "Cardiac Valve and Other Major Cardiothoracic Procedures without Cardiac Catheterization without CC/MCC"
+   },
+   {
+    "drg": "268",
+    "title": "Aortic and Heart Assist Procedures Except Pulsation Balloon with MCC"
+   },
+   {
+    "drg": "269",
+    "title": "Aortic and Heart Assist Procedures Except Pulsation Balloon without MCC"
+   },
+   {
+    "drg": "270",
+    "title": "Other Major Cardiovascular Procedures with MCC"
+   },
+   {
+    "drg": "271",
+    "title": "Other Major Cardiovascular Procedures with CC"
+   },
+   {
+    "drg": "272",
+    "title": "Other Major Cardiovascular Procedures without CC/MCC"
+   }
+  ],
+  "assignment_notes": [
+   "v44 (FY2027) assignment from Appendix D: 04V03DZ/04V03EZ/04V03FZ (percutaneous EVAR incl. branched/fenestrated) -> MDC 05 DRG 268-269, or DRG 213 when combined with a common iliac restriction (04VC3DZ/04VC3EZ/04VD3DZ/04VD3EZ).",
+   "02VW3DZ (percutaneous TEVAR, descending) -> DRG 219-221 (and 216-218 with cardiac cath; 212 with concomitant valve). Note: it is not in DRG 268-269 in v44.",
+   "DRG 209 Complex Aortic Arch Procedures: 02VX3EZ with 02VW3DZ; also open frozen-elephant-trunk New Technology codes X2RX0N7 + X2VW0N7, and X2VJ3HC.",
+   "04V03ZZ / 02VW0ZZ (no device) -> 270-272. Final DRG also depends on principal diagnosis, MCC/CC and MDC 21/24 trauma logic."
+  ]
+ },
+ "cpt": {
+  "version": "CMS PFS RVU27A (CY2027, Jan release, updated 2026-11-24)",
+  "source": "https://www.cms.gov/files/zip/rvu27a-updated-11-24-2026.zip",
+  "source_page": "https://www.cms.gov/medicare/payment/fee-schedules/physician/pfs-relative-value-files/rvu27a",
+  "codes": [
+   {
+    "code": "33880",
+    "cms_short_descriptor": "Evasc rpr ta ndgft cov lsa",
+    "pfs_status": "A"
+   },
+   {
+    "code": "33881",
+    "cms_short_descriptor": "Evasc rpr ta ndgft xcov lsa",
+    "pfs_status": "A"
+   },
+   {
+    "code": "33882",
+    "cms_short_descriptor": "Evasc rpr ta dplmt mltpc sys",
+    "pfs_status": "A"
+   },
+   {
+    "code": "33883",
+    "cms_short_descriptor": "Delayed plmt prox xtn prosth",
+    "pfs_status": "A"
+   },
+   {
+    "code": "33886",
+    "cms_short_descriptor": "Delayed plmt dstl xtn prosth",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34701",
+    "cms_short_descriptor": "Evasc rpr a-ao ndgft",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34702",
+    "cms_short_descriptor": "Evasc rpr a-ao ndgft rpt",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34703",
+    "cms_short_descriptor": "Evasc rpr a-unilac ndgft",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34704",
+    "cms_short_descriptor": "Evasc rpr a-unilac ndgft rpt",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34705",
+    "cms_short_descriptor": "Evac rpr a-biiliac ndgft",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34706",
+    "cms_short_descriptor": "Evasc rpr a-biiliac rpt",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34707",
+    "cms_short_descriptor": "Evasc rpr ilio-iliac ndgft",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34708",
+    "cms_short_descriptor": "Evasc rpr ilio-iliac rpt",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34709",
+    "cms_short_descriptor": "Plmt xtn prosth evasc rpr",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34710",
+    "cms_short_descriptor": "Dlyd plmt xtn prosth 1st vsl",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34711",
+    "cms_short_descriptor": "Dlyd plmt xtn prosth ea addl",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34712",
+    "cms_short_descriptor": "Tcat dlvr enhncd fixj dev",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34713",
+    "cms_short_descriptor": "Perq access & clsr fem art",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34714",
+    "cms_short_descriptor": "Opn fem art expos cndt crtj",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34715",
+    "cms_short_descriptor": "Opn ax/subcla art expos",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34716",
+    "cms_short_descriptor": "Opn ax/subcla art expos cndt",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34717",
+    "cms_short_descriptor": "Evasc rpr a-iliac ndgft",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34718",
+    "cms_short_descriptor": "Evasc rpr n/a a-iliac ndgft",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34808",
+    "cms_short_descriptor": "Endovas iliac a device addon",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34812",
+    "cms_short_descriptor": "Opn fem art expos",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34813",
+    "cms_short_descriptor": "Plmt fem-fem prstc arysm rpr",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34820",
+    "cms_short_descriptor": "Opn iliac art expos",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34833",
+    "cms_short_descriptor": "Opn ilac art expos cndt crtj",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34834",
+    "cms_short_descriptor": "Opn brach art expos",
+    "pfs_status": "A"
+   },
+   {
+    "code": "34839",
+    "cms_short_descriptor": "Plnning pt spec fenest graft",
+    "pfs_status": "B"
+   },
+   {
+    "code": "34841",
+    "cms_short_descriptor": "Endovasc visc aorta 1 graft",
+    "pfs_status": "C"
+   },
+   {
+    "code": "34842",
+    "cms_short_descriptor": "Endovasc visc aorta 2 graft",
+    "pfs_status": "C"
+   },
+   {
+    "code": "34843",
+    "cms_short_descriptor": "Endovasc visc aorta 3 graft",
+    "pfs_status": "C"
+   },
+   {
+    "code": "34844",
+    "cms_short_descriptor": "Endovasc visc aorta 4 graft",
+    "pfs_status": "C"
+   },
+   {
+    "code": "34845",
+    "cms_short_descriptor": "Visc & infraren abd 1 prosth",
+    "pfs_status": "C"
+   },
+   {
+    "code": "34846",
+    "cms_short_descriptor": "Visc & infraren abd 2 prosth",
+    "pfs_status": "C"
+   },
+   {
+    "code": "34847",
+    "cms_short_descriptor": "Visc & infraren abd 3 prosth",
+    "pfs_status": "C"
+   },
+   {
+    "code": "34848",
+    "cms_short_descriptor": "Visc & infraren abd 4+ prost",
+    "pfs_status": "C"
+   }
+  ],
+  "notes": [
+   "33884, 33889 and 33891 do not appear in the CY2026 (RVU26D) or CY2027 (RVU27A) PPRRVU files; 33882 is present. Confirm the current TEVAR code family against the AMA CPT 2027 code set (licensed) before publishing descriptors.",
+   "Category III 0254T not present in the PFS file; not verified.",
+   "33894/33895 (coarctation stent repair) excluded as non-graft."
+  ]
+ }
+}

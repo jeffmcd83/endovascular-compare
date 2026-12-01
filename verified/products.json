@@ -1,0 +1,4333 @@
+{
+ "built": "2026-12-01",
+ "scope": "EVAR/TEVAR stent grafts + complex aortic (iliac branch, branched, fenestrated, arch) — US and major markets",
+ "rules": "Official sources naming the exact model only (FDA PMA DB/SSED on accessdata.fda.gov, AccessGUDID via openFDA, manufacturer site/IFU). Absent/null = not verified. No pricing/contract terms.",
+ "key_fields": [
+  "indication",
+  "anatomy",
+  "sizes",
+  "fixation",
+  "materials",
+  "mri_status",
+  "approvals"
+ ],
+ "fill_rate": {
+  "indication": "32/44",
+  "anatomy": "24/44",
+  "sizes": "32/44",
+  "fixation": "19/44",
+  "materials": "25/44",
+  "mri_status": "34/44",
+  "approvals": "34/44"
+ },
+ "fill_rate_overall_pct": 64.9,
+ "products": [
+  {
+   "id": "mdt-endurant-ii",
+   "vendor": "Medtronic",
+   "manufacturer_legal": "Medtronic, Inc.",
+   "product": "Endurant II Stent Graft System (bifurcated)",
+   "category": "EVAR",
+   "subcategory": "AAA main body",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID: 176 of 204 Endurant II DIs)",
+   "indication": "Infrarenal abdominal aortic or aortoiliac aneurysms; may be used with Heli-FX EndoAnchor system for short (>=4 to <10 mm) necks.",
+   "anatomy": {
+    "neck_length_min_mm": "10 (or >=4 and <10 with Heli-FX EndoAnchor, bifurcated only)",
+    "neck_diameter_mm": "19-32",
+    "infrarenal_neck_angulation_max_deg": 60,
+    "iliac_diameter_mm": "8-25",
+    "distal_fixation_length_min_mm": 15
+   },
+   "sizes": {
+    "proximal_diameter_mm": [
+     23,
+     25,
+     28,
+     32,
+     36
+    ],
+    "distal_diameter_mm": [
+     13,
+     16,
+     20
+    ],
+    "covered_length_mm": [
+     124,
+     145,
+     166
+    ],
+    "delivery_outer_diameter_fr": [
+     18,
+     20
+    ]
+   },
+   "fixation": "Suprarenal: laser-cut nitinol suprarenal stent with anchor pins",
+   "materials": "Nitinol stents sewn to polyester graft fabric; platinum radiopaque markers",
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P100021",
+    "fda_supplement": "S011",
+    "fda_supplement_date": "2012-04-27",
+    "fda_short_neck_indication": "P100021/S063 (2017-09-29)"
+   },
+   "catalog_prefixes": [
+    "ETBF"
+   ],
+   "gudid": {
+    "brand": "Endurant® II",
+    "n_di": 204,
+    "in_commercial_distribution": 176
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     },
+     {
+      "id": "ssed:P100021S063",
+      "title": "FDA SSED P100021S063 (Endurant II/IIs with Heli-FX)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     },
+     {
+      "id": "ssed:P100021S063",
+      "title": "FDA SSED P100021S063 (Endurant II/IIs with Heli-FX)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P100021S063",
+      "title": "FDA SSED P100021S063 (Endurant II/IIs with Heli-FX)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P100021S063",
+      "title": "FDA SSED P100021S063 (Endurant II/IIs with Heli-FX)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     },
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P100021S011",
+      "title": "FDA PMA database record P100021S011 (Endurant II)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021S011"
+     },
+     {
+      "id": "pma:P100021",
+      "title": "FDA PMA database record P100021 (Endurant)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     },
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mdt-endurant-iis",
+   "vendor": "Medtronic",
+   "manufacturer_legal": "Medtronic, Inc.",
+   "product": "Endurant IIs Stent Graft System (short bifurcated, aortic)",
+   "category": "EVAR",
+   "subcategory": "AAA main body",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 10/10)",
+   "indication": "Endurant II/IIs indication: infrarenal AAA / aortoiliac aneurysms; Heli-FX for short necks.",
+   "anatomy": {
+    "neck_length_min_mm": "10 (or >=4 and <10 with Heli-FX EndoAnchor)",
+    "neck_diameter_mm": "19-32",
+    "infrarenal_neck_angulation_max_deg": 60,
+    "iliac_diameter_mm": "8-25",
+    "distal_fixation_length_min_mm": 15
+   },
+   "sizes": {
+    "proximal_diameter_mm": [
+     23,
+     25,
+     28,
+     32,
+     36
+    ],
+    "distal_diameter_mm": [
+     14
+    ],
+    "covered_length_mm": [
+     103
+    ],
+    "delivery_outer_diameter_fr": [
+     18,
+     20
+    ]
+   },
+   "fixation": "Suprarenal: nitinol suprarenal stent with anchor pins",
+   "materials": "Nitinol stents sewn to polyester graft fabric; platinum markers",
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P100021",
+    "fda_supplement": "S039",
+    "fda_supplement_date": "2014-10-23"
+   },
+   "catalog_prefixes": [
+    "ESBF"
+   ],
+   "gudid": {
+    "brand": "Endurant® IIs",
+    "n_di": 10,
+    "in_commercial_distribution": 10
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     },
+     {
+      "id": "ssed:P100021S063",
+      "title": "FDA SSED P100021S063 (Endurant II/IIs with Heli-FX)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P100021S063",
+      "title": "FDA SSED P100021S063 (Endurant II/IIs with Heli-FX)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P100021S063",
+      "title": "FDA SSED P100021S063 (Endurant II/IIs with Heli-FX)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100021S063B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     },
+     {
+      "id": "udi:Endurant® IIs",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20IIs%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P100021S039",
+      "title": "FDA PMA database record P100021S039 (Endurant IIs)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021S039"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     },
+     {
+      "id": "udi:Endurant® IIs",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20IIs%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Endurant® IIs",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20IIs%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Endurant® IIs",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20IIs%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mdt-endurant-ii-aui",
+   "vendor": "Medtronic",
+   "manufacturer_legal": "Medtronic, Inc.",
+   "product": "Endurant II Aorto-Uni-Iliac (AUI) Stent Graft",
+   "category": "EVAR",
+   "subcategory": "AAA main body (AUI)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": null,
+   "indication": "Infrarenal AAA / aortoiliac aneurysms when anatomy does not allow a bifurcated stent graft.",
+   "anatomy": {
+    "neck_length_min_mm": "10",
+    "neck_diameter_mm": "19-32",
+    "infrarenal_neck_angulation_max_deg": 60,
+    "iliac_diameter_mm": "8-25",
+    "distal_fixation_length_min_mm": 15
+   },
+   "sizes": {
+    "proximal_diameter_mm": [
+     23,
+     25,
+     28,
+     32,
+     36
+    ],
+    "distal_diameter_mm": [
+     14
+    ],
+    "covered_length_mm": [
+     102
+    ],
+    "delivery_outer_diameter_fr": [
+     18,
+     20
+    ]
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P100021"
+   },
+   "catalog_prefixes": [
+    "ETUF"
+   ],
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P100021",
+      "title": "FDA PMA database record P100021 (Endurant)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mdt-endurant-ii-limb",
+   "vendor": "Medtronic",
+   "manufacturer_legal": "Medtronic, Inc.",
+   "product": "Endurant II/IIs Limbs",
+   "category": "EVAR",
+   "subcategory": "Iliac limb",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": null,
+   "indication": null,
+   "anatomy": {},
+   "sizes": {
+    "proximal_diameter_mm": [
+     16
+    ],
+    "distal_diameter_mm": [
+     10,
+     13,
+     16,
+     20,
+     24,
+     28
+    ],
+    "covered_length_mm": [
+     82,
+     93,
+     124,
+     146,
+     156,
+     199
+    ],
+    "delivery_outer_diameter_fr": [
+     14,
+     16
+    ]
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P100021"
+   },
+   "catalog_prefixes": [
+    "ETLW"
+   ],
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "sizes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     },
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P100021",
+      "title": "FDA PMA database record P100021 (Endurant)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mdt-endurant-ii-iliac-ext",
+   "vendor": "Medtronic",
+   "manufacturer_legal": "Medtronic, Inc.",
+   "product": "Endurant II Iliac Extensions",
+   "category": "EVAR",
+   "subcategory": "Iliac extension",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": null,
+   "indication": null,
+   "anatomy": {},
+   "sizes": {
+    "diameter_mm": [
+     10,
+     13,
+     20,
+     24,
+     28
+    ],
+    "covered_length_mm": [
+     82
+    ],
+    "delivery_outer_diameter_fr": [
+     14,
+     16,
+     18
+    ]
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P100021"
+   },
+   "catalog_prefixes": [
+    "ETEW"
+   ],
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "sizes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P100021",
+      "title": "FDA PMA database record P100021 (Endurant)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mdt-endurant-ii-aortic-ext",
+   "vendor": "Medtronic",
+   "manufacturer_legal": "Medtronic, Inc.",
+   "product": "Endurant II Aortic Extensions (cuffs)",
+   "category": "EVAR",
+   "subcategory": "Aortic cuff/extension",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": null,
+   "indication": null,
+   "anatomy": {},
+   "sizes": {
+    "diameter_mm": [
+     23,
+     25,
+     28,
+     32,
+     36
+    ],
+    "covered_length_mm": [
+     49,
+     70
+    ],
+    "delivery_outer_diameter_fr": [
+     18,
+     20
+    ]
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P100021"
+   },
+   "catalog_prefixes": [
+    "ETCF",
+    "ETTF"
+   ],
+   "gudid": null,
+   "notes": "ETCF vs ETTF design difference not stated on the page; not inferred.",
+   "sources": {
+    "sizes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "mdt:endurant",
+      "title": "Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P100021",
+      "title": "FDA PMA database record P100021 (Endurant)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mdt-valiant-captivia",
+   "vendor": "Medtronic",
+   "manufacturer_legal": "Medtronic, Inc.",
+   "product": "Valiant Thoracic Stent Graft with Captivia Delivery System",
+   "category": "TEVAR",
+   "subcategory": "Thoracic",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID: 105 of 199 DIs)",
+   "indication": "All lesions of the descending thoracic aorta (fusiform/saccular aneurysm, PAU, blunt traumatic aortic injury, dissection).",
+   "anatomy": {
+    "aortic_diameter_mm": {
+     "aneurysm_PAU": "18-42",
+     "BTAI": "18-44",
+     "dissection": "20-44"
+    },
+    "proximal_distal_neck_length_min_mm": 20,
+    "notes": "Landing zone >=20 mm proximal to primary entry tear (BTAI, dissection); proximal extent must not be dissected."
+   },
+   "sizes": {
+    "diameter_mm": "22-46 (straight); tapered 26/22 to 46/42",
+    "nominal_length_mm": [
+     100,
+     150,
+     200
+    ],
+    "delivery_outer_diameter_fr": [
+     22,
+     24,
+     25
+    ],
+    "configurations": [
+     "Proximal FreeFlo straight",
+     "Closed web straight",
+     "Proximal FreeFlo tapered",
+     "Closed web tapered"
+    ]
+   },
+   "fixation": "FreeFlo proximal bare spring (proximal-most position only) or Closed Web; tip-capture",
+   "materials": "Nitinol wire springs sewn to polyester fabric (polyester sutures); Pt-Ir markers",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P100040",
+    "fda_supplement": "S012",
+    "fda_supplement_date": "2014-01-22"
+   },
+   "catalog_prefixes": [
+    "VAMF",
+    "VAMC"
+   ],
+   "gudid": {
+    "brand": "VALIANT® Captivia",
+    "n_di": 199,
+    "in_commercial_distribution": 105
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "mdt:captivia",
+      "title": "Medtronic US HCP page: Valiant with Captivia (indications, ordering tables)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/valiant-thoracic-stent-graft-with-captivia-delivery-system.html"
+     },
+     {
+      "id": "ssed:P100040S012",
+      "title": "FDA SSED P100040S012 (Valiant Captivia)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S012B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "mdt:captivia",
+      "title": "Medtronic US HCP page: Valiant with Captivia (indications, ordering tables)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/valiant-thoracic-stent-graft-with-captivia-delivery-system.html"
+     },
+     {
+      "id": "ssed:P100040S012",
+      "title": "FDA SSED P100040S012 (Valiant Captivia)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S012B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "mdt:captivia",
+      "title": "Medtronic US HCP page: Valiant with Captivia (indications, ordering tables)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/valiant-thoracic-stent-graft-with-captivia-delivery-system.html"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P100040S012",
+      "title": "FDA SSED P100040S012 (Valiant Captivia)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S012B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P100040S012",
+      "title": "FDA SSED P100040S012 (Valiant Captivia)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S012B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:VALIANT® Captivia",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22VALIANT%C2%AE%20Captivia%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P100040S012",
+      "title": "FDA PMA database record P100040S012 (Valiant Captivia)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100040S012"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "mdt:captivia",
+      "title": "Medtronic US HCP page: Valiant with Captivia (indications, ordering tables)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/valiant-thoracic-stent-graft-with-captivia-delivery-system.html"
+     },
+     {
+      "id": "udi:VALIANT® Captivia",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22VALIANT%C2%AE%20Captivia%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:VALIANT® Captivia",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22VALIANT%C2%AE%20Captivia%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:VALIANT® Captivia",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22VALIANT%C2%AE%20Captivia%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mdt-valiant-navion",
+   "vendor": "Medtronic",
+   "manufacturer_legal": "Medtronic, Inc.",
+   "product": "Valiant Navion Thoracic Stent Graft System",
+   "category": "TEVAR",
+   "subcategory": "Thoracic",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US (recalled)"
+   ],
+   "us_commercial_status": "Recalled (global voluntary recall Feb 2021); GUDID 0 of 152 DIs in distribution",
+   "indication": "All lesions of the descending thoracic aorta.",
+   "anatomy": {
+    "aortic_diameter_mm": {
+     "aneurysm_PAU": "16-42",
+     "BTAI": "16-44",
+     "dissection": "19-45"
+    },
+    "proximal_landing_zone_min_mm": {
+     "FreeFlo": 20,
+     "CoveredSeal": 25
+    },
+    "distal_neck_length_min_mm": 20
+   },
+   "sizes": {
+    "diameter_mm": "20-46 (straight)",
+    "covered_length_mm_approx": [
+     60,
+     100,
+     175,
+     225
+    ],
+    "delivery_outer_diameter_fr": [
+     18,
+     20,
+     22
+    ],
+    "working_length_cm": 93
+   },
+   "fixation": "FreeFlo (proximal bare stent) or CoveredSeal",
+   "materials": "Nitinol wire stents, polyester fabric, non-resorbable sutures; Pt-Ir markers",
+   "mri_status": "MR Conditional (1.5T and 3T)",
+   "approvals": {
+    "fda_pma": "P100040",
+    "fda_supplement": "S036",
+    "fda_supplement_date": "2018-10-19"
+   },
+   "catalog_prefixes": [
+    "VNMF",
+    "VNMC"
+   ],
+   "gudid": {
+    "brand": "Valiant Navion™",
+    "n_di": 152,
+    "in_commercial_distribution": 0
+   },
+   "notes": null,
+   "sources": {
+    "us_commercial_status": [
+     {
+      "id": "mdt:navion",
+      "title": "Medtronic US page: Valiant Navion recall information (global voluntary recall Feb 2021)",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/valiant-navion-thoracic-stent-graft-system.html"
+     },
+     {
+      "id": "udi:Valiant Navion™",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Valiant%20Navion%E2%84%A2%22&limit=100"
+     }
+    ],
+    "indication": [
+     {
+      "id": "ssed:P100040S036",
+      "title": "FDA SSED P100040S036 (Valiant Navion)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S036B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P100040S036",
+      "title": "FDA SSED P100040S036 (Valiant Navion)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S036B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P100040S036",
+      "title": "FDA SSED P100040S036 (Valiant Navion)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S036B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P100040S036",
+      "title": "FDA SSED P100040S036 (Valiant Navion)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S036B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P100040S036",
+      "title": "FDA SSED P100040S036 (Valiant Navion)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S036B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "ssed:P100040S036",
+      "title": "FDA SSED P100040S036 (Valiant Navion)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100040S036B.pdf"
+     },
+     {
+      "id": "udi:Valiant Navion™",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Valiant%20Navion%E2%84%A2%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P100040S036",
+      "title": "FDA PMA database record P100040S036 (Valiant Navion)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100040S036"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Valiant Navion™",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Valiant%20Navion%E2%84%A2%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Valiant Navion™",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Valiant%20Navion%E2%84%A2%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gore-excluder",
+   "vendor": "Gore",
+   "manufacturer_legal": "W. L. Gore & Associates, Inc.",
+   "product": "GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System)",
+   "category": "EVAR",
+   "subcategory": "AAA main body (+ contralateral leg, aortic & iliac extenders)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID: 30/86 + C3 brand 29/55)",
+   "indication": "Infrarenal AAA. Aortic and Iliac Extenders when additional length and/or sealing is desired.",
+   "anatomy": {
+    "neck_length_min_mm": 15,
+    "neck_diameter_mm": "19-32",
+    "neck_angulation_max_deg": 60,
+    "iliac_diameter_mm": "8-25",
+    "iliac_seal_length_min_mm": 10
+   },
+   "sizes": {
+    "gudid_outer_diameters_mm": [
+     10,
+     12,
+     14.5,
+     16,
+     18,
+     20,
+     23,
+     26,
+     27,
+     28.5,
+     31,
+     32,
+     35,
+     36
+    ],
+    "gudid_lengths_cm": [
+     3.3,
+     4.5,
+     7,
+     9.5,
+     10,
+     11.5,
+     12,
+     13,
+     13.5,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   "fixation": "Infrarenal: anchor row and sealing cuff on the trunk (per IBE SSED comparison with the 23 mm EXCLUDER trunk)",
+   "materials": "ePTFE, FEP, nitinol, gold",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P020004",
+    "fda_original_date": "2002-11-06"
+   },
+   "catalog_prefixes": [
+    "PXT",
+    "PXC",
+    "PLC",
+    "PLA",
+    "PXA",
+    "PLL",
+    "PXL",
+    "RLT",
+    "RMT"
+   ],
+   "gudid": {
+    "brand": [
+     "GORE EXCLUDER AAA Endoprosthesis",
+     "GORE EXCLUDER AAA Endoprosthesis with C3 Delivery"
+    ],
+    "n_di": 141,
+    "in_commercial_distribution": 59
+   },
+   "notes": "GUDID size lists mix trunks, legs and extenders; per-component tables need the current IFU. C3 approval supplement not identified (first C3-named record is a 30-day notice).",
+   "sources": {
+    "indication": [
+     {
+      "id": "gore:excluder",
+      "title": "Gore Medical page: GORE EXCLUDER AAA Endoprosthesis (US indications)",
+      "url": "https://www.goremedical.com/products/excluder"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "gore:excluder",
+      "title": "Gore Medical page: GORE EXCLUDER AAA Endoprosthesis (US indications)",
+      "url": "https://www.goremedical.com/products/excluder"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
+     },
+     {
+      "id": "udi:GORE EXCLUDER AAA Endoprosthesis with C3 Delivery",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%20with%20C3%20Delivery%22&limit=100"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P020004S123",
+      "title": "FDA SSED P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020004S123B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P020004S123",
+      "title": "FDA SSED P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020004S123B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P020004",
+      "title": "FDA PMA database record P020004 (GORE EXCLUDER AAA)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020004"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
+     },
+     {
+      "id": "udi:GORE EXCLUDER AAA Endoprosthesis with C3 Delivery",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%20with%20C3%20Delivery%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
+     },
+     {
+      "id": "udi:GORE EXCLUDER AAA Endoprosthesis with C3 Delivery",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%20with%20C3%20Delivery%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gore-cexc",
+   "vendor": "Gore",
+   "manufacturer_legal": "W. L. Gore & Associates, Inc.",
+   "product": "GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System",
+   "category": "EVAR",
+   "subcategory": "AAA main body (hostile/angulated neck)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 16/16)",
+   "indication": "Infrarenal AAA incl. short (>=10 mm) and angulated (<=90°) necks; Aortic/Iliac Extenders for added length/seal; may be used with EXCLUDER IBE.",
+   "anatomy": {
+    "neck_length_min_mm": 10,
+    "neck_diameter_mm": "16-32",
+    "neck_angulation_max_deg": 90,
+    "iliac_diameter_mm": "8-25",
+    "iliac_seal_length_min_mm": 10,
+    "notes": "Original 2020 label: neck >=15 mm, angulation <=60° (P200030 SSED); expanded by S014 (2024-04-05)."
+   },
+   "sizes": {
+    "trunk_proximal_diameter_mm": [
+     20,
+     23,
+     26,
+     28.5,
+     32,
+     36
+    ],
+    "trunk_ipsilateral_leg_diameter_mm": [
+     12,
+     14.5
+    ],
+    "trunk_length_cm": [
+     12,
+     14
+    ],
+    "aortic_extender_diameter_mm": [
+     20,
+     23,
+     26,
+     28,
+     32,
+     36
+    ],
+    "aortic_extender_length_cm": [
+     4.5
+    ],
+    "delivery_profile_fr": [
+     15,
+     16,
+     18
+    ],
+    "catheter_working_length_cm": 69
+   },
+   "fixation": "Infrarenal: reconstrainable nitinol anchors + ePTFE/FEP sealing cuff; angulation control",
+   "materials": "ePTFE, FEP, nitinol, gold",
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P200030",
+    "fda_original_date": "2020-12-22",
+    "fda_expanded_indication": "P200030/S014 (2024-04-05)"
+   },
+   "catalog_prefixes": [
+    "CXT",
+    "CXA"
+   ],
+   "gudid": {
+    "brand": [
+     "GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
+     "GORE EXCLUDER Conf AAA Endo - Aortic Extender"
+    ],
+    "n_di": 16,
+    "in_commercial_distribution": 16
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "gore:cexc",
+      "title": "Gore Medical page: GORE EXCLUDER Conformable AAA with ACTIVE CONTROL (US indications, materials)",
+      "url": "https://www.goremedical.com/products/excluder-conformable"
+     },
+     {
+      "id": "ssed:P200030S014",
+      "title": "FDA SSED P200030S014 (EXCLUDER Conformable S014)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030S014B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "gore:cexc",
+      "title": "Gore Medical page: GORE EXCLUDER Conformable AAA with ACTIVE CONTROL (US indications, materials)",
+      "url": "https://www.goremedical.com/products/excluder-conformable"
+     },
+     {
+      "id": "ssed:P200030",
+      "title": "FDA SSED P200030 (EXCLUDER Conformable)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030B.pdf"
+     },
+     {
+      "id": "ssed:P200030S014",
+      "title": "FDA SSED P200030S014 (EXCLUDER Conformable S014)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030S014B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
+     },
+     {
+      "id": "udi:GORE EXCLUDER Conf AAA Endo - Aortic Extender",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Aortic Extender\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Aortic%20Extender%22&limit=100"
+     },
+     {
+      "id": "ssed:P200030",
+      "title": "FDA SSED P200030 (EXCLUDER Conformable)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P200030",
+      "title": "FDA SSED P200030 (EXCLUDER Conformable)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030B.pdf"
+     },
+     {
+      "id": "gore:cexc",
+      "title": "Gore Medical page: GORE EXCLUDER Conformable AAA with ACTIVE CONTROL (US indications, materials)",
+      "url": "https://www.goremedical.com/products/excluder-conformable"
+     }
+    ],
+    "materials": [
+     {
+      "id": "gore:cexc",
+      "title": "Gore Medical page: GORE EXCLUDER Conformable AAA with ACTIVE CONTROL (US indications, materials)",
+      "url": "https://www.goremedical.com/products/excluder-conformable"
+     },
+     {
+      "id": "ssed:P200030S014",
+      "title": "FDA SSED P200030S014 (EXCLUDER Conformable S014)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030S014B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "ssed:P200030",
+      "title": "FDA SSED P200030 (EXCLUDER Conformable)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200030B.pdf"
+     },
+     {
+      "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P200030",
+      "title": "FDA PMA database record P200030 (GORE EXCLUDER Conformable)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P200030"
+     },
+     {
+      "id": "pma:P200030S014",
+      "title": "FDA PMA database record P200030S014 (EXCLUDER Conformable expanded indication)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P200030S014"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
+     },
+     {
+      "id": "udi:GORE EXCLUDER Conf AAA Endo - Aortic Extender",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Aortic Extender\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Aortic%20Extender%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gore-ibe",
+   "vendor": "Gore",
+   "manufacturer_legal": "W. L. Gore & Associates, Inc.",
+   "product": "GORE EXCLUDER Iliac Branch Endoprosthesis (IBE)",
+   "category": "EVAR",
+   "subcategory": "Iliac branch",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 6/6)",
+   "indication": "With EXCLUDER AAA: isolate the common iliac and preserve external and internal iliac flow in common iliac or aortoiliac aneurysm.",
+   "anatomy": {
+    "common_iliac_min_diameter_mm": 17,
+    "external_iliac_diameter_mm": "6.5-25",
+    "external_iliac_seal_length_min_mm": 10,
+    "internal_iliac_diameter_mm": "6.5-13.5",
+    "internal_iliac_seal_length_min_mm": 10
+   },
+   "sizes": {
+    "iliac_branch_component_distal_diameter_mm": [
+     10,
+     12,
+     14.5
+    ],
+    "internal_iliac_component_distal_diameter_mm": [
+     10,
+     12,
+     14.5
+    ],
+    "sheath_compatibility_fr": {
+     "IBC": 16,
+     "IIC": 12
+    },
+    "gudid_lengths_cm": [
+     7,
+     10
+    ]
+   },
+   "fixation": "No anchor row on the iliac branch component (native proximal fixation not intended)",
+   "materials": "ePTFE, FEP, nitinol, gold",
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P020004",
+    "fda_supplement": "S123",
+    "fda_supplement_date": "2016-02-29"
+   },
+   "catalog_prefixes": [
+    "CEB",
+    "HGB"
+   ],
+   "gudid": {
+    "brand": "GORE EXCLUDER Iliac Branch Endoprosthesis",
+    "n_di": 6,
+    "in_commercial_distribution": 6
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P020004S123",
+      "title": "FDA SSED P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020004S123B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P020004S123",
+      "title": "FDA SSED P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020004S123B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P020004S123",
+      "title": "FDA SSED P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020004S123B.pdf"
+     },
+     {
+      "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P020004S123",
+      "title": "FDA SSED P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020004S123B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P020004S123",
+      "title": "FDA SSED P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020004S123B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "ssed:P020004S123",
+      "title": "FDA SSED P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020004S123B.pdf"
+     },
+     {
+      "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P020004S123",
+      "title": "FDA PMA database record P020004S123 (GORE EXCLUDER IBE)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020004S123"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gore-ctag",
+   "vendor": "Gore",
+   "manufacturer_legal": "W. L. Gore & Associates, Inc.",
+   "product": "Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",
+   "category": "TEVAR",
+   "subcategory": "Thoracic",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 45/45)",
+   "indication": "All lesions of the descending thoracic aorta: isolated lesions and Type B dissection.",
+   "anatomy": {
+    "aortic_inner_diameter_mm": "16-42",
+    "landing_zone_min_mm": 20,
+    "notes": "Dissection: >=20 mm landing zone proximal to primary entry tear; proximal extent not dissected; proximal diameter 16-42 mm."
+   },
+   "sizes": {
+    "diameter_mm": [
+     21,
+     26,
+     28,
+     31,
+     34,
+     37,
+     40,
+     45
+    ],
+    "length_cm": [
+     10,
+     15,
+     20
+    ],
+    "delivery_profile_fr": "18-24 (S051 SSED); GUDID ACTIVE CONTROL catheter gauge 20/22/24"
+   },
+   "fixation": null,
+   "materials": "ePTFE/FEP graft, external nitinol wire frame, ePTFE sealing cuffs, gold",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P040043",
+    "fda_supplement": "S051",
+    "fda_supplement_date": "2013-09-10",
+    "active_control": "P040043/S106 (2019-05-14)"
+   },
+   "catalog_prefixes": [
+    "TGU",
+    "TGM",
+    "TGMR"
+   ],
+   "gudid": {
+    "brand": [
+     "GORE TAG Conformable Thoracic Endoprosthesis",
+     "GORE TAG Conformable Thoracic Stent Graft"
+    ],
+    "n_di": 45,
+    "in_commercial_distribution": 45
+   },
+   "notes": "Original GORE TAG (TGT) not in distribution (GUDID 0/17).",
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P040043S051",
+      "title": "FDA SSED P040043S051 (CTAG)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf4/P040043S051B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P040043S051",
+      "title": "FDA SSED P040043S051 (CTAG)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf4/P040043S051B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P040043S051",
+      "title": "FDA SSED P040043S051 (CTAG)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf4/P040043S051B.pdf"
+     },
+     {
+      "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
+     },
+     {
+      "id": "udi:GORE TAG Conformable Thoracic Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P040043S051",
+      "title": "FDA SSED P040043S051 (CTAG)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf4/P040043S051B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P040043S051",
+      "title": "FDA PMA database record P040043S051 (Conformable GORE TAG all-lesions)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P040043S051"
+     },
+     {
+      "id": "pma:P040043S106",
+      "title": "FDA PMA database record P040043S106 (GORE TAG with ACTIVE CONTROL)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P040043S106"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
+     },
+     {
+      "id": "udi:GORE TAG Conformable Thoracic Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gore-tbe",
+   "vendor": "Gore",
+   "manufacturer_legal": "W. L. Gore & Associates, Inc.",
+   "product": "GORE TAG Thoracic Branch Endoprosthesis (TBE)",
+   "category": "TEVAR",
+   "subcategory": "Branched (single arch branch)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 42/42)",
+   "indication": "Lesions of the aortic arch and descending thoracic aorta while maintaining flow into a single arch branch vessel (LSA-only label expanded by S015, 2025).",
+   "anatomy": {
+    "aortic_inner_diameter_mm": "16-42",
+    "proximal_segment_length_cm": "2.0-4.0 depending on Aortic Component"
+   },
+   "sizes": {
+    "aortic_component_diameter_mm_in_trial": [
+     21,
+     26,
+     28,
+     31,
+     34,
+     37,
+     40,
+     45
+    ],
+    "side_branch_portal_diameter_mm": [
+     8,
+     12
+    ],
+    "aortic_component_length_cm": [
+     10,
+     15,
+     20
+    ],
+    "delivery_profile_fr": "20-26",
+    "gudid_catheter_gauge_fr": [
+     14,
+     20,
+     22,
+     24,
+     26
+    ]
+   },
+   "fixation": null,
+   "materials": "ePTFE/FEP graft on nitinol wire frame",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P210032",
+    "fda_original_date": "2022-05-13",
+    "fda_arch_indication": "P210032/S015 (2025-04-11)"
+   },
+   "catalog_prefixes": [
+    "TAC",
+    "TSB",
+    "TE"
+   ],
+   "gudid": {
+    "brand": "GORE TAG Thoracic Branch Endoprosthesis",
+    "n_di": 42,
+    "in_commercial_distribution": 42
+   },
+   "notes": "Aortic component diameters come from the SSED clinical device-size table (sizes implanted); confirm full matrix against IFU.",
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P210032S015",
+      "title": "FDA SSED P210032S015 (TBE arch)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210032S015B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P210032S015",
+      "title": "FDA SSED P210032S015 (TBE arch)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210032S015B.pdf"
+     },
+     {
+      "id": "ssed:P210032",
+      "title": "FDA SSED P210032 (TBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210032B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P210032",
+      "title": "FDA SSED P210032 (TBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210032B.pdf"
+     },
+     {
+      "id": "ssed:P210032S015",
+      "title": "FDA SSED P210032S015 (TBE arch)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210032S015B.pdf"
+     },
+     {
+      "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P210032S015",
+      "title": "FDA SSED P210032S015 (TBE arch)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210032S015B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P210032",
+      "title": "FDA PMA database record P210032 (GORE TAG TBE)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210032"
+     },
+     {
+      "id": "pma:P210032S015",
+      "title": "FDA PMA database record P210032S015 (TBE arch indication)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210032S015"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gore-tambe",
+   "vendor": "Gore",
+   "manufacturer_legal": "W. L. Gore & Associates, Inc.",
+   "product": "GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE)",
+   "category": "Complex EVAR",
+   "subcategory": "Branched (TAAA/pararenal, 4 branches)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID)",
+   "indication": "Thoracoabdominal aortic aneurysms and high-surgical-risk pararenal aneurysms.",
+   "anatomy": {
+    "proximal_neck_diameter_mm": "22-34 (2 cm supraceliac seal zone)",
+    "neck_angulation_max_deg": 60,
+    "iliac_diameter_mm": "8-25",
+    "iliac_seal_length_min_mm": 10,
+    "renal_seal_diameter_mm": "4.0-10.0",
+    "celiac_sma_seal_diameter_mm": "5.0-12.0",
+    "branch_seal_length_min_mm": 15,
+    "visceral_aorta_min_diameter_mm": 20,
+    "access": "iliac/femoral + brachial/axillary"
+   },
+   "sizes": {
+    "catheter_working_length_cm": "66-70",
+    "gudid_catheter_gauge_fr": [
+     22
+    ]
+   },
+   "fixation": "Aortic Component provides supraceliac sealing and anchoring; anchors constrainable during partial deployment",
+   "materials": "ePTFE, FEP, nitinol, stainless steel, gold",
+   "mri_status": "MR Conditional (<=3.0 T)",
+   "approvals": {
+    "fda_pma": "P230023",
+    "fda_original_date": "2024-01-12"
+   },
+   "catalog_prefixes": [
+    "ATAA"
+   ],
+   "gudid": {
+    "brand": "GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
+    "n_di": 2,
+    "in_commercial_distribution": 2
+   },
+   "notes": "Symbols (<=, >=) verified on rendered SSED page 1 image (text layer drops them).",
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P230023",
+      "title": "FDA SSED P230023 (TAMBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230023B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P230023",
+      "title": "FDA SSED P230023 (TAMBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230023B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P230023",
+      "title": "FDA SSED P230023 (TAMBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230023B.pdf"
+     },
+     {
+      "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P230023",
+      "title": "FDA SSED P230023 (TAMBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230023B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P230023",
+      "title": "FDA SSED P230023 (TAMBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230023B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+     },
+     {
+      "id": "ssed:P230023",
+      "title": "FDA SSED P230023 (TAMBE)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230023B.pdf"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P230023",
+      "title": "FDA PMA database record P230023 (GORE TAMBE)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P230023"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zenith-flex",
+   "vendor": "Cook",
+   "manufacturer_legal": "Cook Incorporated",
+   "product": "Zenith Flex AAA Endovascular Graft",
+   "category": "EVAR",
+   "subcategory": "AAA main body (+ main body extensions, iliac legs)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID: 82 of 140 DIs)",
+   "indication": null,
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P020018",
+    "fda_supplement": "S003",
+    "fda_supplement_date": "2004-04-15",
+    "note": "S003: increased stent spacing on main body/extension (trade name Zenith Flex)"
+   },
+   "catalog_prefixes": [
+    "TFFB",
+    "ESBE",
+    "TFLE"
+   ],
+   "gudid": {
+    "brand": "Zenith Flex",
+    "n_di": 140,
+    "in_commercial_distribution": 82
+   },
+   "notes": "DECISION: original Zenith AAA SSED (P020018) states suprarenal barbed Z-stent, woven polyester + stainless steel Cook-Z stents, 18/20 Fr main body, 14 Fr legs — but names 'Zenith AAA', not 'Zenith Flex'; withheld per exact-model rule. Indications/sizes need current Zenith Flex IFU (ifu.cookmedical.com).",
+   "sources": {
+    "mri_status": [
+     {
+      "id": "udi:Zenith Flex",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P020018S003",
+      "title": "FDA PMA database record P020018S003 (Zenith Flex AAA)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020018S003"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Zenith Flex",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Zenith Flex",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Zenith Flex",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zenith-aaa-legs",
+   "vendor": "Cook",
+   "manufacturer_legal": "Cook Incorporated",
+   "product": "Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug",
+   "category": "EVAR",
+   "subcategory": "Iliac limb / extension / converter",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID brand 'Zenith')",
+   "indication": null,
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P020018"
+   },
+   "catalog_prefixes": [
+    "TFLE",
+    "ESLE",
+    "ESC",
+    "ZIP",
+    "TFB"
+   ],
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "mri_status": [
+     {
+      "id": "udi:Zenith",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P020018",
+      "title": "FDA PMA database record P020018 (Zenith AAA)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020018"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Zenith",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Zenith",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zenith-spiral-z",
+   "vendor": "Cook",
+   "manufacturer_legal": "Cook Incorporated",
+   "product": "Zenith Spiral-Z AAA Iliac Leg",
+   "category": "EVAR",
+   "subcategory": "Iliac limb",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 30/30)",
+   "indication": null,
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {},
+   "catalog_prefixes": [
+    "ZSLE"
+   ],
+   "gudid": {
+    "brand": "Zenith Spiral-Z",
+    "n_di": 30,
+    "in_commercial_distribution": 30
+   },
+   "notes": null,
+   "sources": {
+    "mri_status": [
+     {
+      "id": "udi:Zenith Spiral-Z",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Spiral-Z%22&limit=100"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Zenith Spiral-Z",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Spiral-Z%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Zenith Spiral-Z",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Spiral-Z%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Zenith Spiral-Z",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Spiral-Z%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zenith-renu",
+   "vendor": "Cook",
+   "manufacturer_legal": "Cook Incorporated",
+   "product": "Zenith Renu AAA Ancillary Graft (main body extension / converter)",
+   "category": "EVAR",
+   "subcategory": "Aortic cuff/extension",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 97/97)",
+   "indication": null,
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {},
+   "catalog_prefixes": [
+    "RX",
+    "AX"
+   ],
+   "gudid": {
+    "brand": "Zenith Renu",
+    "n_di": 97,
+    "in_commercial_distribution": 97
+   },
+   "notes": null,
+   "sources": {
+    "mri_status": [
+     {
+      "id": "udi:Zenith Renu",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Renu%22&limit=100"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Zenith Renu",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Renu%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Zenith Renu",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Renu%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Zenith Renu",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Renu%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zfen",
+   "vendor": "Cook",
+   "manufacturer_legal": "Cook Incorporated / William A. Cook Australia",
+   "product": "Zenith Fenestrated AAA Endovascular Graft (ZFEN)",
+   "category": "Complex EVAR",
+   "subcategory": "Fenestrated",
+   "configuration": "patient-specific fenestration/scallop placement on standard components",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID)",
+   "indication": "Abdominal aortic or aortoiliac aneurysms with a short infrarenal neck unsuitable for a non-fenestrated graft; Zenith Alignment Stent adjunct for branch vessels 3-8 mm.",
+   "anatomy": {
+    "neck_length_min_mm": 4,
+    "neck_diameter_mm": "19-31",
+    "neck_angulation_max_deg": "<45 to aneurysm long axis and <45 to suprarenal aorta axis",
+    "ipsilateral_iliac": "fixation site >30 mm long, 9-21 mm diameter",
+    "contralateral_iliac": "fixation site >30 mm long, 7-21 mm diameter"
+   },
+   "sizes": {
+    "delivery_system_fr": 20
+   },
+   "fixation": "Suprarenal: bare barbed suprarenal stent on proximal body",
+   "materials": "Woven polyester, stainless steel Cook-Z stents, polyester/polypropylene suture; nitinol fenestration rings; gold markers",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P020018",
+    "fda_supplement": "S040",
+    "fda_supplement_date": "2012-04-04"
+   },
+   "catalog_prefixes": [
+    "ZFEN-P",
+    "ZFEN-D"
+   ],
+   "gudid": {
+    "brand": "Zenith",
+    "n_di_ZFEN": 93
+   },
+   "notes": "Neck symbols verified on rendered SSED page K-2 image.",
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P020018S040",
+      "title": "FDA SSED P020018S040 (Zenith Fenestrated)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S040B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P020018S040",
+      "title": "FDA SSED P020018S040 (Zenith Fenestrated)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S040B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P020018S040",
+      "title": "FDA SSED P020018S040 (Zenith Fenestrated)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S040B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P020018S040",
+      "title": "FDA SSED P020018S040 (Zenith Fenestrated)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S040B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P020018S040",
+      "title": "FDA SSED P020018S040 (Zenith Fenestrated)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S040B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:Zenith",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P020018S040",
+      "title": "FDA PMA database record P020018S040 (Zenith Fenestrated AAA)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020018S040"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Zenith",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Zenith",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Zenith",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zbis",
+   "vendor": "Cook",
+   "manufacturer_legal": "William A. Cook Australia",
+   "product": "Zenith Iliac Branch (ZBIS)",
+   "category": "EVAR",
+   "subcategory": "Iliac branch",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 8/8)",
+   "indication": "With Zenith AAA devices and a covered bridging stent: aortoiliac or iliac aneurysms, preserving internal iliac flow when the common iliac distal seal is insufficient.",
+   "anatomy": {
+    "common_iliac_diameter_at_internal_iliac_min_mm": 16,
+    "external_iliac_fixation": "length >=20 mm, diameter 8-11 mm (outer wall)",
+    "internal_iliac_segment": "length >=10 mm (20-30 preferred), diameter 7-10 mm (outer wall)",
+    "access": "20 Fr (7.7 mm OD)"
+   },
+   "sizes": {
+    "delivery_system": "20 Fr (6.7 mm ID / 7.7 mm OD)"
+   },
+   "fixation": null,
+   "materials": "Woven polyester, stainless steel and nitinol Cook Z-stents, nitinol reinforcement rings, polyester/polypropylene sutures",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P020018",
+    "fda_supplement": "S064",
+    "fda_supplement_date": "2025-05-30"
+   },
+   "catalog_prefixes": [
+    "ZBIS"
+   ],
+   "gudid": {
+    "brand": "COOK",
+    "n_di_ZBIS": 8
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P020018S064",
+      "title": "FDA SSED P020018S064 (Zenith Iliac Branch)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S064B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P020018S064",
+      "title": "FDA SSED P020018S064 (Zenith Iliac Branch)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S064B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P020018S064",
+      "title": "FDA SSED P020018S064 (Zenith Iliac Branch)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S064B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P020018S064",
+      "title": "FDA SSED P020018S064 (Zenith Iliac Branch)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S064B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:COOK",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P020018S064",
+      "title": "FDA PMA database record P020018S064 (Zenith Iliac Branch)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P020018S064"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:COOK",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:COOK",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:COOK",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zenith-alpha-thoracic",
+   "vendor": "Cook",
+   "manufacturer_legal": "William Cook Europe ApS",
+   "product": "Zenith Alpha Thoracic Endovascular Graft",
+   "category": "TEVAR",
+   "subcategory": "Thoracic",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID: 190 of 204 DIs)",
+   "indication": "Isolated lesions of the descending thoracic aorta (not including dissections).",
+   "anatomy": {
+    "fixation_site_length_min_mm": 20,
+    "aortic_diameter_mm": "15-42 (outer wall to outer wall)"
+   },
+   "sizes": {
+    "delivery_system_fr": [
+     16,
+     18,
+     20
+    ]
+   },
+   "fixation": "Proximal uncovered stent + internal sealing stent with barbs; distal uncovered stent with barbs",
+   "materials": "Nitinol stents, polyester graft, polyester and polypropylene sutures",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P140016",
+    "fda_original_date": "2015-09-15"
+   },
+   "catalog_prefixes": [
+    "ZTA-P",
+    "ZTA-PT",
+    "ZTA-D",
+    "ZTA-DE",
+    "ZTA2-PT"
+   ],
+   "gudid": {
+    "brand": "Zenith Alpha",
+    "n_di": 204,
+    "in_commercial_distribution": 190
+   },
+   "notes": "GUDID also lists 'Zenith Alpha 2' proximal tapered components (ZTA2-PT); not researched as a separate row yet.",
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P140016",
+      "title": "FDA SSED P140016 (Zenith Alpha Thoracic)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140016B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P140016",
+      "title": "FDA SSED P140016 (Zenith Alpha Thoracic)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140016B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P140016",
+      "title": "FDA SSED P140016 (Zenith Alpha Thoracic)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140016B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P140016",
+      "title": "FDA SSED P140016 (Zenith Alpha Thoracic)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140016B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P140016",
+      "title": "FDA SSED P140016 (Zenith Alpha Thoracic)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140016B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:Zenith Alpha",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Alpha%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P140016",
+      "title": "FDA PMA database record P140016 (Zenith Alpha Thoracic)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P140016"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Zenith Alpha",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Alpha%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Zenith Alpha",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Alpha%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Zenith Alpha",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Alpha%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zenith-tx2",
+   "vendor": "Cook",
+   "manufacturer_legal": "William Cook Europe ApS",
+   "product": "Zenith TX2 TAA Endovascular Graft (Pro-Form)",
+   "category": "TEVAR",
+   "subcategory": "Thoracic",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US (not in distribution)"
+   ],
+   "us_commercial_status": "Not in commercial distribution (GUDID 0/70)",
+   "indication": "Aneurysms or ulcers of the descending thoracic aorta.",
+   "anatomy": {
+    "fixation_site_length_min_mm": 25,
+    "aortic_diameter_mm": "24-38 (outer wall)"
+   },
+   "sizes": {
+    "diameter_mm": "28-42",
+    "delivery_system_fr": {
+     "28-34 mm": 20,
+     "36-42 mm": 22
+    }
+   },
+   "fixation": "Barbs on proximal covered stent and distal bare stent",
+   "materials": "Stainless steel, polyester, solder (tin, silver), polypropylene, nitinol, gold",
+   "mri_status": "MR Conditional (1.5T and 3.0T)",
+   "approvals": {
+    "fda_pma": "P070016",
+    "fda_original_date": "2008-05-21"
+   },
+   "catalog_prefixes": [
+    "ZTEG",
+    "TBE",
+    "ESBE"
+   ],
+   "gudid": {
+    "brand": "Zenith TX2 Pro-Form",
+    "n_di": 70,
+    "in_commercial_distribution": 0
+   },
+   "notes": null,
+   "sources": {
+    "us_commercial_status": [
+     {
+      "id": "udi:Zenith TX2 Pro-Form",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20TX2%20Pro-Form%22&limit=100"
+     }
+    ],
+    "indication": [
+     {
+      "id": "ssed:P070016",
+      "title": "FDA SSED P070016 (Zenith TX2)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf7/P070016B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P070016",
+      "title": "FDA SSED P070016 (Zenith TX2)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf7/P070016B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P070016",
+      "title": "FDA SSED P070016 (Zenith TX2)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf7/P070016B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P070016",
+      "title": "FDA SSED P070016 (Zenith TX2)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf7/P070016B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P070016",
+      "title": "FDA SSED P070016 (Zenith TX2)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf7/P070016B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "ssed:P070016",
+      "title": "FDA SSED P070016 (Zenith TX2)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf7/P070016B.pdf"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P070016",
+      "title": "FDA PMA database record P070016 (Zenith TX2 TAA)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P070016"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Zenith TX2 Pro-Form",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20TX2%20Pro-Form%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Zenith TX2 Pro-Form",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20TX2%20Pro-Form%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zenith-dissection",
+   "vendor": "Cook",
+   "manufacturer_legal": "William Cook Europe ApS",
+   "product": "Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent)",
+   "category": "TEVAR",
+   "subcategory": "Thoracic (dissection)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID)",
+   "indication": "Type B aortic dissection: graft seals entry tears / excludes aneurysm in chronic dissection; bare Dissection Stent supports distal delaminated aorta.",
+   "anatomy": {},
+   "sizes": {
+    "graft_delivery_fr": [
+     20,
+     22
+    ],
+    "dissection_stent_delivery_fr": 16
+   },
+   "fixation": null,
+   "materials": "Graft: woven polyester, stainless steel Cook-Z stents; Dissection Stent: nitinol; polyester/polypropylene sutures; gold",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P180001",
+    "fda_original_date": "2018-12-31"
+   },
+   "catalog_prefixes": [
+    "ZDEG-P",
+    "ZDEG-PT",
+    "ZDES"
+   ],
+   "gudid": {
+    "brand": "COOK",
+    "n_di_P180001": 60
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P180001",
+      "title": "FDA SSED P180001 (Zenith Dissection)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180001B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P180001",
+      "title": "FDA SSED P180001 (Zenith Dissection)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180001B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P180001",
+      "title": "FDA SSED P180001 (Zenith Dissection)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180001B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:COOK",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P180001",
+      "title": "FDA PMA database record P180001 (Zenith Dissection)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P180001"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:COOK",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:COOK",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:COOK",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-zenith-alpha-aaa",
+   "vendor": "Cook",
+   "manufacturer_legal": "William Cook Europe ApS",
+   "product": "Zenith Alpha Abdominal Endovascular Graft",
+   "category": "EVAR",
+   "subcategory": "AAA main body",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "EU/international (no US PMA found)"
+   ],
+   "us_commercial_status": null,
+   "indication": "Abdominal aortic or aortoiliac aneurysms having morphology suitable for endovascular repair.",
+   "anatomy": {},
+   "sizes": {
+    "main_body_diameter_mm": "22-36",
+    "introducer_sheath": "16 Fr (5.3 mm ID / 6.0 mm OD) for 22-32 mm; 17 Fr (5.6 mm ID / 6.5 mm OD) for 36 mm"
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": null,
+   "approvals": {},
+   "catalog_prefixes": [
+    "ZIMB"
+   ],
+   "gudid": null,
+   "notes": "CE certificate not checked.",
+   "sources": {
+    "indication": [
+     {
+      "id": "cook:zalpha_aaa",
+      "title": "Cook Medical EU product page: Zenith Alpha Abdominal Bifurcated Main Body (specifications)",
+      "url": "https://www.cookmedical.eu/products/977b51c2-4dbe-4563-a11a-d53bf34feef6/"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "cook:zalpha_aaa",
+      "title": "Cook Medical EU product page: Zenith Alpha Abdominal Bifurcated Main Body (specifications)",
+      "url": "https://www.cookmedical.eu/products/977b51c2-4dbe-4563-a11a-d53bf34feef6/"
+     },
+     {
+      "id": "cook:zalpha_portfolio",
+      "title": "Cook Medical EU Physician's portfolio D16458 (Zenith Alpha Abdominal introducer diameters)",
+      "url": "https://www.cookmedical.eu/aortic-intervention/wp-content/uploads/sites/4/2015/05/D16458-EN_Int.pdf"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "cook:zalpha_aaa",
+      "title": "Cook Medical EU product page: Zenith Alpha Abdominal Bifurcated Main Body (specifications)",
+      "url": "https://www.cookmedical.eu/products/977b51c2-4dbe-4563-a11a-d53bf34feef6/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cook-tbranch",
+   "vendor": "Cook",
+   "manufacturer_legal": "William A. Cook Australia",
+   "product": "Zenith t-Branch Thoracoabdominal Endovascular Graft",
+   "category": "Complex EVAR",
+   "subcategory": "Branched (TAAA, 4 fixed branches)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "EU/international (no US PMA found)"
+   ],
+   "us_commercial_status": null,
+   "indication": "High-risk patients with thoracoabdominal aneurysms not amenable to open repair, with suitable morphology.",
+   "anatomy": {
+    "proximal_fixation": "length >=25 mm, diameter 24-30 mm (outer wall), angle <90°",
+    "visceral_aorta_diameter_mm": ">25",
+    "celiac_sma_diameter_mm": "6-10",
+    "renal_diameter_mm": "4-8",
+    "access": "iliac/femoral 22 Fr (8.5 mm OD); brachial/axillary 10 or 12 Fr"
+   },
+   "sizes": {
+    "proximal_diameter_mm": 34,
+    "distal_diameter_mm": 18,
+    "body_length_mm": 202,
+    "branches": "celiac 8 mm, SMA 8 mm, renals 6 mm",
+    "introducer": "22 Fr (7.3 mm ID) / 8.5 mm OD"
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": null,
+   "approvals": {},
+   "catalog_prefixes": [
+    "TBRANCH"
+   ],
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "cook:tbranch",
+      "title": "Cook Medical EU product page: Zenith t-Branch (specifications)",
+      "url": "https://www.cookmedical.eu/products/b50ed018-b896-4645-b24f-853a12dfff2c/"
+     },
+     {
+      "id": "cook:tbranch_guide",
+      "title": "Cook Medical 'Guidelines for Planning and Sizing a Zenith t-Branch' handbook",
+      "url": "https://mobileportfolio.cookmedical.com/portfolio/view/16261"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "cook:tbranch_guide",
+      "title": "Cook Medical 'Guidelines for Planning and Sizing a Zenith t-Branch' handbook",
+      "url": "https://mobileportfolio.cookmedical.com/portfolio/view/16261"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "cook:tbranch",
+      "title": "Cook Medical EU product page: Zenith t-Branch (specifications)",
+      "url": "https://www.cookmedical.eu/products/b50ed018-b896-4645-b24f-853a12dfff2c/"
+     },
+     {
+      "id": "cook:tbranch_guide",
+      "title": "Cook Medical 'Guidelines for Planning and Sizing a Zenith t-Branch' handbook",
+      "url": "https://mobileportfolio.cookmedical.com/portfolio/view/16261"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "cook:tbranch",
+      "title": "Cook Medical EU product page: Zenith t-Branch (specifications)",
+      "url": "https://www.cookmedical.eu/products/b50ed018-b896-4645-b24f-853a12dfff2c/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "elx-afx2",
+   "vendor": "Endologix",
+   "manufacturer_legal": "Endologix LLC",
+   "product": "AFX2 Bifurcated Endograft System",
+   "category": "EVAR",
+   "subcategory": "AAA main body (unibody, anatomical fixation)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 81/81)",
+   "indication": null,
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P040002"
+   },
+   "catalog_prefixes": [
+    "BEA"
+   ],
+   "gudid": {
+    "brand": "AFX2 Bifurcated Endograft System",
+    "n_di": 81,
+    "in_commercial_distribution": 81
+   },
+   "notes": "AFX2 approval supplement not identified (first AFX2-named openFDA record is a 30-day notice). Indications/sizes need AFX2 IFU. Older AFX (BA prefix) mostly out of distribution (GUDID 11/127).",
+   "sources": {
+    "mri_status": [
+     {
+      "id": "udi:AFX2 Bifurcated Endograft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P040002",
+      "title": "FDA PMA database record P040002 (Endologix Powerlink/AFX)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P040002"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:AFX2 Bifurcated Endograft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:AFX2 Bifurcated Endograft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:AFX2 Bifurcated Endograft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "elx-vela",
+   "vendor": "Endologix",
+   "manufacturer_legal": "Endologix LLC",
+   "product": "Vela Proximal Endograft System (AFX platform)",
+   "category": "EVAR",
+   "subcategory": "Aortic cuff/extension",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 20/20)",
+   "indication": null,
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P040002"
+   },
+   "catalog_prefixes": null,
+   "gudid": {
+    "brand": "Vela Proximal Endograft System",
+    "n_di": 20,
+    "in_commercial_distribution": 20
+   },
+   "notes": null,
+   "sources": {
+    "mri_status": [
+     {
+      "id": "udi:Vela Proximal Endograft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Vela%20Proximal%20Endograft%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P040002",
+      "title": "FDA PMA database record P040002 (Endologix Powerlink/AFX)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P040002"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Vela Proximal Endograft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Vela%20Proximal%20Endograft%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Vela Proximal Endograft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Vela%20Proximal%20Endograft%20System%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "elx-alto",
+   "vendor": "Endologix",
+   "manufacturer_legal": "Endologix LLC",
+   "product": "Alto Abdominal Stent Graft System",
+   "category": "EVAR",
+   "subcategory": "AAA main body (polymer sealing ring, short neck)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 5 of 10)",
+   "indication": "Infrarenal AAA; polymer sealing ring placed 7 mm below the inferior renal artery.",
+   "anatomy": {
+    "seal_location": "7 mm below inferior renal artery",
+    "neck_diameter_mm": "16-30 (inner wall, at 7 mm below inferior renal)",
+    "neck_angulation_max_deg": 60,
+    "conicity": "<10%",
+    "thrombus": "<=8 mm thick",
+    "iliac_diameter_mm": "8-25 (inner wall)",
+    "iliac_seal_length_min_mm": 10
+   },
+   "sizes": {
+    "aortic_body_stent_diameter_mm": [
+     20,
+     23,
+     26,
+     29,
+     34
+    ],
+    "delivery_od_fr_max": 15.4
+   },
+   "fixation": "Suprarenal: bare proximal stent with 8 anchors",
+   "materials": "Low-permeability PTFE graft, nitinol stent, PEG-based polymer fill, FEP",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P120006",
+    "fda_supplement": "S031",
+    "fda_supplement_date": "2020-03-13"
+   },
+   "catalog_prefixes": [
+    "TV-AB"
+   ],
+   "gudid": {
+    "brand": "Alto™ Abdominal Stent Graft System",
+    "n_di": 10,
+    "in_commercial_distribution": 5
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P120006S031",
+      "title": "FDA SSED P120006S031 (Alto)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P120006S031",
+      "title": "FDA SSED P120006S031 (Alto)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "udi:Alto™ Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     },
+     {
+      "id": "ssed:P120006S031",
+      "title": "FDA SSED P120006S031 (Alto)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P120006S031",
+      "title": "FDA SSED P120006S031 (Alto)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P120006S031",
+      "title": "FDA SSED P120006S031 (Alto)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:Alto™ Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P120006S031",
+      "title": "FDA PMA database record P120006S031 (Alto)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P120006S031"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Alto™ Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Alto™ Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Alto™ Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "elx-ovation-ix",
+   "vendor": "Endologix",
+   "manufacturer_legal": "Endologix LLC / TriVascular",
+   "product": "Ovation iX Abdominal Stent Graft System",
+   "category": "EVAR",
+   "subcategory": "AAA main body (polymer sealing ring)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 5/5)",
+   "indication": null,
+   "anatomy": {},
+   "sizes": {
+    "aortic_body_diameter_mm": [
+     20,
+     23,
+     26,
+     29,
+     34
+    ],
+    "catheter_gauge_fr": [
+     14,
+     15
+    ]
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P120006"
+   },
+   "catalog_prefixes": null,
+   "gudid": {
+    "brand": "Ovation iX Abdominal Stent Graft System",
+    "n_di": 5,
+    "in_commercial_distribution": 5
+   },
+   "notes": "Original Ovation SSED (2012) indications (neck >=7 mm, 16-30 mm, angle by neck length; iliac 8-20 mm) name 'Ovation', not 'Ovation iX' — not applied.",
+   "sources": {
+    "sizes": [
+     {
+      "id": "udi:Ovation iX Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:Ovation iX Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P120006",
+      "title": "FDA PMA database record P120006 (Ovation)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P120006"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Ovation iX Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Ovation iX Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "elx-ovation-ix-iliac",
+   "vendor": "Endologix",
+   "manufacturer_legal": "Endologix LLC",
+   "product": "Ovation iX Iliac Stent Graft (limbs/extensions)",
+   "category": "EVAR",
+   "subcategory": "Iliac limb",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 42 of 84)",
+   "indication": null,
+   "anatomy": {},
+   "sizes": {
+    "stent_diameter_mm": [
+     10,
+     12,
+     14,
+     16,
+     18,
+     22,
+     28
+    ],
+    "stent_length_mm": [
+     45,
+     80,
+     100,
+     120,
+     140,
+     160
+    ],
+    "catheter_gauge_fr": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P120006"
+   },
+   "catalog_prefixes": null,
+   "gudid": {
+    "brand": "Ovation iX Iliac Stent Graft",
+    "n_di": 84,
+    "in_commercial_distribution": 42
+   },
+   "notes": null,
+   "sources": {
+    "sizes": [
+     {
+      "id": "udi:Ovation iX Iliac Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:Ovation iX Iliac Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P120006",
+      "title": "FDA PMA database record P120006 (Ovation)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P120006"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Ovation iX Iliac Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Ovation iX Iliac Stent Graft",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ta-treo",
+   "vendor": "Terumo Aortic",
+   "manufacturer_legal": "Bolton Medical, Inc.",
+   "product": "TREO Abdominal Stent-Graft System",
+   "category": "EVAR",
+   "subcategory": "AAA main body (+ leg extensions, proximal cuffs)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 86 of 172)",
+   "indication": "Infrarenal abdominal aortic and aorto-iliac aneurysms.",
+   "anatomy": {
+    "neck_length_min_mm": 15,
+    "neck_diameter_mm": "17-32",
+    "suprarenal_angulation_max_deg": 45,
+    "infrarenal_angulation_max_deg": 60,
+    "iliac": "ID 8-13 mm with >=10 mm length, or >13-20 mm with >=15 mm length",
+    "min_treatment_length_cm": 13,
+    "min_renal_to_bifurcation_cm": 9
+   },
+   "sizes": {
+    "main_body_proximal_diameter_mm": [
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     33,
+     36
+    ],
+    "leg_extension_distal_diameter_mm": [
+     9,
+     11,
+     13,
+     15,
+     17,
+     20,
+     24
+    ],
+    "leg_extension_length_mm": "80-160",
+    "proximal_cuff_diameter_mm": [
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     33,
+     36
+    ],
+    "straight_extension_diameter_mm": [
+     9,
+     11,
+     13
+    ],
+    "delivery_profile_fr": {
+     "main body / cuff": [
+      18,
+      19
+     ],
+     "legs": [
+      13,
+      14
+     ]
+    }
+   },
+   "fixation": "Suprarenal barbed bare stent + second row of infrarenal barbs; lock stents in leg gates",
+   "materials": "Nitinol stents sutured to woven polyester; Pt-Ir (90/10) markers",
+   "mri_status": "MR Conditional",
+   "approvals": {
+    "fda_pma": "P190015",
+    "fda_original_date": "2020-05-04"
+   },
+   "catalog_prefixes": null,
+   "gudid": {
+    "brand": "TREO Abdominal Stent-Graft System",
+    "n_di": 172,
+    "in_commercial_distribution": 86
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P190015",
+      "title": "FDA SSED P190015 (TREO)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P190015",
+      "title": "FDA SSED P190015 (TREO)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P190015",
+      "title": "FDA SSED P190015 (TREO)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015B.pdf"
+     },
+     {
+      "id": "udi:TREO Abdominal Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P190015",
+      "title": "FDA SSED P190015 (TREO)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P190015",
+      "title": "FDA SSED P190015 (TREO)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "ssed:P190015",
+      "title": "FDA SSED P190015 (TREO)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190015B.pdf"
+     },
+     {
+      "id": "udi:TREO Abdominal Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P190015",
+      "title": "FDA PMA database record P190015 (TREO)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P190015"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:TREO Abdominal Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:TREO Abdominal Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ta-relaypro",
+   "vendor": "Terumo Aortic",
+   "manufacturer_legal": "Bolton Medical, Inc.",
+   "product": "RelayPro Thoracic Stent-Graft System (Bare Stent and NBS)",
+   "category": "TEVAR",
+   "subcategory": "Thoracic",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID: 2,246/2,247 + 141/141 NBS)",
+   "indication": "Fusiform and saccular aneurysms / penetrating atherosclerotic ulcers of the descending thoracic aorta (original US label, P200045).",
+   "anatomy": {
+    "neck_diameter_mm": "20-42",
+    "proximal_neck_length_min_mm": {
+     "Bare Stent 24-28 mm": 15,
+     "Bare Stent 30-38 mm": 20,
+     "Bare Stent 40-46 mm": 25,
+     "NBS 24-38 mm": 25,
+     "NBS 40-46 mm": 30
+    },
+    "distal_neck_length_min_mm": {
+     "24-38 mm": 25,
+     "40-46 mm": 30
+    }
+   },
+   "sizes": {
+    "gudid_diameter_mm": [
+     22,
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42,
+     44,
+     46
+    ],
+    "delivery_od_fr": {
+     "Bare Stent": "19-22",
+     "NBS": "19-23"
+    },
+    "working_length_cm": 90
+   },
+   "fixation": "Proximal bare stent configuration or non-bare-stent (NBS); S-shaped nitinol longitudinal strut",
+   "materials": "Nitinol stents, woven polyester, polyester suture, Pt-Ir markers",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P200045",
+    "fda_original_date": "2021-08-05"
+   },
+   "catalog_prefixes": null,
+   "gudid": {
+    "brand": [
+     "RelayPro Thoracic Stent-Graft System",
+     "RelayPro NBS Thoracic Stent-Graft System"
+    ],
+    "n_di": 2388
+   },
+   "notes": "Later supplements may have added dissection/BTAI indications — not checked yet.",
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P200045",
+      "title": "FDA SSED P200045 (RelayPro)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P200045",
+      "title": "FDA SSED P200045 (RelayPro)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "udi:RelayPro Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     },
+     {
+      "id": "ssed:P200045",
+      "title": "FDA SSED P200045 (RelayPro)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P200045",
+      "title": "FDA SSED P200045 (RelayPro)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P200045",
+      "title": "FDA SSED P200045 (RelayPro)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:RelayPro Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P200045",
+      "title": "FDA PMA database record P200045 (RelayPro)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P200045"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:RelayPro Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     },
+     {
+      "id": "udi:RelayPro NBS Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro NBS Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20NBS%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:RelayPro Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ta-relayplus",
+   "vendor": "Terumo Aortic",
+   "manufacturer_legal": "Bolton Medical, Inc.",
+   "product": "Relay Plus Thoracic Stent-Graft System",
+   "category": "TEVAR",
+   "subcategory": "Thoracic",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "Partially in distribution (GUDID 82 of 164)",
+   "indication": "Fusiform and saccular aneurysms / PAU of the descending thoracic aorta.",
+   "anatomy": {
+    "neck_diameter_mm": "19-42",
+    "proximal_neck_length_mm": "15-25 (by device diameter)",
+    "distal_neck_length_mm": "25-30 (by device diameter)"
+   },
+   "sizes": {
+    "gudid_diameter_mm": [
+     22,
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42,
+     44,
+     46
+    ],
+    "delivery_od_fr": "22-26",
+    "working_length_cm": 90
+   },
+   "fixation": "Proximal bare stent with apex release mechanism",
+   "materials": "Nitinol stents sutured to polyester; nitinol spiral support strut; Pt-Ir markers",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P110038",
+    "fda_original_date": "2012-09-21"
+   },
+   "catalog_prefixes": null,
+   "gudid": {
+    "brand": "Relay Plus Thoracic Stent-Graft System",
+    "n_di": 164,
+    "in_commercial_distribution": 82
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P110038",
+      "title": "FDA SSED P110038 (Relay Plus)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110038B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P110038",
+      "title": "FDA SSED P110038 (Relay Plus)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110038B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "udi:Relay Plus Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     },
+     {
+      "id": "ssed:P110038",
+      "title": "FDA SSED P110038 (Relay Plus)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110038B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P110038",
+      "title": "FDA SSED P110038 (Relay Plus)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110038B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P110038",
+      "title": "FDA SSED P110038 (Relay Plus)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110038B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:Relay Plus Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P110038",
+      "title": "FDA PMA database record P110038 (Relay Plus)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P110038"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Relay Plus Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Relay Plus Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ta-thoraflex",
+   "vendor": "Terumo Aortic",
+   "manufacturer_legal": "Vascutek Ltd.",
+   "product": "Thoraflex Hybrid (Plexus 4 / Ante-Flo)",
+   "category": "Arch (open surgical hybrid)",
+   "subcategory": "Frozen elephant trunk hybrid graft",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": null,
+   "indication": "Open surgical repair/replacement of aortic arch and descending aorta, with or without ascending aorta, for aneurysm and/or dissection.",
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": "Polyester, nitinol, tantalum, bovine-origin material",
+   "mri_status": null,
+   "approvals": {
+    "fda_pma": "P210006",
+    "fda_original_date": "2022-04-19",
+    "product_code": "QSK"
+   },
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": "Open-surgery device; scope decision for Jeff.",
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P210006",
+      "title": "FDA SSED P210006 (Thoraflex Hybrid)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210006B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P210006",
+      "title": "FDA SSED P210006 (Thoraflex Hybrid)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210006B.pdf"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P210006",
+      "title": "FDA PMA database record P210006 (Thoraflex Hybrid)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210006"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ta-anaconda-cm",
+   "vendor": "Terumo Aortic",
+   "manufacturer_legal": "Vascutek Ltd.",
+   "product": "Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",
+   "category": "Complex EVAR",
+   "subcategory": "Fenestrated (custom-made)",
+   "configuration": "custom-made",
+   "markets": [
+    "Outside US only"
+   ],
+   "us_commercial_status": null,
+   "indication": "Custom per prescribing clinician for FEVAR-suitable morphology; also isolated iliac repair.",
+   "anatomy": {
+    "neck_diameter_mm": "16-32.5 (native)",
+    "neck_angulation_max_deg": 90,
+    "iliac_min_diameter_mm": 8.5,
+    "distal_fixation_length_min_mm": 20
+   },
+   "sizes": {
+    "proximal_ring_diameter_mm": "19-36",
+    "peak_to_bifurcation_mm": "25-100 (overall up to 125)",
+    "sheath_od_fr": [
+     20,
+     22
+    ]
+   },
+   "fixation": "Infrarenal: three or four hooks on the proximal ring",
+   "materials": "Woven PET (polyester) body; nitinol ring stents; nitinol-reinforced fenestrations",
+   "mri_status": null,
+   "approvals": {},
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": "Off-the-shelf Anaconda (OLB catalog) not yet researched.",
+   "sources": {
+    "indication": [
+     {
+      "id": "terumo:anaconda_cm",
+      "title": "Terumo Aortic brochure: Anaconda Stent-Graft System (Custom Made) PM-10240",
+      "url": "https://terumoaortic.com/wp-content/uploads/2026/05/Anaconda-Custom-Made-Brochure-A4-PM-10240.pdf"
+     }
+    ],
+    "markets": [
+     {
+      "id": "terumo:anaconda_cm_page",
+      "title": "Terumo Aortic page: Anaconda Custom Made (not available in USA)",
+      "url": "https://terumoaortic.com/custom-solutions/anaconda-custom-made/"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "terumo:anaconda_cm",
+      "title": "Terumo Aortic brochure: Anaconda Stent-Graft System (Custom Made) PM-10240",
+      "url": "https://terumoaortic.com/wp-content/uploads/2026/05/Anaconda-Custom-Made-Brochure-A4-PM-10240.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "terumo:anaconda_cm",
+      "title": "Terumo Aortic brochure: Anaconda Stent-Graft System (Custom Made) PM-10240",
+      "url": "https://terumoaortic.com/wp-content/uploads/2026/05/Anaconda-Custom-Made-Brochure-A4-PM-10240.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "terumo:anaconda_cm",
+      "title": "Terumo Aortic brochure: Anaconda Stent-Graft System (Custom Made) PM-10240",
+      "url": "https://terumoaortic.com/wp-content/uploads/2026/05/Anaconda-Custom-Made-Brochure-A4-PM-10240.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "terumo:anaconda_cm",
+      "title": "Terumo Aortic brochure: Anaconda Stent-Graft System (Custom Made) PM-10240",
+      "url": "https://terumoaortic.com/wp-content/uploads/2026/05/Anaconda-Custom-Made-Brochure-A4-PM-10240.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cordis-incraft",
+   "vendor": "Cordis",
+   "manufacturer_legal": "Cordis US Corp.",
+   "product": "INCRAFT AAA Stent Graft System",
+   "category": "EVAR",
+   "subcategory": "AAA main body (ultra-low profile)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US (approved)"
+   ],
+   "us_commercial_status": "No GUDID records found (US distribution unconfirmed)",
+   "indication": "Infrarenal AAA with adequate but complex iliac/femoral morphology (tortuous, calcified, small).",
+   "anatomy": {
+    "neck_length_min_mm": 10,
+    "neck_diameter_mm": "17-31",
+    "infrarenal_and_suprarenal_angulation_max_deg": 60,
+    "iliac_diameter_mm": "7-22",
+    "iliac_fixation_length_min_mm": 15,
+    "min_treatment_length_mm": 128,
+    "other": "neck suitable for suprarenal fixation"
+   },
+   "sizes": {
+    "bifurcate_diameter_mm": [
+     22,
+     26,
+     30,
+     34
+    ],
+    "bifurcate_delivery_od_fr": {
+     "22/26/30 mm": 14,
+     "34 mm": 16
+    },
+    "iliac_limb_diameter_mm": "10-24",
+    "iliac_delivery_od_fr": {
+     "10-20 mm": 12,
+     "24 mm": 13
+    }
+   },
+   "fixation": "Suprarenal: flared bare transrenal stent with 8 or 10 laser-cut barbs",
+   "materials": "Seamless woven polyester (PET), laser-cut nitinol stent rings, PTFE, tantalum and Pt-Ir markers",
+   "mri_status": "MR Conditional",
+   "approvals": {
+    "fda_pma": "P150002",
+    "fda_original_date": "2018-11-27"
+   },
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P150002",
+      "title": "FDA SSED P150002 (INCRAFT)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150002B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P150002",
+      "title": "FDA SSED P150002 (INCRAFT)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150002B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P150002",
+      "title": "FDA SSED P150002 (INCRAFT)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150002B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P150002",
+      "title": "FDA SSED P150002 (INCRAFT)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150002B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P150002",
+      "title": "FDA SSED P150002 (INCRAFT)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150002B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "ssed:P150002",
+      "title": "FDA SSED P150002 (INCRAFT)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150002B.pdf"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P150002",
+      "title": "FDA PMA database record P150002 (INCRAFT)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P150002"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:search:incraft",
+      "title": "openFDA UDI query brand_name:incraft (returned no matches, 2026-12-01)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name:incraft"
+     }
+    ]
+   }
+  },
+  {
+   "id": "endospan-nexus",
+   "vendor": "Artivion / Endospan",
+   "manufacturer_legal": "Endospan Ltd. (distributed by Artivion)",
+   "product": "NEXUS Aortic Arch Stent Graft System",
+   "category": "TEVAR",
+   "subcategory": "Branched (arch)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": "In commercial distribution (GUDID 65/65)",
+   "indication": "Chronic dissections involving the aortic arch in patients at high risk for open repair.",
+   "anatomy": {
+    "ascending_native_landing": "30-39 mm diameter, >=30 mm length",
+    "ascending_surgical_graft_landing": "26-39 mm diameter, >=30 mm length",
+    "brachiocephalic_landing": "12.5-19.5 mm diameter, >=20 mm length",
+    "descending_landing": "28-42 mm diameter, >=30 mm length"
+   },
+   "sizes": {
+    "delivery_od_fr": 20
+   },
+   "fixation": null,
+   "materials": "Nitinol stents sewn to polyester fabric; tantalum markers",
+   "mri_status": "MR Conditional (GUDID)",
+   "approvals": {
+    "fda_pma": "P250033",
+    "fda_original_date": "2026-04-02",
+    "product_code": "SDZ"
+   },
+   "catalog_prefixes": null,
+   "gudid": {
+    "brand": "NEXUS Aortic Arch Stent Graft System",
+    "n_di": 65,
+    "in_commercial_distribution": 65
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P250033",
+      "title": "FDA SSED P250033 (NEXUS)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250033B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P250033",
+      "title": "FDA SSED P250033 (NEXUS)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250033B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P250033",
+      "title": "FDA SSED P250033 (NEXUS)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250033B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P250033",
+      "title": "FDA SSED P250033 (NEXUS)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250033B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "udi:NEXUS Aortic Arch Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22NEXUS%20Aortic%20Arch%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P250033",
+      "title": "FDA PMA database record P250033 (NEXUS Aortic Arch)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250033"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:NEXUS Aortic Arch Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22NEXUS%20Aortic%20Arch%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:NEXUS Aortic Arch Stent Graft System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22NEXUS%20Aortic%20Arch%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "vendor": [
+     {
+      "id": "art:products",
+      "title": "Artivion products page (aortic portfolio; NEXUS distributed by Artivion, made by Endospan)",
+      "url": "https://www.artivion.com/products/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-etegra",
+   "vendor": "Artivion",
+   "manufacturer_legal": "JOTEC GmbH (Artivion)",
+   "product": "E-tegra Stent Graft System",
+   "category": "EVAR",
+   "subcategory": "AAA main body",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "Outside US (no FDA PMA found)"
+   ],
+   "us_commercial_status": null,
+   "indication": null,
+   "anatomy": {},
+   "sizes": {},
+   "fixation": "Suprarenal: proximal laser-cut stent with hooks",
+   "materials": null,
+   "mri_status": null,
+   "approvals": {},
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": "Specs need E-tegra IFU / sizing sheet.",
+   "sources": {
+    "fixation": [
+     {
+      "id": "art:etegra",
+      "title": "Artivion product page: E-tegra",
+      "url": "https://www.artivion.com/product/e-tegra/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-eliac",
+   "vendor": "Artivion",
+   "manufacturer_legal": "JOTEC GmbH (Artivion)",
+   "product": "E-liac Stent Graft System",
+   "category": "EVAR",
+   "subcategory": "Iliac branch",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "Outside US (no FDA PMA found)"
+   ],
+   "us_commercial_status": null,
+   "indication": "Unilateral or bilateral aorto-iliac or isolated iliac aneurysms (hypogastric preservation).",
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": null,
+   "approvals": {},
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "art:eliac",
+      "title": "Artivion product page: E-liac",
+      "url": "https://www.artivion.com/product/e-liac/"
+     },
+     {
+      "id": "art:products",
+      "title": "Artivion products page (aortic portfolio; NEXUS distributed by Artivion, made by Endospan)",
+      "url": "https://www.artivion.com/products/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-enside",
+   "vendor": "Artivion",
+   "manufacturer_legal": "JOTEC GmbH (Artivion)",
+   "product": "E-nside TAAA Multibranch Stent Graft System",
+   "category": "Complex EVAR",
+   "subcategory": "Branched (inner branch, TAAA)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "Outside US (no FDA PMA found)"
+   ],
+   "us_commercial_status": null,
+   "indication": "Thoracoabdominal aneurysms (pre-cannulated inner-branch off-the-shelf).",
+   "anatomy": {},
+   "sizes": {
+    "precannulation": "four 0.018 in (ID) tubes to the inner branches"
+   },
+   "fixation": null,
+   "materials": null,
+   "mri_status": null,
+   "approvals": {},
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "art:enside",
+      "title": "Artivion product page: E-nside TAAA",
+      "url": "https://www.artivion.com/product/e-nside-taaa/"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "art:enside",
+      "title": "Artivion product page: E-nside TAAA",
+      "url": "https://www.artivion.com/product/e-nside-taaa/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-extra-design",
+   "vendor": "Artivion",
+   "manufacturer_legal": "JOTEC GmbH (Artivion)",
+   "product": "E-xtra Design MultiBranch Stent Graft System",
+   "category": "Complex EVAR",
+   "subcategory": "Branched/fenestrated (custom-made)",
+   "configuration": "custom-made",
+   "markets": [
+    "Outside US"
+   ],
+   "us_commercial_status": null,
+   "indication": "Individual patient-tailored configurations in the thoracoabdominal aorta.",
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": null,
+   "approvals": {},
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "art:products",
+      "title": "Artivion products page (aortic portfolio; NEXUS distributed by Artivion, made by Endospan)",
+      "url": "https://www.artivion.com/products/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-evita-open-neo",
+   "vendor": "Artivion",
+   "manufacturer_legal": "JOTEC GmbH (Artivion)",
+   "product": "E-vita Open Neo Hybrid Stent Graft System",
+   "category": "Arch (open surgical hybrid)",
+   "subcategory": "Frozen elephant trunk hybrid graft",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "Outside US (no FDA PMA found)"
+   ],
+   "us_commercial_status": null,
+   "indication": "Aortic arch and descending thoracic aorta repair with the frozen elephant trunk technique (straight, branched, trifurcated).",
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": null,
+   "mri_status": null,
+   "approvals": {},
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": "Open-surgery device; scope decision for Jeff.",
+   "sources": {
+    "indication": [
+     {
+      "id": "art:evita",
+      "title": "Artivion product page: E-vita Open Neo",
+      "url": "https://www.artivion.com/product/e-vita-open-neo/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-amds",
+   "vendor": "Artivion",
+   "manufacturer_legal": "Artivion, Inc.",
+   "product": "AMDS Hybrid Prosthesis",
+   "category": "Arch (open surgical hybrid)",
+   "subcategory": "Uncovered dissection stent (open-repair adjunct)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US"
+   ],
+   "us_commercial_status": null,
+   "indication": "Acute DeBakey Type I dissection with malperfusion, primary entry tear in ascending aorta, open repair within 0-14 days.",
+   "anatomy": {},
+   "sizes": {},
+   "fixation": null,
+   "materials": "Braided nitinol uncovered stent, PTFE felt cuff, PET sutures",
+   "mri_status": null,
+   "approvals": {
+    "fda_pma": "P250055",
+    "fda_original_date": "2026-06-26",
+    "product_code": "QSK"
+   },
+   "catalog_prefixes": null,
+   "gudid": null,
+   "notes": "Uncovered stent, not a stent graft; scope decision for Jeff.",
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P250055",
+      "title": "FDA SSED P250055 (AMDS)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250055B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P250055",
+      "title": "FDA SSED P250055 (AMDS)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250055B.pdf"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P250055",
+      "title": "FDA PMA database record P250055 (AMDS Hybrid)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250055"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lombard-aorfix",
+   "vendor": "Lombard Medical",
+   "manufacturer_legal": "Lombard Medical Limited",
+   "product": "Aorfix AAA Flexible Stent Graft System",
+   "category": "EVAR",
+   "subcategory": "AAA main body (high neck angulation)",
+   "configuration": "off-the-shelf",
+   "markets": [
+    "US (status uncertain)"
+   ],
+   "us_commercial_status": "GUDID still lists In Commercial Distribution (602 body DIs) — company status needs checking",
+   "indication": "Abdominal aortic and aorto-iliac aneurysms incl. neck angulation up to and including 90°.",
+   "anatomy": {
+    "neck_diameter_mm": "19-29",
+    "neck_length_min_mm": 15,
+    "neck_angulation_max_deg": 90,
+    "common_iliac_diameter_mm": "9-19",
+    "distal_fixation_length_min_mm": 15
+   },
+   "sizes": {
+    "main_body_proximal_diameter_mm": "24-31",
+    "distal_diameter_mm": "10-20 (2 mm steps)",
+    "delivery_fr": {
+     "main body": 22,
+     "contralateral leg": 20
+    }
+   },
+   "fixation": "Infrarenal: four pairs of hooks at proximal end",
+   "materials": "Nitinol stent rings and hooks, polyester graft and sutures, tantalum markers",
+   "mri_status": "MR Conditional",
+   "approvals": {
+    "fda_pma": "P110032",
+    "fda_original_date": "2013-02-14"
+   },
+   "catalog_prefixes": null,
+   "gudid": {
+    "brand": "Aorfix AAA Stent Graft Body with Aorflex Delivery System",
+    "n_di": 602
+   },
+   "notes": null,
+   "sources": {
+    "indication": [
+     {
+      "id": "ssed:P110032",
+      "title": "FDA SSED P110032 (Aorfix)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110032B.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P110032",
+      "title": "FDA SSED P110032 (Aorfix)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110032B.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P110032",
+      "title": "FDA SSED P110032 (Aorfix)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110032B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P110032",
+      "title": "FDA SSED P110032 (Aorfix)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110032B.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "ssed:P110032",
+      "title": "FDA SSED P110032 (Aorfix)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110032B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "ssed:P110032",
+      "title": "FDA SSED P110032 (Aorfix)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110032B.pdf"
+     },
+     {
+      "id": "udi:Aorfix AAA Stent Graft Body with Aorflex Delivery System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Aorfix%20AAA%20Stent%20Graft%20Body%20with%20Aorflex%20Delivery%20System%22&limit=100"
+     }
+    ],
+    "approvals": [
+     {
+      "id": "pma:P110032",
+      "title": "FDA PMA database record P110032 (Aorfix)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P110032"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Aorfix AAA Stent Graft Body with Aorflex Delivery System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Aorfix%20AAA%20Stent%20Graft%20Body%20with%20Aorflex%20Delivery%20System%22&limit=100"
+     }
+    ],
+    "us_commercial_status": [
+     {
+      "id": "udi:Aorfix AAA Stent Graft Body with Aorflex Delivery System",
+      "title": "FDA AccessGUDID via openFDA UDI, brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Aorfix%20AAA%20Stent%20Graft%20Body%20with%20Aorflex%20Delivery%20System%22&limit=100"
+     }
+    ]
+   }
+  }
+ ]
+}

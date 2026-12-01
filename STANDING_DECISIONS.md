@@ -1,0 +1,12 @@
+# STANDING DECISIONS — Endovascular Grafts guide
+- 2026-12-01 Sources: official only (FDA PMA database/SSED on accessdata.fda.gov, AccessGUDID via openFDA, manufacturer site/IFU, CMS code files, PubMed/journal for studies). The source must name the exact model. Never copy from sibling models or infer. No third-party mirrors.
+- 2026-12-01 No pricing, Vizient or contract terms anywhere.
+- 2026-12-01 Zenith Flex and Ovation iX: facts from FDA summaries naming a different model ("Zenith AAA", "Ovation") stay blank.
+- 2026-12-01 Cook catalog numbers are not decoded into sizes. The catalog # decoder matches only verified prefixes to a product family.
+- 2026-12-01 Discontinued, not-in-distribution and non-US devices stay as rows with a clear status label (e.g. "Not in US commercial distribution per GUDID", "Not FDA approved (no US PMA found)").
+- 2026-12-01 Open hybrid arch (frozen elephant trunk) devices and AMDS are kept in their own category, "Open hybrid arch & AMDS".
+- 2026-12-01 Pieces per case: journal studies and FDA SSED figures are shown in separately labeled sections, each cited, and never averaged together.
+- 2026-12-01 CE-mark fields are hidden for now.
+- 2026-12-01 Codes page: CMS short descriptors only, with an AMA copyright notice for CPT. No payment amounts.
+- 2026-12-01 Title "Endovascular Grafts (EVAR/TEVAR)", repo jeffmcd83/endovascular-compare, URL https://jeffmcd83.github.io/endovascular-compare/.
+- Release to root, guides.json registration and rebuilding other guides only with Jeff's approval.
