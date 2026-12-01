@@ -22,3 +22,8 @@ Preview: https://jeffmcd83.github.io/endovascular-compare/preview/  ·  Root (no
 
 ## Data rules
 See STANDING_DECISIONS.md. Official sources naming the exact model only; blank = not verified; no pricing or contract terms.
+
+## Source-link notes
+- FDA PMA database pages (`cfpma/pma.cfm?id=…`) return HTTP 400 to automated fetchers (bot protection), but they open normally in a browser. The URL format is the FDA's own. SSED PDFs (`cdrh_docs/…`) fetch fine.
+- openFDA UDI links for brands containing ®/™ were switched to AccessGUDID search pages (openFDA rejects those exact-match queries). The INCRAFT openFDA link intentionally returns "No matches found" (HTTP 404), which is the evidence for "no GUDID records".
+- PubMed and jvascsurg.org may answer 203/403 to bots; they work in a browser.

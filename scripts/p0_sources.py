@@ -3,7 +3,10 @@ PMA = lambda n: f"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.c
 def SSED(n):
     yy = n[1:3]; d = 'pdf'+(yy[1] if yy[0]=='0' else yy)
     return f"https://www.accessdata.fda.gov/cdrh_docs/{d}/{n}B.pdf"
-UDI = lambda b: "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22"+urllib.parse.quote(b)+"%22&limit=100"
+def UDI(b):
+    # openFDA rejects exact-match searches containing (R)/(TM) symbols (HTTP 400); link those brands to the AccessGUDID search page instead
+    if any(ord(c)>127 for c in b): return "https://accessgudid.nlm.nih.gov/devices/search?query="+urllib.parse.quote_plus(''.join(c for c in b if ord(c)<128).strip())
+    return "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22"+urllib.parse.quote(b)+"%22&limit=100"
 SRC = {}
 def s(id_, title, url): SRC[id_] = {"title": title, "url": url}
 for n,t in [("P100021","Endurant"),("P100021S011","Endurant II"),("P100021S039","Endurant IIs"),("P100040","Valiant Thoracic"),("P100040S012","Valiant Captivia"),("P100040S036","Valiant Navion"),
@@ -20,7 +23,7 @@ for b in ["Endurant® II","Endurant® IIs","VALIANT® Captivia","Valiant Navion�
           "GORE TAG Conformable Thoracic Stent Graft","GORE TAG Conformable Thoracic Endoprosthesis","GORE TAG Thoracic Branch Endoprosthesis","GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis","Zenith","COOK","Zenith Alpha","Zenith Flex","Zenith Spiral-Z","Zenith Renu","Zenith TX2 Pro-Form",
           "AFX2 Bifurcated Endograft System","Alto™ Abdominal Stent Graft System","Ovation iX Abdominal Stent Graft System","Ovation iX Iliac Stent Graft","TREO Abdominal Stent-Graft System","RelayPro Thoracic Stent-Graft System","RelayPro NBS Thoracic Stent-Graft System","Relay Plus Thoracic Stent-Graft System",
           "NEXUS Aortic Arch Stent Graft System","Aorfix AAA Stent Graft Body with Aorflex Delivery System","Vela Proximal Endograft System"]:
-    s("udi:"+b, f"FDA AccessGUDID via openFDA UDI, brand \"{b}\" (device_sizes, mri_safety, distribution status, catalog numbers)", UDI(b))
+    s("udi:"+b, f"FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"{b}\" (device_sizes, mri_safety, distribution status, catalog numbers)", UDI(b))
 s("mdt:endurant","Medtronic US HCP page: Endurant II/IIs (indications, ordering tables, MRI)","https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/endurant-ii-stent-graft-system.html")
 s("mdt:captivia","Medtronic US HCP page: Valiant with Captivia (indications, ordering tables)","https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/valiant-thoracic-stent-graft-with-captivia-delivery-system.html")
 s("mdt:navion","Medtronic US page: Valiant Navion recall information (global voluntary recall Feb 2021)","https://www.medtronic.com/en-us/healthcare-professionals/products/cardiovascular/aortic/aortic-stent-grafts/valiant-navion-thoracic-stent-graft-system.html")

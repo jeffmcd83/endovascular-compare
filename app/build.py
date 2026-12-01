@@ -2,7 +2,7 @@ import json,os,re,hashlib,datetime,sys,html
 R='/workspace/endovascular-specs/';OUT=R+'site/preview';sys.path.insert(0,R+'app')
 import status as ST
 os.makedirs(OUT+'/data',exist_ok=True)
-PASS='01'
+PASS='02'
 P=json.load(open(R+'verified/products.json'))['products']
 CODES=json.load(open(R+'verified/codes.json'));PPC=json.load(open(R+'verified/pieces_per_case.json'))
 SUPORDER=['Medtronic','Gore','Cook','Endologix','Terumo Aortic','Cordis','Artivion','Artivion / Endospan','Lombard Medical']

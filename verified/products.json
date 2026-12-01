@@ -137,8 +137,8 @@
      },
      {
       "id": "udi:Endurant® II",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+II"
      }
     ],
     "approvals": [
@@ -161,22 +161,22 @@
      },
      {
       "id": "udi:Endurant® II",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+II"
      }
     ],
     "gudid": [
      {
       "id": "udi:Endurant® II",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+II"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Endurant® II",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+II"
      }
     ]
    }
@@ -286,8 +286,8 @@
      },
      {
       "id": "udi:Endurant® IIs",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20IIs%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+IIs"
      }
     ],
     "approvals": [
@@ -305,22 +305,22 @@
      },
      {
       "id": "udi:Endurant® IIs",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20IIs%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+IIs"
      }
     ],
     "gudid": [
      {
       "id": "udi:Endurant® IIs",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20IIs%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+IIs"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Endurant® IIs",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20IIs%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® IIs\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+IIs"
      }
     ]
    }
@@ -493,8 +493,8 @@
      },
      {
       "id": "udi:Endurant® II",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Endurant® II\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Endurant+II"
      }
     ],
     "approvals": [
@@ -761,8 +761,8 @@
     "mri_status": [
      {
       "id": "udi:VALIANT® Captivia",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22VALIANT%C2%AE%20Captivia%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=VALIANT+Captivia"
      }
     ],
     "approvals": [
@@ -780,22 +780,22 @@
      },
      {
       "id": "udi:VALIANT® Captivia",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22VALIANT%C2%AE%20Captivia%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=VALIANT+Captivia"
      }
     ],
     "gudid": [
      {
       "id": "udi:VALIANT® Captivia",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22VALIANT%C2%AE%20Captivia%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=VALIANT+Captivia"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:VALIANT® Captivia",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22VALIANT%C2%AE%20Captivia%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"VALIANT® Captivia\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=VALIANT+Captivia"
      }
     ]
    }
@@ -867,8 +867,8 @@
      },
      {
       "id": "udi:Valiant Navion™",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Valiant%20Navion%E2%84%A2%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Valiant+Navion"
      }
     ],
     "indication": [
@@ -914,8 +914,8 @@
      },
      {
       "id": "udi:Valiant Navion™",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Valiant%20Navion%E2%84%A2%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Valiant+Navion"
      }
     ],
     "approvals": [
@@ -928,15 +928,15 @@
     "catalog_prefixes": [
      {
       "id": "udi:Valiant Navion™",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Valiant%20Navion%E2%84%A2%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Valiant+Navion"
      }
     ],
     "gudid": [
      {
       "id": "udi:Valiant Navion™",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Valiant%20Navion%E2%84%A2%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Valiant Navion™\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Valiant+Navion"
      }
     ]
    }
@@ -1040,12 +1040,12 @@
     "sizes": [
      {
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
      },
      {
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis with C3 Delivery",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%20with%20C3%20Delivery%22&limit=100"
      }
     ],
@@ -1066,7 +1066,7 @@
     "mri_status": [
      {
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
      }
     ],
@@ -1080,31 +1080,31 @@
     "catalog_prefixes": [
      {
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
      },
      {
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis with C3 Delivery",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%20with%20C3%20Delivery%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
      },
      {
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis with C3 Delivery",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%20with%20C3%20Delivery%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%22&limit=100"
      }
     ]
@@ -1220,12 +1220,12 @@
     "sizes": [
      {
       "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
      },
      {
       "id": "udi:GORE EXCLUDER Conf AAA Endo - Aortic Extender",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Aortic Extender\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Conf AAA Endo - Aortic Extender\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Aortic%20Extender%22&limit=100"
      },
      {
@@ -1266,7 +1266,7 @@
      },
      {
       "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
      }
     ],
@@ -1285,26 +1285,26 @@
     "catalog_prefixes": [
      {
       "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
      },
      {
       "id": "udi:GORE EXCLUDER Conf AAA Endo - Aortic Extender",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Aortic Extender\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Conf AAA Endo - Aortic Extender\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Aortic%20Extender%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Conf AAA Endo - Trunk-Ipsilateral\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Conf%20AAA%20Endo%20-%20Trunk-Ipsilateral%22&limit=100"
      }
     ]
@@ -1391,7 +1391,7 @@
      },
      {
       "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
      }
     ],
@@ -1417,7 +1417,7 @@
      },
      {
       "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
      }
     ],
@@ -1431,21 +1431,21 @@
     "catalog_prefixes": [
      {
       "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:GORE EXCLUDER Iliac Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER Iliac Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20Iliac%20Branch%20Endoprosthesis%22&limit=100"
      }
     ]
@@ -1533,12 +1533,12 @@
      },
      {
       "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
      },
      {
       "id": "udi:GORE TAG Conformable Thoracic Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Conformable Thoracic Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Endoprosthesis%22&limit=100"
      }
     ],
@@ -1552,7 +1552,7 @@
     "mri_status": [
      {
       "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
      }
     ],
@@ -1571,26 +1571,26 @@
     "catalog_prefixes": [
      {
       "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
      },
      {
       "id": "udi:GORE TAG Conformable Thoracic Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Conformable Thoracic Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Endoprosthesis%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:GORE TAG Conformable Thoracic Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Conformable Thoracic Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Conformable%20Thoracic%20Stent%20Graft%22&limit=100"
      }
     ]
@@ -1694,7 +1694,7 @@
      },
      {
       "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
      }
     ],
@@ -1708,7 +1708,7 @@
     "mri_status": [
      {
       "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
      }
     ],
@@ -1727,21 +1727,21 @@
     "catalog_prefixes": [
      {
       "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:GORE TAG Thoracic Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE TAG Thoracic Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20TAG%20Thoracic%20Branch%20Endoprosthesis%22&limit=100"
      }
     ]
@@ -1816,8 +1816,8 @@
      },
      {
       "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=GORE+EXCLUDER+Thoracoabdominal+Branch+Endoprosthesis"
      }
     ],
     "fixation": [
@@ -1837,8 +1837,8 @@
     "mri_status": [
      {
       "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=GORE+EXCLUDER+Thoracoabdominal+Branch+Endoprosthesis"
      },
      {
       "id": "ssed:P230023",
@@ -1856,22 +1856,22 @@
     "catalog_prefixes": [
      {
       "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=GORE+EXCLUDER+Thoracoabdominal+Branch+Endoprosthesis"
      }
     ],
     "gudid": [
      {
       "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=GORE+EXCLUDER+Thoracoabdominal+Branch+Endoprosthesis"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%C2%AE%20EXCLUDER%C2%AE%20Thoracoabdominal%20Branch%20Endoprosthesis%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=GORE+EXCLUDER+Thoracoabdominal+Branch+Endoprosthesis"
      }
     ]
    }
@@ -1915,7 +1915,7 @@
     "mri_status": [
      {
       "id": "udi:Zenith Flex",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
      }
     ],
@@ -1929,21 +1929,21 @@
     "catalog_prefixes": [
      {
       "id": "udi:Zenith Flex",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:Zenith Flex",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Zenith Flex",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
      }
     ]
@@ -1983,7 +1983,7 @@
     "mri_status": [
      {
       "id": "udi:Zenith",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
      }
     ],
@@ -1997,14 +1997,14 @@
     "catalog_prefixes": [
      {
       "id": "udi:Zenith",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Zenith",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
      }
     ]
@@ -2042,28 +2042,28 @@
     "mri_status": [
      {
       "id": "udi:Zenith Spiral-Z",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Spiral-Z%22&limit=100"
      }
     ],
     "catalog_prefixes": [
      {
       "id": "udi:Zenith Spiral-Z",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Spiral-Z%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:Zenith Spiral-Z",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Spiral-Z%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Zenith Spiral-Z",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Spiral-Z\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Spiral-Z%22&limit=100"
      }
     ]
@@ -2102,28 +2102,28 @@
     "mri_status": [
      {
       "id": "udi:Zenith Renu",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Renu%22&limit=100"
      }
     ],
     "catalog_prefixes": [
      {
       "id": "udi:Zenith Renu",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Renu%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:Zenith Renu",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Renu%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Zenith Renu",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Renu\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Renu%22&limit=100"
      }
     ]
@@ -2208,7 +2208,7 @@
     "mri_status": [
      {
       "id": "udi:Zenith",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
      }
     ],
@@ -2222,21 +2222,21 @@
     "catalog_prefixes": [
      {
       "id": "udi:Zenith",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:Zenith",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Zenith",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
      }
     ]
@@ -2312,7 +2312,7 @@
     "mri_status": [
      {
       "id": "udi:COOK",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
      }
     ],
@@ -2326,21 +2326,21 @@
     "catalog_prefixes": [
      {
       "id": "udi:COOK",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:COOK",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:COOK",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
      }
     ]
@@ -2429,7 +2429,7 @@
     "mri_status": [
      {
       "id": "udi:Zenith Alpha",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Alpha%22&limit=100"
      }
     ],
@@ -2443,21 +2443,21 @@
     "catalog_prefixes": [
      {
       "id": "udi:Zenith Alpha",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Alpha%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:Zenith Alpha",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Alpha%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Zenith Alpha",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Alpha\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Alpha%22&limit=100"
      }
     ]
@@ -2509,7 +2509,7 @@
     "us_commercial_status": [
      {
       "id": "udi:Zenith TX2 Pro-Form",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20TX2%20Pro-Form%22&limit=100"
      }
     ],
@@ -2565,14 +2565,14 @@
     "catalog_prefixes": [
      {
       "id": "udi:Zenith TX2 Pro-Form",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20TX2%20Pro-Form%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:Zenith TX2 Pro-Form",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith TX2 Pro-Form\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20TX2%20Pro-Form%22&limit=100"
      }
     ]
@@ -2641,7 +2641,7 @@
     "mri_status": [
      {
       "id": "udi:COOK",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
      }
     ],
@@ -2655,21 +2655,21 @@
     "catalog_prefixes": [
      {
       "id": "udi:COOK",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:COOK",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:COOK",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
      }
     ]
@@ -2842,7 +2842,7 @@
     "mri_status": [
      {
       "id": "udi:AFX2 Bifurcated Endograft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
      }
     ],
@@ -2856,21 +2856,21 @@
     "catalog_prefixes": [
      {
       "id": "udi:AFX2 Bifurcated Endograft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
      }
     ],
     "gudid": [
      {
       "id": "udi:AFX2 Bifurcated Endograft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:AFX2 Bifurcated Endograft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
      }
     ]
@@ -2908,7 +2908,7 @@
     "mri_status": [
      {
       "id": "udi:Vela Proximal Endograft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Vela%20Proximal%20Endograft%20System%22&limit=100"
      }
     ],
@@ -2922,14 +2922,14 @@
     "gudid": [
      {
       "id": "udi:Vela Proximal Endograft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Vela%20Proximal%20Endograft%20System%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Vela Proximal Endograft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Vela%20Proximal%20Endograft%20System%22&limit=100"
      }
     ]
@@ -3002,8 +3002,8 @@
     "sizes": [
      {
       "id": "udi:Alto™ Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Alto+Abdominal+Stent+Graft+System"
      },
      {
       "id": "ssed:P120006S031",
@@ -3028,8 +3028,8 @@
     "mri_status": [
      {
       "id": "udi:Alto™ Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Alto+Abdominal+Stent+Graft+System"
      }
     ],
     "approvals": [
@@ -3042,22 +3042,22 @@
     "catalog_prefixes": [
      {
       "id": "udi:Alto™ Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Alto+Abdominal+Stent+Graft+System"
      }
     ],
     "gudid": [
      {
       "id": "udi:Alto™ Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Alto+Abdominal+Stent+Graft+System"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Alto™ Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
-      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Alto%E2%84%A2%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Alto™ Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://accessgudid.nlm.nih.gov/devices/search?query=Alto+Abdominal+Stent+Graft+System"
      }
     ]
    }
@@ -3106,14 +3106,14 @@
     "sizes": [
      {
       "id": "udi:Ovation iX Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
      }
     ],
     "mri_status": [
      {
       "id": "udi:Ovation iX Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
      }
     ],
@@ -3127,14 +3127,14 @@
     "gudid": [
      {
       "id": "udi:Ovation iX Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Ovation iX Abdominal Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
      }
     ]
@@ -3197,14 +3197,14 @@
     "sizes": [
      {
       "id": "udi:Ovation iX Iliac Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
      }
     ],
     "mri_status": [
      {
       "id": "udi:Ovation iX Iliac Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
      }
     ],
@@ -3218,14 +3218,14 @@
     "gudid": [
      {
       "id": "udi:Ovation iX Iliac Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Ovation iX Iliac Stent Graft",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
      }
     ]
@@ -3337,7 +3337,7 @@
      },
      {
       "id": "udi:TREO Abdominal Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
      }
     ],
@@ -3363,7 +3363,7 @@
      },
      {
       "id": "udi:TREO Abdominal Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
      }
     ],
@@ -3377,14 +3377,14 @@
     "gudid": [
      {
       "id": "udi:TREO Abdominal Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:TREO Abdominal Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
      }
     ]
@@ -3473,7 +3473,7 @@
     "sizes": [
      {
       "id": "udi:RelayPro Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
      },
      {
@@ -3499,7 +3499,7 @@
     "mri_status": [
      {
       "id": "udi:RelayPro Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
      }
     ],
@@ -3513,19 +3513,19 @@
     "gudid": [
      {
       "id": "udi:RelayPro Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
      },
      {
       "id": "udi:RelayPro NBS Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro NBS Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"RelayPro NBS Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20NBS%20Thoracic%20Stent-Graft%20System%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:RelayPro Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
      }
     ]
@@ -3600,7 +3600,7 @@
     "sizes": [
      {
       "id": "udi:Relay Plus Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
      },
      {
@@ -3626,7 +3626,7 @@
     "mri_status": [
      {
       "id": "udi:Relay Plus Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
      }
     ],
@@ -3640,14 +3640,14 @@
     "gudid": [
      {
       "id": "udi:Relay Plus Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Relay Plus Thoracic Stent-Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
      }
     ]
@@ -3959,7 +3959,7 @@
     "mri_status": [
      {
       "id": "udi:NEXUS Aortic Arch Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22NEXUS%20Aortic%20Arch%20Stent%20Graft%20System%22&limit=100"
      }
     ],
@@ -3973,14 +3973,14 @@
     "gudid": [
      {
       "id": "udi:NEXUS Aortic Arch Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22NEXUS%20Aortic%20Arch%20Stent%20Graft%20System%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:NEXUS Aortic Arch Stent Graft System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"NEXUS Aortic Arch Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22NEXUS%20Aortic%20Arch%20Stent%20Graft%20System%22&limit=100"
      }
     ],
@@ -4302,7 +4302,7 @@
      },
      {
       "id": "udi:Aorfix AAA Stent Graft Body with Aorflex Delivery System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Aorfix%20AAA%20Stent%20Graft%20Body%20with%20Aorflex%20Delivery%20System%22&limit=100"
      }
     ],
@@ -4316,14 +4316,14 @@
     "gudid": [
      {
       "id": "udi:Aorfix AAA Stent Graft Body with Aorflex Delivery System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Aorfix%20AAA%20Stent%20Graft%20Body%20with%20Aorflex%20Delivery%20System%22&limit=100"
      }
     ],
     "us_commercial_status": [
      {
       "id": "udi:Aorfix AAA Stent Graft Body with Aorflex Delivery System",
-      "title": "FDA AccessGUDID via openFDA UDI, brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Aorfix%20AAA%20Stent%20Graft%20Body%20with%20Aorflex%20Delivery%20System%22&limit=100"
      }
     ]
