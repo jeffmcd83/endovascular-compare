@@ -2,7 +2,7 @@ import json,os,re,hashlib,datetime,sys,html
 R='/workspace/endovascular-specs/';OUT=R+'site/preview';sys.path.insert(0,R+'app')
 import status as ST
 os.makedirs(OUT+'/data',exist_ok=True)
-PASS='03'
+PASS='04'
 P=json.load(open(R+'verified/products.json'))['products']
 CODES=json.load(open(R+'verified/codes.json'));PPC=json.load(open(R+'verified/pieces_per_case.json'))
 SUPORDER=['Medtronic','Gore','Cook','Endologix','Terumo Aortic','Cordis','Artivion','Artivion / Endospan','Lombard Medical']
@@ -73,7 +73,7 @@ def guides_html():
         if g['id']==me['id']: li.append(f'<li class="cur"><a href="{E(me["preview_url"])}" aria-current="page">{E(me["title"])}</a></li>')
         elif g.get('status')=='live' and g.get('url'): li.append(f'<li><a href="{E(g["url"])}">{E(g["title"])}</a></li>')
         else: li.append(f'<li class="soon" aria-disabled="true">{E(g["title"])}<small>coming soon</small></li>')
-    return '<details id="gd"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list">'+''.join(li)+'</ul></details>'
+    return '<details id="gd" class="gh-guides"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list">'+''.join(li)+'</ul></details>'
 G=guides_html()
 def dump(n,o):
     s=json.dumps(o,ensure_ascii=False,separators=(',',':'));open(f'{OUT}/data/{n}','w').write(s);return s

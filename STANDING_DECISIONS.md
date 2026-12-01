@@ -11,3 +11,4 @@
 - 2026-12-01 Title "Endovascular Grafts (EVAR/TEVAR)", repo jeffmcd83/endovascular-compare, URL https://jeffmcd83.github.io/endovascular-compare/.
 - Release to root, guides.json registration and rebuilding other guides only with Jeff's approval.
 - 2026-12-01 Priority: CE-mark and non-US device data are lowest priority (Jeff). Released as v1.0 on 2026-12-01 with Jeff's approval; registered in /workspace/guides.json.
+- 2026-12-01 Preview pass 04: common header layout from /workspace/guide-layout-audit/LAYOUT_SPEC.md applied to this guide only (preview). Root not released.
