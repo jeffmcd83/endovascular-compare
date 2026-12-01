@@ -1,6 +1,6 @@
 # STANDING DECISIONS — Endovascular Grafts guide
 - 2026-12-01 Sources: official only (FDA PMA database/SSED on accessdata.fda.gov, AccessGUDID via openFDA, manufacturer site/IFU, CMS code files, PubMed/journal for studies). The source must name the exact model. Never copy from sibling models or infer. No third-party mirrors.
-- 2026-12-01 No pricing, Vizient or contract terms anywhere.
+- 2026-12-01 No pricing or contract terms anywhere.
 - 2026-12-01 Zenith Flex and Ovation iX: facts from FDA summaries naming a different model ("Zenith AAA", "Ovation") stay blank.
 - 2026-12-01 Cook catalog numbers are not decoded into sizes. The catalog # decoder matches only verified prefixes to a product family.
 - 2026-12-01 Discontinued, not-in-distribution and non-US devices stay as rows with a clear status label (e.g. "Not in US commercial distribution per GUDID", "Not FDA approved (no US PMA found)").
