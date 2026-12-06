@@ -8,9 +8,9 @@
 - 2026-12-01 Pieces per case: journal studies and FDA SSED figures are shown in separately labeled sections, each cited, and never averaged together.
 - 2026-12-01 CE-mark fields are hidden for now.
 - 2026-12-01 Codes page: CMS short descriptors only, with an AMA copyright notice for CPT. No payment amounts.
-- 2026-12-01 Title "Endovascular Grafts (EVAR/TEVAR)", repo jeffmcd83/endovascular-compare. Live URL since 2026-12-06: https://endovascular.cardiocrossreference.com (was GitHub Pages).
+- 2026-12-01 Title "Endovascular Grafts (EVAR/TEVAR)", repo jeffmcd83/endovascular-compare. Live URL since 2026-12-06: https://evar.cardiocrossreference.com (was GitHub Pages).
 - Release to root, guides.json registration and rebuilding other guides only with Jeff's approval.
 - 2026-12-01 Priority: CE-mark and non-US device data are lowest priority (Jeff). Released as v1.0 on 2026-12-01 with Jeff's approval; registered in /workspace/guides.json.
 - 2026-12-01 Preview pass 04: common header layout from /workspace/guide-layout-audit/LAYOUT_SPEC.md applied to this guide only (preview). Root not released.
 - 2026-12-01 Preview pass 05 / v1.1: Compact view at ≥768px gives vendor columns a 176px min-width, extra padding and horizontal scroll so they are no longer cramped; phone compact is unchanged.
-- 2026-12-06 Hosting is Cloudflare at https://endovascular.cardiocrossreference.com (domain root, not a /endovascular-compare/ subpath). Always use the cardiocrossreference.com URLs in /workspace/guides.json for cross-guide links, canonical, og:url, and share links. Never use github.io.
+- 2026-12-06 Hosting is Cloudflare at https://evar.cardiocrossreference.com (domain root, not a /endovascular-compare/ subpath). Always use the short cardiocrossreference.com slugs — CRM at the apex, EP at ep, Coronary at ci, Structural at sh, Endovascular at evar — for cross-guide links, canonical, og:url, and share links. Never use github.io or the long names (coronary., structural., endovascular.).

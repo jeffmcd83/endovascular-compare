@@ -6,4 +6,4 @@ git subtree split --prefix site preview-pass01 -b rb && git push -f origin rb:gh
 git checkout preview-pass01 -- site && git commit -qm "Rollback site to pass01"   # so the next publish doesn't re-push the bad build
 ```
 After the first release, `stable` will mark the last known-good live state (and `live-stable` the gh-pages commit).
-Verify: open https://endovascular.cardiocrossreference.com (and /preview/ if rolling back a preview) and refresh once; check the pass label in the header.
+Verify: open https://evar.cardiocrossreference.com (and /preview/ if rolling back a preview) and refresh once; check the pass label in the header.

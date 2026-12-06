@@ -82,8 +82,8 @@ tpl=open(R+'app/template.html').read();sub=open(R+'app/subpage.html').read()
 ver=hashlib.md5((a+b+c+tpl+sub+G+open(R+'app/base.css').read()).encode()).hexdigest()[:8]
 CSS=open(R+'app/base.css').read()
 def nav(cur): return ''.join(f'<a href="{h}"'+(' class="on" aria-current="page"' if h==cur else '')+f'>{t}</a>' for h,t in [('./','Compare'),('pieces.html','Pieces per case'),('codes.html','Codes')])
-# Live site is https://endovascular.cardiocrossreference.com (domain root). Never use github.io.
-SITE=(me.get('url') or 'https://endovascular.cardiocrossreference.com/').rstrip('/')+'/'
+# Live site is https://evar.cardiocrossreference.com (domain root). Never use github.io or the long slugs (endovascular., coronary., structural.).
+SITE=(me.get('url') or 'https://evar.cardiocrossreference.com/').rstrip('/')+'/'
 def fill(t,title,body='',cur='./'):
     canon=SITE+'preview/' if cur=='./' else SITE+'preview/'+cur
     return t.replace('__CSS__',CSS).replace('__NAV__',nav(cur)).replace('__VER__',ver).replace('__BUILT__',core['built']).replace('__PASS__',PASS).replace('__GUIDES__',G).replace('__TITLE__',title).replace('__BODY__',body).replace('__CANONICAL__',canon)
