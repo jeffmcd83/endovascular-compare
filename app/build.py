@@ -82,12 +82,16 @@ tpl=open(R+'app/template.html').read();sub=open(R+'app/subpage.html').read()
 ver=hashlib.md5((a+b+c+tpl+sub+G+open(R+'app/base.css').read()).encode()).hexdigest()[:8]
 CSS=open(R+'app/base.css').read()
 def nav(cur): return ''.join(f'<a href="{h}"'+(' class="on" aria-current="page"' if h==cur else '')+f'>{t}</a>' for h,t in [('./','Compare'),('pieces.html','Pieces per case'),('codes.html','Codes')])
-def fill(t,title,body='',cur='./'): return t.replace('__CSS__',CSS).replace('__NAV__',nav(cur)).replace('__VER__',ver).replace('__BUILT__',core['built']).replace('__PASS__',PASS).replace('__GUIDES__',G).replace('__TITLE__',title).replace('__BODY__',body)
+# Live site is https://endovascular.cardiocrossreference.com (domain root). Never use github.io.
+SITE=(me.get('url') or 'https://endovascular.cardiocrossreference.com/').rstrip('/')+'/'
+def fill(t,title,body='',cur='./'):
+    canon=SITE+'preview/' if cur=='./' else SITE+'preview/'+cur
+    return t.replace('__CSS__',CSS).replace('__NAV__',nav(cur)).replace('__VER__',ver).replace('__BUILT__',core['built']).replace('__PASS__',PASS).replace('__GUIDES__',G).replace('__TITLE__',title).replace('__BODY__',body).replace('__CANONICAL__',canon)
 open(OUT+'/index.html','w').write(fill(tpl,'Endovascular Grafts (EVAR/TEVAR)'))
 import pages
 open(OUT+'/codes.html','w').write(fill(sub,'Coding reference — EVAR/TEVAR',pages.codes(CODES,E),'codes.html'))
 open(OUT+'/pieces.html','w').write(fill(sub,'Pieces per case — EVAR/TEVAR',pages.pieces(PPC,E),'pieces.html'))
 open(OUT+'/favicon.svg','w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#111827"/><path d="M32 8v14M32 22l-10 34M32 22l10 34" fill="none" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/></svg>')
-open(OUT+'/manifest.webmanifest','w').write('{"name":"Endovascular Grafts (EVAR/TEVAR) Comparison Guide","short_name":"Endovascular","start_url":"./","scope":"./","display":"standalone","background_color":"#111827","theme_color":"#111827","icons":[{"src":"favicon.svg","sizes":"any","type":"image/svg+xml"}]}\n')
+open(OUT+'/manifest.webmanifest','w').write('{"name":"Endovascular Grafts (EVAR/TEVAR) Comparison Guide","short_name":"Endovascular","start_url":"/preview/","scope":"/preview/","display":"standalone","background_color":"#111827","theme_color":"#111827","icons":[{"src":"favicon.svg","sizes":"any","type":"image/svg+xml"}]}\n')
 open(OUT+'/sw.js','w').write(f"const P='ev-preview-',C=P+'{ver}';self.addEventListener('install',e=>{{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./codes.html','./pieces.html','./favicon.svg','./data/core.json?v={ver}'])))}});self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(P)&&x!==C).map(x=>caches.delete(x))))));self.addEventListener('fetch',e=>{{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin)return;e.respondWith(caches.open(C).then(c=>fetch(e.request,{{cache:'no-cache'}}).then(r=>{{if(r.ok)c.put(e.request,r.clone());return r}}).catch(()=>c.match(e.request,{{ignoreSearch:true}}))))}});")
 print('ver',ver,len(rows),'rows',len(PS),'sources',len(AN),'anatomy fields',len(SZ),'size fields')

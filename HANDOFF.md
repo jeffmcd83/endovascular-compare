@@ -1,5 +1,5 @@
 # HANDOFF — Endovascular Grafts (EVAR/TEVAR) guide
-Preview: https://jeffmcd83.github.io/endovascular-compare/preview/  ·  Root (not released): https://jeffmcd83.github.io/endovascular-compare/  ·  Written 2026-12-01
+Live: https://endovascular.cardiocrossreference.com  ·  Preview: https://endovascular.cardiocrossreference.com/preview/  ·  Written 2026-12-01 (domain updated 2026-12-06)
 
 ## How it's built
 - **Verified data:** `verified/products.json` (44 products, per-field source URLs), `verified/codes.json` (CMS files), `verified/pieces_per_case.json`, `verified/sources.md`.
@@ -8,7 +8,7 @@ Preview: https://jeffmcd83.github.io/endovascular-compare/preview/  ·  Root (no
 - **Build:** `python3 app/build.py` writes `site/preview/` (`index.html`, `codes.html`, `pieces.html`, `data/core.json|codes.json|pieces.json`, `sw.js`, `manifest.webmanifest`, `favicon.svg`).
   `app/status.py` = status label + guide category per product (labels restate verified facts only).
 - **Guides menu:** baked in at build time from `/workspace/guides.json` + `guides.self.json`; this guide is appended as `li.cur`. The shared registry is not edited by the build.
-- **Hosting:** GitHub Pages, branch `gh-pages` (= `git subtree split --prefix site` of `master`). `site/index.html` is a placeholder until release.
+- **Hosting:** Cloudflare Workers & Pages at https://endovascular.cardiocrossreference.com (domain root). Each push to the default branch (`master`) auto-deploys. The built site lives in `site/` (root = released v1.1, `site/preview/` = preview). Cross-guide links always use the cardiocrossreference.com URLs in `/workspace/guides.json` — never github.io. The `gh-pages` branch is left in place but is not the primary host.
 
 ## Publishing
 - `./publish.sh NN` — build pass NN → `tools/site_gate.py` (Chrome: no JS errors, rows render desktop+mobile, data JSON valid, manifest valid, SW registers) → commit → tag `preview-passNN` → push master + gh-pages → wait for live `core.json` → `tools/tui.py` on the live preview → `tools/fill.py`. Gate failure ⇒ nothing committed or pushed.
@@ -16,7 +16,7 @@ Preview: https://jeffmcd83.github.io/endovascular-compare/preview/  ·  Root (no
 
 ## Go-live (needs Jeff's approval)
 1. `./release.sh v1.0` (gate must pass), then `git add -A && git commit -m "Release v1.0" && git tag v1.0 && git tag -f stable && git push origin master v1.0 && git push -f origin stable`, then `git subtree split --prefix site -b g2 && git push -f origin g2:gh-pages && git branch -D g2`; tag the gh-pages commit `live-stable`.
-2. Register in `/workspace/guides.json`: append `{"id":"endovascular","title":"Endovascular Grafts (EVAR/TEVAR)","url":"https://jeffmcd83.github.io/endovascular-compare/","status":"live"}`; set `guides.self.json` status to `live`.
+2. Register in `/workspace/guides.json`: append `{"id":"endovascular","title":"Endovascular Grafts (EVAR/TEVAR)","url":"https://endovascular.cardiocrossreference.com","status":"live"}`; set `guides.self.json` status to `live`.
 3. Rebuild + republish every other guide so their menus list this one (coronary `publish.sh`, structural `publish.sh`, EP `publish.sh`, CRM build), each through its own gate; rebuild this guide too.
 4. Run `bash /workspace/backup_guides.sh`.
 

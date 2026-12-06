@@ -1,7 +1,7 @@
 #!/bin/bash
-# usage: publish.sh NN   — build preview pass NN, gate it, push to GitHub Pages at /preview/ (root is NOT touched)
+# usage: publish.sh NN   — build preview pass NN, gate it, push to origin (Cloudflare auto-deploys). Root is NOT touched.
 set -e; cd /workspace/endovascular-specs; P=$1; [ -n "$P" ] || { echo "usage: publish.sh NN"; exit 1; }
-SITE_URL=https://jeffmcd83.github.io/endovascular-compare/
+SITE_URL=https://endovascular.cardiocrossreference.com/
 sed -i "s/^PASS='[0-9a-z]*'/PASS='$P'/" app/build.py; python3 app/build.py
 # Deploy gate: page errors / empty render / bad data / crash => stop here, nothing committed or pushed
 python3 tools/site_gate.py site preview/ preview/codes.html preview/pieces.html || { echo "ABORT: deploy gate failed — nothing pushed"; exit 1; }
