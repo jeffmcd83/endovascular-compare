@@ -27,3 +27,10 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - FDA PMA database pages (`cfpma/pma.cfm?id=…`) return HTTP 400 to automated fetchers (bot protection), but they open normally in a browser. The URL format is the FDA's own. SSED PDFs (`cdrh_docs/…`) fetch fine.
 - openFDA UDI links for brands containing ®/™ were switched to AccessGUDID search pages (openFDA rejects those exact-match queries). The INCRAFT openFDA link intentionally returns "No matches found" (HTTP 404), which is the evidence for "no GUDID records".
 - PubMed and jvascsurg.org may answer 203/403 to bots; they work in a browser.
+
+## 2026-12-06 — preview pass 06: CRM Compare table model (NOT released; awaiting Jeff)
+- View dropdown `#view` "Table view / Compact view / Stacked view" (CRM order). Default Compact <600px, Table otherwise; a user pick is kept in the hash (`&v=t|c|s`; legacy `dsk/cmp/stk` accepted). Old modes map Desktop→Table, Compact→Compact, Stacked→Stacked.
+- One integrated table (`.wrap#cmp`, overflow-x auto): sticky Attribute column (180px desktop, 120px phone table, 110px phone compact) with Expand all / Collapse all; one column per vendor in the category. Each column header has the product dropdown, Clear ✕, Quick info (status, PMA, configuration — restated verified values only) and Family ▸ (drawer: that supplier's other products, swap/open in comparison).
+- The 2-column manufacturer selector grid (#pk) is removed; selection lives in the column headers. Compact view adds column dots and the floating model-name bar (after the header scrolls off).
+- tools/view_gate.py tests all three views at 390/1280 (no page sideways scroll, sticky attr, columns ≥165px, hash, expand/collapse, family, clear, every product reachable, search, decoder, mini bar). publish.sh and release.sh run it.
+- Promote (only with Jeff's OK): `./release.sh v1.2` (copies preview→root, gates, commits, tags v1.2 + stable, pushes main + master). Promotion would also update root core.json pass/built metadata to the preview pass; row values are identical to v1.1.
