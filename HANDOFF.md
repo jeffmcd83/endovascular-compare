@@ -40,3 +40,7 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - Fills: `scripts/p10_pass07.py` (idempotent patch over verified/products.json) — AFX2, Vela, ALTO neck, Excluder C3 component sizes+Fr (Gore 24VS4003), TAMBE, Zenith Flex (Cook IFU T_ZAAAF_REV5), Zenith Dissection, ZBIS, Alpha Thoracic, TX2/ZFEN/INCRAFT partials, Spiral-Z + Renu converter (Cook US pages), RelayPro S002, Thoraflex, AMDS (FDA-hosted IFU), NEXUS fixation.
 - Still blank by design: Artivion E-family (mirrors only), Zenith Alpha AAA / t-Branch, Ovation iX (SSED names "Ovation"), Endurant limbs/extensions (needs Medtronic IFU), CTAG/TBE fixation, Aorfix main body lengths, ZFEN lengths (text layer garbled), catalog prefixes/GUDID where none exist. FDA supplement SSEDs (P040002 S060/S070/S072, P200045 S012/S016/S018, P020018 S003...) 404 on accessdata.
 - Release to root only with Jeff's approval (`./release.sh vX.Y`). Root is still v1.2 / pass 06.
+
+## 2026-12-07 v1.3 release
+- Jeff approved "Yes push live" (pt16u). `./release.sh v1.3` promoted preview pass 07 -> root. Release commit 7b12ecd, tags v1.3 + stable; main = master.
+- Research-needed list for Jeff: verified/research_needed_2026-12-07.md/.html (31 product items; 122 blank cells).
