@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Endovascular Grafts (EVAR/TEVAR) — Comparison Guide</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827"><link rel="canonical" href="https://evar.cardiocrossreference.com"><meta property="og:url" content="https://evar.cardiocrossreference.com">
-<link rel="preload" href="data/core.json?v=4fff594f" as="fetch" crossorigin>
+<link rel="preload" href="data/core.json?v=f72df0e0" as="fetch" crossorigin>
 <style>:root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#8a93a3;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db;
  --gh-bg:#111827;--gh-bg2:#0b1220;--gh-line:#1f2937;--gh-ink:#fff;--gh-mut:#9aa3b2;--gh-acc:#2563eb;--gh-h:56px}
 *{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
@@ -120,7 +120,7 @@ body.vstacked #bd tr.sec td{display:block}body.vstacked #bd tr.sec td[colspan]{p
 </style></head><body class="vtable">
 <script>(function(){var m=/(?:^|[#&])v=([a-z]+)/.exec(location.hash),v=m&&{t:'table',c:'compact',s:'stacked',table:'table',compact:'compact',stacked:'stacked',dsk:'table',cmp:'compact',stk:'stacked'}[m[1]];document.body.className='v'+(v||(innerWidth<600?'compact':'table'))})()</script>
 <div class="gh-top">
- <div class="gh-brand"><h1>Endovascular Grafts (EVAR/TEVAR)</h1><span class="pass gh-meta">v1.2 · pass 06 · built 2026-12-06</span></div>
+ <div class="gh-brand"><h1>Endovascular Grafts (EVAR/TEVAR)</h1><span class="pass gh-meta">v1.3 · pass 07 · built 2026-12-07</span></div>
  <div class="gh-search qw"><input id="q" type="search" placeholder="Search products, catalog #, PMA (e.g. ETBF, P100021)" aria-label="Search products" autocomplete="off"><div id="qr" hidden role="listbox"></div></div>
  <details id="gd" class="gh-guides"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list"><li><a href="https://cardiocrossreference.com">Cardiac Rhythm Management</a></li><li><a href="https://ci.cardiocrossreference.com">Coronary Products and Accessories</a></li><li><a href="https://sh.cardiocrossreference.com">Structural Heart (TAVI/TEER)</a></li><li><a href="https://ep.cardiocrossreference.com">EP Ablation Catheter Comparison Guide</a></li><li class="cur"><a href="https://evar.cardiocrossreference.com" aria-current="page">Endovascular Grafts (EVAR/TEVAR)</a></li></ul></details>
 </div>
@@ -220,7 +220,7 @@ $('#view').onchange=e=>{view=e.target.value;viewX=true;applyView();setHash()};
 $('#cmp').addEventListener('scroll',dotSync,{passive:true});window.addEventListener('scroll',miniVis,{passive:true});
 window.addEventListener('resize',()=>{if(!viewX){const v=innerWidth<600?'compact':'table';if(v!==view){view=v;applyView()}}miniVis()});
 $('#fdx').onclick=famClose;$('#fdbg').onclick=famClose;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#fd').classList.contains('open'))famClose()});
-fetch('data/core.json?v=4fff594f').then(r=>r.json()).then(d=>{D=d;document.querySelector('.pass').textContent='v1.2 · pass '+d.pass+' · built '+d.built;
+fetch('data/core.json?v=f72df0e0').then(r=>r.json()).then(d=>{D=d;document.querySelector('.pass').textContent='v1.3 · pass '+d.pass+' · built '+d.built;
  const cats=d.cats.filter(c=>d.rows.some(r=>r.category===c));$('#cat').innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join('');
  const h=new URLSearchParams(location.hash.slice(1));if(h.get('c')&&cats.includes(h.get('c')))$('#cat').value=h.get('c');
  if(VM[h.get('v')]){view=VM[h.get('v')];viewX=true}applyView();
