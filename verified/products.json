@@ -993,7 +993,27 @@
      16,
      17,
      18
-    ]
+    ],
+    "trunk_proximal_diameter_mm": "23, 26, 28.5, 31, 35",
+    "trunk_ipsilateral_leg_diameter_mm": "14.5 (24VS4003 table; 12 mm variants appear in GUDID)",
+    "trunk_length_cm": "12, 13, 14, 16, 18",
+    "contralateral_leg_diameter_mm": "12, 14.5, 16, 18, 20, 23, 27",
+    "contralateral_leg_length_cm": "9.5, 10, 11.5, 12, 13.5, 14",
+    "aortic_extender_diameter_mm": "23, 26, 28.5, 32, 36",
+    "aortic_extender_length_cm": "3.3, 4.5",
+    "iliac_extender_diameter_mm": "10, 12, 14.5",
+    "iliac_extender_length_cm": 7,
+    "delivery_profile_fr": {
+     "trunk-ipsilateral 23-26 mm": 16,
+     "trunk-ipsilateral 28.5-35 mm": 18,
+     "contralateral leg 12-20 mm": 12,
+     "contralateral leg 23 mm": 14,
+     "contralateral leg 27 mm": 15,
+     "aortic extender 23-28.5 mm": 16,
+     "aortic extender 32 mm": 17,
+     "aortic extender 36 mm": 18,
+     "iliac extender 10-14.5 mm": 12
+    }
    },
    "fixation": "Infrarenal: anchor row and sealing cuff on the trunk (per IBE SSED comparison with the 23 mm EXCLUDER trunk)",
    "materials": "ePTFE, FEP, nitinol, gold",
@@ -1021,7 +1041,7 @@
     "n_di": 141,
     "in_commercial_distribution": 59
    },
-   "notes": "GUDID size lists mix trunks, legs and extenders; per-component tables need the current IFU. C3 approval supplement not identified (first C3-named record is a 30-day notice).",
+   "notes": "Component sizes and recommended sheath (Fr) from Gore's Endovascular Aortic Configurations table (C3 delivery system); GUDID lists remain in the gudid_* size cells.",
    "sources": {
     "indication": [
      {
@@ -1047,6 +1067,11 @@
       "id": "udi:GORE EXCLUDER AAA Endoprosthesis with C3 Delivery",
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE EXCLUDER AAA Endoprosthesis with C3 Delivery\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22GORE%20EXCLUDER%20AAA%20Endoprosthesis%20with%20C3%20Delivery%22&limit=100"
+     },
+     {
+      "id": "gore:aortic-configurations",
+      "title": "Gore Endovascular Aortic Configurations (24VS4003-EN, Oct 2026): EXCLUDER AAA C3 and TAMBE catalogue / sheath tables",
+      "url": "https://aortic-sizing.goremedical.com/"
      }
     ],
     "fixation": [
@@ -1769,13 +1794,18 @@
     "celiac_sma_seal_diameter_mm": "5.0-12.0",
     "branch_seal_length_min_mm": 15,
     "visceral_aorta_min_diameter_mm": 20,
-    "access": "iliac/femoral + brachial/axillary"
+    "access": "iliac/femoral + brachial/axillary",
+    "proximal_neck_length_min_mm": "20 (proximal seal zone, pivotal-study criterion)"
    },
    "sizes": {
     "catheter_working_length_cm": "66-70",
     "gudid_catheter_gauge_fr": [
      22
-    ]
+    ],
+    "proximal_diameter_mm": "31, 37",
+    "distal_diameter_mm": 20,
+    "length_cm": "16 (aortic component overall device length)",
+    "introducer_sheath": "22 Fr GORE DrySeal Flex Introducer Sheath"
    },
    "fixation": "Aortic Component provides supraceliac sealing and anchoring; anchors constrainable during partial deployment",
    "materials": "ePTFE, FEP, nitinol, stainless steel, gold",
@@ -1818,6 +1848,11 @@
       "id": "udi:GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis",
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"GORE® EXCLUDER® Thoracoabdominal Branch Endoprosthesis\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://accessgudid.nlm.nih.gov/devices/search?query=GORE+EXCLUDER+Thoracoabdominal+Branch+Endoprosthesis"
+     },
+     {
+      "id": "gore:aortic-configurations",
+      "title": "Gore Endovascular Aortic Configurations (24VS4003-EN, Oct 2026): EXCLUDER AAA C3 and TAMBE catalogue / sheath tables",
+      "url": "https://aortic-sizing.goremedical.com/"
      }
     ],
     "fixation": [
@@ -1888,11 +1923,30 @@
     "US"
    ],
    "us_commercial_status": "In commercial distribution (GUDID: 82 of 140 DIs)",
-   "indication": null,
-   "anatomy": {},
-   "sizes": {},
-   "fixation": null,
-   "materials": null,
+   "indication": "Endovascular treatment of patients with abdominal aortic or aortoiliac aneurysms having morphology suitable for endovascular repair (main body and iliac legs, with the Z-Trak Introduction System).",
+   "anatomy": {
+    "neck_length_min_mm": 15,
+    "neck_diameter_mm": "18-32 (outer wall to outer wall)",
+    "neck_angulation_max_deg": "<60 to the long axis of the aneurysm; <45 to the suprarenal aorta axis",
+    "iliac_diameter_mm": "7.5-20 (distal fixation site, outer wall to outer wall)",
+    "distal_fixation_length_min_mm": ">10",
+    "access": "16-22 Fr introducer sheath compatible vessel (inner wall)"
+   },
+   "sizes": {
+    "main_body_diameter_mm": "22, 24, 26, 28, 30, 32, 36",
+    "body_length_mm": "82-149 (overall length to ipsilateral limb)",
+    "iliac_limb_diameter_mm": "8, 10, 12, 14, 16, 18, 20, 22, 24",
+    "iliac_limb_length_mm": "37-124 (working length; leg = working length + 22 mm docking stent)",
+    "delivery_profile_fr": {
+     "main body 22-26 mm": 18,
+     "main body 28-32 mm": 20,
+     "main body 36 mm": 22,
+     "iliac legs 8-10 mm": 14,
+     "iliac legs 12-24 mm": 16
+    }
+   },
+   "fixation": "Suprarenal: bare proximal stent with barbs placed at 3 mm increments; Cook-Z stents provide attachment and seal",
+   "materials": "Full-thickness woven polyester fabric on self-expanding stainless steel Cook-Z stents; braided polyester and monofilament polypropylene suture; gold radiopaque markers",
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
     "fda_pma": "P020018",
@@ -1910,7 +1964,7 @@
     "n_di": 140,
     "in_commercial_distribution": 82
    },
-   "notes": "DECISION: original Zenith AAA SSED (P020018) states suprarenal barbed Z-stent, woven polyester + stainless steel Cook-Z stents, 18/20 Fr main body, 14 Fr legs — but names 'Zenith AAA', not 'Zenith Flex'; withheld per exact-model rule. Indications/sizes need current Zenith Flex IFU (ifu.cookmedical.com).",
+   "notes": "Values from the Cook Zenith Flex AAA IFU (T_ZAAAF_REV5), main body and iliac legs only. Ancillary components (extensions, converter, Renu) have their own IFUs and are not included here.",
    "sources": {
     "mri_status": [
      {
@@ -1945,6 +1999,41 @@
       "id": "udi:Zenith Flex",
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith Flex\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%20Flex%22&limit=100"
+     }
+    ],
+    "indication": [
+     {
+      "id": "cook:ifu-zaaaf-rev5",
+      "title": "Cook Zenith Flex AAA Endovascular Graft with Z-Trak Introduction System, Instructions for Use (T_ZAAAF_REV5)",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_ZAAAF_REV5.PDF"
+     }
+    ],
+    "materials": [
+     {
+      "id": "cook:ifu-zaaaf-rev5",
+      "title": "Cook Zenith Flex AAA Endovascular Graft with Z-Trak Introduction System, Instructions for Use (T_ZAAAF_REV5)",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_ZAAAF_REV5.PDF"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "cook:ifu-zaaaf-rev5",
+      "title": "Cook Zenith Flex AAA Endovascular Graft with Z-Trak Introduction System, Instructions for Use (T_ZAAAF_REV5)",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_ZAAAF_REV5.PDF"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "cook:ifu-zaaaf-rev5",
+      "title": "Cook Zenith Flex AAA Endovascular Graft with Z-Trak Introduction System, Instructions for Use (T_ZAAAF_REV5)",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_ZAAAF_REV5.PDF"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "cook:ifu-zaaaf-rev5",
+      "title": "Cook Zenith Flex AAA Endovascular Graft with Z-Trak Introduction System, Instructions for Use (T_ZAAAF_REV5)",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_ZAAAF_REV5.PDF"
      }
     ]
    }
@@ -2150,7 +2239,8 @@
     "contralateral_iliac": "fixation site >30 mm long, 7-21 mm diameter"
    },
    "sizes": {
-    "delivery_system_fr": 20
+    "delivery_system_fr": 20,
+    "main_body_diameter_mm": "24-36 (proximal body graft)"
    },
    "fixation": "Suprarenal: bare barbed suprarenal stent on proximal body",
    "materials": "Woven polyester, stainless steel Cook-Z stents, polyester/polypropylene suture; nitinol fenestration rings; gold markers",
@@ -2262,7 +2352,11 @@
     "access": "20 Fr (7.7 mm OD)"
    },
    "sizes": {
-    "delivery_system": "20 Fr (6.7 mm ID / 7.7 mm OD)"
+    "delivery_system": "20 Fr (6.7 mm ID / 7.7 mm OD)",
+    "proximal_diameter_mm": 12,
+    "distal_diameter_mm": "10, 12",
+    "side_branch_portal_diameter_mm": "8 (internal iliac segment; 6 mm nitinol z-stent expanded to at least 8 mm by the bridging stent)",
+    "body_length_mm": "86-119 (total graft; common iliac segment 45 or 61, external iliac segment 41 or 58)"
    },
    "fixation": null,
    "materials": "Woven polyester, stainless steel and nitinol Cook Z-stents, nitinol reinforcement rings, polyester/polypropylene sutures",
@@ -2368,7 +2462,9 @@
      16,
      18,
      20
-    ]
+    ],
+    "diameter_mm": "18-46 (proximal component; distal component 28-46; tapered proximal components 4 mm smaller distally)",
+    "covered_length_mm": "105-233 (proximal components); 142-229 (distal components)"
    },
    "fixation": "Proximal uncovered stent + internal sealing stent with barbs; distal uncovered stent with barbs",
    "materials": "Nitinol stents, polyester graft, polyester and polypropylene sutures",
@@ -2485,7 +2581,8 @@
     "delivery_system_fr": {
      "28-34 mm": 20,
      "36-42 mm": 22
-    }
+    },
+    "main_body_extension_length_mm": "77-81 (proximal and distal main body extensions, by diameter)"
    },
    "fixation": "Barbs on proximal covered stent and distal bare stent",
    "materials": "Stainless steel, polyester, solder (tin, silver), polypropylene, nitinol, gold",
@@ -2591,15 +2688,20 @@
    ],
    "us_commercial_status": "In commercial distribution (GUDID)",
    "indication": "Type B aortic dissection: graft seals entry tears / excludes aneurysm in chronic dissection; bare Dissection Stent supports distal delaminated aorta.",
-   "anatomy": {},
+   "anatomy": {
+    "fixation_site_length_min_mm": "20 (non-dissected segment distal to the left common carotid and proximal to the entry tear)",
+    "aortic_diameter_mm": "20-38 (graft fixation sites, outer wall to outer wall)"
+   },
    "sizes": {
     "graft_delivery_fr": [
      20,
      22
     ],
-    "dissection_stent_delivery_fr": 16
+    "dissection_stent_delivery_fr": 16,
+    "diameter_mm": "22-42 (graft; straight and 4 mm / 8 mm tapered)",
+    "covered_length_mm": "79-218 (graft)"
    },
-   "fixation": null,
+   "fixation": "Cook-Z stents provide attachment and seal without barbs; internal sealing stent at proximal and distal graft ends; separate bare Zenith Dissection Endovascular Stent distally",
    "materials": "Graft: woven polyester, stainless steel Cook-Z stents; Dissection Stent: nitinol; polyester/polypropylene sutures; gold",
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
@@ -2671,6 +2773,20 @@
       "id": "udi:COOK",
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"COOK\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22COOK%22&limit=100"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "ssed:P180001",
+      "title": "FDA SSED P180001 (Zenith Dissection)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180001B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P180001",
+      "title": "FDA SSED P180001 (Zenith Dissection)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180001B.pdf"
      }
     ]
    }
@@ -2820,14 +2936,32 @@
     "US"
    ],
    "us_commercial_status": "In commercial distribution (GUDID 81/81)",
-   "indication": null,
-   "anatomy": {},
-   "sizes": {},
-   "fixation": null,
-   "materials": null,
+   "indication": "US: endovascular treatment of AAA using a surgical vascular access technique or a bilateral percutaneous technique, in patients with suitable aneurysm morphology for endovascular repair (see anatomy columns).",
+   "anatomy": {
+    "neck_length_min_mm": 15,
+    "neck_diameter_mm": "18-32",
+    "neck_angulation_max_deg": "60 (to the body of the aneurysm)",
+    "iliac_diameter_mm": "10-23 (common iliac distal fixation site)",
+    "distal_fixation_length_min_mm": 15,
+    "access": "iliac/femoral diameter >=6.5 mm",
+    "notes": "US label: iliac angle <=90° to the aortic bifurcation; aortic length >=1.0 cm longer than the chosen body; preserve at least one hypogastric artery; extensions must overlap the bifurcated graft 30-40 mm proximally and 15-20 mm distally. EU label omits the bilateral percutaneous technique."
+   },
+   "sizes": {
+    "main_body_diameter_mm": "22, 25, 28",
+    "body_length_mm": "40, 60, 70, 80, 90, 100, 110, 120",
+    "iliac_limb_diameter_mm": "13, 16, 20",
+    "iliac_limb_length_mm": "30, 40, 55",
+    "delivery_profile_fr": {
+     "ipsilateral": "17 (AFX Introducer, S17-45)",
+     "contralateral sheath": 7
+    }
+   },
+   "fixation": "Anatomical fixation: unibody bifurcated design seated on the native aortic bifurcation; graft fixation is separated from the sealing zone",
+   "materials": "Duraply ePTFE graft (AFX2 bifurcated device and extensions)",
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
-    "fda_pma": "P040002"
+    "fda_pma": "P040002",
+    "fda_afx2_supplements": "S070 (AFX2 labeling, 2022-12-06); S072 (AFX2 design/components, 2024-08-22)"
    },
    "catalog_prefixes": [
     "BEA"
@@ -2837,7 +2971,7 @@
     "n_di": 81,
     "in_commercial_distribution": 81
    },
-   "notes": "AFX2 approval supplement not identified (first AFX2-named openFDA record is a 30-day notice). Indications/sizes need AFX2 IFU. Older AFX (BA prefix) mostly out of distribution (GUDID 11/127).",
+   "notes": "US IFU wording from the Endologix quick reference guide and specification sheet (stent alloy not stated in the Endologix documents reviewed, so left blank). FDA SSED PDFs for the AFX2 supplements (S070, S072) are not available on accessdata.fda.gov.",
    "sources": {
     "mri_status": [
      {
@@ -2851,6 +2985,11 @@
       "id": "pma:P040002",
       "title": "FDA PMA database record P040002 (Endologix Powerlink/AFX)",
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P040002"
+     },
+     {
+      "id": "pma:P040002-afx2",
+      "title": "openFDA PMA supplement records for P040002 (S070 AFX2 labeling 2022-12-06; S072 AFX2 design/components 2024-08-22)",
+      "url": "https://api.fda.gov/device/pma.json?search=pma_number:P040002&limit=100"
      }
     ],
     "catalog_prefixes": [
@@ -2873,6 +3012,66 @@
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"AFX2 Bifurcated Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22AFX2%20Bifurcated%20Endograft%20System%22&limit=100"
      }
+    ],
+    "indication": [
+     {
+      "id": "endologix:afx2-qrg",
+      "title": "Endologix AFX2 Quick Reference Guide MM2612 (US indications for use, procedure sheaths)",
+      "url": "https://endologix.com/wp-content/uploads/2023/06/AFX2-QuickRefGuide-MM2612.pdf"
+     },
+     {
+      "id": "endologix:afx2-spec",
+      "title": "Endologix AFX2 Specification Sheet MM1111 Rev 04 (stent graft selection guide, model numbers, US indications)",
+      "url": "https://endologix.com/wp-content/uploads/2024/05/AFX2-Specification-Sheet-MM1111-ALL-Rev-04.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "endologix:afx2-qrg",
+      "title": "Endologix AFX2 Quick Reference Guide MM2612 (US indications for use, procedure sheaths)",
+      "url": "https://endologix.com/wp-content/uploads/2023/06/AFX2-QuickRefGuide-MM2612.pdf"
+     },
+     {
+      "id": "endologix:afx2-spec",
+      "title": "Endologix AFX2 Specification Sheet MM1111 Rev 04 (stent graft selection guide, model numbers, US indications)",
+      "url": "https://endologix.com/wp-content/uploads/2024/05/AFX2-Specification-Sheet-MM1111-ALL-Rev-04.pdf"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "endologix:afx2-spec",
+      "title": "Endologix AFX2 Specification Sheet MM1111 Rev 04 (stent graft selection guide, model numbers, US indications)",
+      "url": "https://endologix.com/wp-content/uploads/2024/05/AFX2-Specification-Sheet-MM1111-ALL-Rev-04.pdf"
+     },
+     {
+      "id": "endologix:afx2-qrg",
+      "title": "Endologix AFX2 Quick Reference Guide MM2612 (US indications for use, procedure sheaths)",
+      "url": "https://endologix.com/wp-content/uploads/2023/06/AFX2-QuickRefGuide-MM2612.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "endologix:aaa",
+      "title": "Endologix AAA page (AFX2 unibody anatomical fixation; ALTO shortest neck indication 7 mm)",
+      "url": "https://endologix.com/aaa/"
+     },
+     {
+      "id": "endologix:afx2-acu2024",
+      "title": "Endologix AFX2 Endovascular AAA System Annual Clinical Update 2024 (device construction)",
+      "url": "https://endologix.com/wp-content/uploads/2024/11/2024-AFX2-Annual-Clinical-Update.pdf"
+     }
+    ],
+    "materials": [
+     {
+      "id": "endologix:aaa",
+      "title": "Endologix AAA page (AFX2 unibody anatomical fixation; ALTO shortest neck indication 7 mm)",
+      "url": "https://endologix.com/aaa/"
+     },
+     {
+      "id": "endologix:afx2-acu2024",
+      "title": "Endologix AFX2 Endovascular AAA System Annual Clinical Update 2024 (device construction)",
+      "url": "https://endologix.com/wp-content/uploads/2024/11/2024-AFX2-Annual-Clinical-Update.pdf"
+     }
     ]
    }
   },
@@ -2890,8 +3089,14 @@
    "us_commercial_status": "In commercial distribution (GUDID 20/20)",
    "indication": null,
    "anatomy": {},
-   "sizes": {},
-   "fixation": null,
+   "sizes": {
+    "proximal_diameter_mm": "22, 25, 28, 31, 34",
+    "distal_diameter_mm": "22, 25, 28, 31, 34",
+    "covered_length_mm": "75, 80, 95, 100",
+    "uncovered_extension_length_mm": "0 (infrarenal), 20 (suprarenal)",
+    "delivery_profile_fr": "17 (AFX Introducer sheath, S17-45)"
+   },
+   "fixation": "Two configurations: suprarenal (20 mm uncovered open stent, catalog -O20) and infrarenal (no uncovered extension)",
    "materials": null,
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
@@ -2932,6 +3137,35 @@
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Vela%20Proximal%20Endograft%20System%22&limit=100"
      }
+    ],
+    "sizes": [
+     {
+      "id": "udi:Vela Proximal Endograft System",
+      "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Vela Proximal Endograft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Vela%20Proximal%20Endograft%20System%22&limit=100"
+     },
+     {
+      "id": "endologix:afx2-qrg",
+      "title": "Endologix AFX2 Quick Reference Guide MM2612 (US indications for use, procedure sheaths)",
+      "url": "https://endologix.com/wp-content/uploads/2023/06/AFX2-QuickRefGuide-MM2612.pdf"
+     },
+     {
+      "id": "endologix:afx2-spec",
+      "title": "Endologix AFX2 Specification Sheet MM1111 Rev 04 (stent graft selection guide, model numbers, US indications)",
+      "url": "https://endologix.com/wp-content/uploads/2024/05/AFX2-Specification-Sheet-MM1111-ALL-Rev-04.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "endologix:afx2-qrg",
+      "title": "Endologix AFX2 Quick Reference Guide MM2612 (US indications for use, procedure sheaths)",
+      "url": "https://endologix.com/wp-content/uploads/2023/06/AFX2-QuickRefGuide-MM2612.pdf"
+     },
+     {
+      "id": "endologix:afx2-spec",
+      "title": "Endologix AFX2 Specification Sheet MM1111 Rev 04 (stent graft selection guide, model numbers, US indications)",
+      "url": "https://endologix.com/wp-content/uploads/2024/05/AFX2-Specification-Sheet-MM1111-ALL-Rev-04.pdf"
+     }
     ]
    }
   },
@@ -2955,7 +3189,8 @@
     "conicity": "<10%",
     "thrombus": "<=8 mm thick",
     "iliac_diameter_mm": "8-25 (inner wall)",
-    "iliac_seal_length_min_mm": 10
+    "iliac_seal_length_min_mm": 10,
+    "neck_length_min_mm": "7 (sealing-ring landing zone 7 mm below the inferior renal artery)"
    },
    "sizes": {
     "aortic_body_stent_diameter_mm": [
@@ -2997,6 +3232,11 @@
       "id": "ssed:P120006S031",
       "title": "FDA SSED P120006S031 (Alto)",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031B.pdf"
+     },
+     {
+      "id": "endologix:aaa",
+      "title": "Endologix AAA page (AFX2 unibody anatomical fixation; ALTO shortest neck indication 7 mm)",
+      "url": "https://endologix.com/aaa/"
      }
     ],
     "sizes": [
@@ -3402,9 +3642,9 @@
     "US"
    ],
    "us_commercial_status": "In commercial distribution (GUDID: 2,246/2,247 + 141/141 NBS)",
-   "indication": "Fusiform and saccular aneurysms / penetrating atherosclerotic ulcers of the descending thoracic aorta (original US label, P200045).",
+   "indication": "Endovascular repair of all lesions of the descending thoracic aorta (fusiform and saccular aneurysms/PAU, Type B dissection, traumatic injury) in patients with appropriate anatomy; the NBS configuration is also indicated for distal extension of the Thoraflex Hybrid device (S002, 2023-03-07).",
    "anatomy": {
-    "neck_diameter_mm": "20-42",
+    "neck_diameter_mm": "20-42 (fusiform, saccular/PAU, dissection); 19-42 (traumatic injury)",
     "proximal_neck_length_min_mm": {
      "Bare Stent 24-28 mm": 15,
      "Bare Stent 30-38 mm": 20,
@@ -3415,7 +3655,8 @@
     "distal_neck_length_min_mm": {
      "24-38 mm": 25,
      "40-46 mm": 30
-    }
+    },
+    "distal_landing_zone_min_mm": "20 (traumatic injury, 22-46 mm devices; dissection, 24-46 mm devices)"
    },
    "sizes": {
     "gudid_diameter_mm": [
@@ -3444,7 +3685,8 @@
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
     "fda_pma": "P200045",
-    "fda_original_date": "2021-08-05"
+    "fda_original_date": "2021-08-05",
+    "fda_indication_expansion": "S002 (2023-03-07): all descending thoracic aorta lesions incl. Type B dissection and traumatic injury; adds 22 mm device; NBS distal extension of Thoraflex Hybrid"
    },
    "catalog_prefixes": null,
    "gudid": {
@@ -3454,13 +3696,18 @@
     ],
     "n_di": 2388
    },
-   "notes": "Later supplements may have added dissection/BTAI indications — not checked yet.",
+   "notes": "Indication, neck and landing criteria reflect S002 (2023-03-07). Later labeling supplements (S012, S016, S018) were not reviewed: FDA does not publish summaries on accessdata.fda.gov.",
    "sources": {
     "indication": [
      {
       "id": "ssed:P200045",
       "title": "FDA SSED P200045 (RelayPro)",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045B.pdf"
+     },
+     {
+      "id": "ssed:P200045S002",
+      "title": "FDA SSED P200045S002 (RelayPro S002, 2023-03-07)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045S002B.pdf"
      }
     ],
     "anatomy": [
@@ -3468,6 +3715,11 @@
       "id": "ssed:P200045",
       "title": "FDA SSED P200045 (RelayPro)",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045B.pdf"
+     },
+     {
+      "id": "ssed:P200045S002",
+      "title": "FDA SSED P200045S002 (RelayPro S002, 2023-03-07)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200045S002B.pdf"
      }
     ],
     "sizes": [
@@ -3508,6 +3760,11 @@
       "id": "pma:P200045",
       "title": "FDA PMA database record P200045 (RelayPro)",
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P200045"
+     },
+     {
+      "id": "pma:P200045S002",
+      "title": "FDA PMA database record P200045S002 (RelayPro indication expansion)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P200045S002"
      }
     ],
     "gudid": [
@@ -3667,10 +3924,14 @@
    "us_commercial_status": null,
    "indication": "Open surgical repair/replacement of aortic arch and descending aorta, with or without ascending aorta, for aneurysm and/or dissection.",
    "anatomy": {},
-   "sizes": {},
-   "fixation": null,
+   "sizes": {
+    "diameter_mm": "Proximal vascular graft 22-32; distal stented graft 24-40",
+    "stent_length_mm": "100, 150 (distal stented section)",
+    "branches": "Plexus 4 (3 great-vessel branches + ante-flo branch) or Ante-Flo (single ante-flo branch); branch diameters 8-12 mm"
+   },
+   "fixation": "Collar anastomosed to the native vessel provides proximal fixation of the distal stented graft section",
    "materials": "Polyester, nitinol, tantalum, bovine-origin material",
-   "mri_status": null,
+   "mri_status": "MR Conditional (3.0 or 1.5 T; max spatial gradient 4,000 gauss/cm; whole-body SAR 2 W/kg, Normal Operating Mode)",
    "approvals": {
     "fda_pma": "P210006",
     "fda_original_date": "2022-04-19",
@@ -3699,6 +3960,27 @@
       "id": "pma:P210006",
       "title": "FDA PMA database record P210006 (Thoraflex Hybrid)",
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210006"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P210006",
+      "title": "FDA SSED P210006 (Thoraflex Hybrid)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210006B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "ssed:P210006",
+      "title": "FDA SSED P210006 (Thoraflex Hybrid)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210006B.pdf"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P210006",
+      "title": "FDA SSED P210006 (Thoraflex Hybrid)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210006B.pdf"
      }
     ]
    }
@@ -3819,7 +4101,9 @@
     "iliac_delivery_od_fr": {
      "10-20 mm": 12,
      "24 mm": 13
-    }
+    },
+    "body_length_mm": "49 (bifurcate trunk; legs 45 ipsilateral / 37 contralateral)",
+    "iliac_limb_length_mm": "80, 100, 120, 140"
    },
    "fixation": "Suprarenal: flared bare transrenal stent with 8 or 10 laser-cut barbs",
    "materials": "Seamless woven polyester (PET), laser-cut nitinol stent rings, PTFE, tantalum and Pt-Ir markers",
@@ -3912,7 +4196,7 @@
    "sizes": {
     "delivery_od_fr": 20
    },
-   "fixation": null,
+   "fixation": "Thunderbolt-shaped Arch Stent Graft designed for stability and fixation; Ascending Curved Arch Stent secured by a Locking Stent (fixation system)",
    "materials": "Nitinol stents sewn to polyester fabric; tantalum markers",
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
@@ -3989,6 +4273,13 @@
       "id": "art:products",
       "title": "Artivion products page (aortic portfolio; NEXUS distributed by Artivion, made by Endospan)",
       "url": "https://www.artivion.com/products/"
+     }
+    ],
+    "fixation": [
+     {
+      "id": "ssed:P250033",
+      "title": "FDA SSED P250033 (NEXUS)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250033B.pdf"
      }
     ]
    }
@@ -4181,10 +4472,14 @@
    "us_commercial_status": null,
    "indication": "Acute DeBakey Type I dissection with malperfusion, primary entry tear in ascending aorta, open repair within 0-14 days.",
    "anatomy": {},
-   "sizes": {},
+   "sizes": {
+    "stent_diameter_mm": "40, 55 (straight); tapered 40 to 30 and 55 to 40",
+    "stent_length_mm": "153-215 (varies with expanded diameter)",
+    "proximal_cuff_diameter_mm": "24, 28, 32 (PTFE felt cuff)"
+   },
    "fixation": null,
-   "materials": "Braided nitinol uncovered stent, PTFE felt cuff, PET sutures",
-   "mri_status": null,
+   "materials": "Nitinol braided stent, PTFE felt collar, ePTFE sutures",
+   "mri_status": "MR Conditional (1.5 T or 3 T; max spatial gradient 20 T/m (2,000 G/cm); whole-body SAR 2 W/kg, Normal Operating Mode; up to 60 min scan)",
    "approvals": {
     "fda_pma": "P250055",
     "fda_original_date": "2026-06-26",
@@ -4206,6 +4501,16 @@
       "id": "ssed:P250055",
       "title": "FDA SSED P250055 (AMDS)",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250055B.pdf"
+     },
+     {
+      "id": "fda:P250055D-ifu",
+      "title": "AMDS Hybrid Prosthesis Instructions for Use (FDA PMA P250055 labeling)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250055D.pdf"
+     },
+     {
+      "id": "art:amds-pil",
+      "title": "Artivion AMDS Hybrid Prosthesis Patient Information Leaflet (L09431.000)",
+      "url": "https://artivion.com/wp-content/uploads/2026/07/L09431.000-Patient-Information-Leaflet-AMDS.pdf"
      }
     ],
     "approvals": [
@@ -4213,6 +4518,25 @@
       "id": "pma:P250055",
       "title": "FDA PMA database record P250055 (AMDS Hybrid)",
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250055"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "ssed:P250055",
+      "title": "FDA SSED P250055 (AMDS)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250055B.pdf"
+     }
+    ],
+    "mri_status": [
+     {
+      "id": "fda:P250055D-ifu",
+      "title": "AMDS Hybrid Prosthesis Instructions for Use (FDA PMA P250055 labeling)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250055D.pdf"
+     },
+     {
+      "id": "art:amds-pil",
+      "title": "Artivion AMDS Hybrid Prosthesis Patient Information Leaflet (L09431.000)",
+      "url": "https://artivion.com/wp-content/uploads/2026/07/L09431.000-Patient-Information-Leaflet-AMDS.pdf"
      }
     ]
    }
