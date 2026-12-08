@@ -1,6 +1,15 @@
 # HANDOFF — Endovascular Grafts (EVAR/TEVAR) guide
 Live: https://evar.cardiocrossreference.com  ·  Preview: https://evar.cardiocrossreference.com/preview/  ·  Written 2026-12-01 (domain updated 2026-12-06)
 
+## STANDING DEPLOYMENT RULE (Jeff, 2026-12-07)
+
+> STANDING DEPLOYMENT RULE (ALL 5 REPOS: crm, ep, coronary, structural, endovascular):
+> - Never push or merge changes directly to `main` (live) unless I explicitly say "push live" or "merge to main" in that turn.
+> - Always stage code, rule, and data updates on a feature branch or `/preview/` first, summarize the exact changes and row counts, and wait for my explicit go-ahead before deploying to production.
+> - Record this rule in `HANDOFF.md` across all five repositories.
+
+- This rule wins over any older note in this file or in release scripts that allows going live without Jeff's explicit "push live" / "merge to main".
+
 ## How it's built
 - **Verified data:** `verified/products.json` (44 products, per-field source URLs), `verified/codes.json` (CMS files), `verified/pieces_per_case.json`, `verified/sources.md`.
   Research workspace with raw FDA SSEDs/GUDID dumps: `/workspace/endovascular-compare-data/` (not in this repo; backed up to the private backup repo).
