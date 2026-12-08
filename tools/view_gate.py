@@ -27,12 +27,16 @@ try:
             pg.on('pageerror',lambda e: errs.append(str(e)))
             pg.goto(url); pg.wait_for_selector('#hd th[data-i]')
             dv=pg.evaluate("document.querySelector('#view').value")
-            ck(dv==('compact' if w<600 else 'table'),f'{w}px default view {dv}')
+            # FEATURES.altViews:false (2026-12-07, Jeff): one full-width Table view; View dropdown hidden; Compact/Stacked code kept.
+            alt=pg.evaluate("typeof FEATURES==='undefined'||!!FEATURES.altViews")
+            VIEWS=['table','compact','stacked'] if alt else ['table']
+            if not alt: ck(pg.evaluate("document.querySelector('#view').hidden"),f'{w}px #view not hidden with altViews off')
+            ck(dv==('compact' if (w<600 and alt) else 'table'),f'{w}px default view {dv}')
             ck(pg.locator('#pk').count()==0,'#pk still present')
             labels=pg.evaluate("[...document.querySelectorAll('#view option')].map(o=>o.textContent)")
             ck(labels==['Table view','Compact view','Stacked view'],f'view labels {labels}')
-            for v in ['table','compact','stacked']:
-                pg.select_option('#view',v); pg.wait_for_timeout(300)
+            for v in VIEWS:
+                if alt: pg.select_option('#view',v); pg.wait_for_timeout(300)
                 r=pg.evaluate("""()=>{const a=document.querySelector('#hd th.attr'),c=document.querySelector('#hd th[data-i]');
                  return {cls:document.body.className,sw:document.documentElement.scrollWidth,cw:document.documentElement.clientWidth,
                  pos:getComputedStyle(a).position,aw:a.offsetWidth,colw:c.offsetWidth,hash:location.hash,
@@ -41,18 +45,22 @@ try:
                 ck(f'v{v}' in r['cls'],f'{tag} body class {r["cls"]}')
                 ck(r['sw']<=r['cw'],f'{tag} sideways page scroll {r["sw"]}>{r["cw"]}')
                 ck(r['rows']>5,f'{tag} rows {r["rows"]}')
-                ck(f'v={v[0]}' in r['hash'],f'{tag} hash {r["hash"]}')
+                if alt: ck(f'v={v[0]}' in r['hash'],f'{tag} hash {r["hash"]}')
                 if v!='stacked':
                     ck(r['pos']=='sticky',f'{tag} attr not sticky')
-                    ck(r['colw']>=165,f'{tag} column {r["colw"]}px')
+                    ck(r['colw']>=(165 if alt else 240),f'{tag} column {r["colw"]}px')
                     if w<600: ck(105<=r['aw']<=130,f'{tag} attr width {r["aw"]}')
                 print(tag,r)
             # hash persistence across reload
-            pg.select_option('#view','stacked'); pg.reload(); pg.wait_for_selector('#hd th[data-i]')
-            ck(pg.evaluate("document.querySelector('#view').value")=='stacked','view not restored from hash')
-            pg.goto(url+'#v=dsk'); pg.reload(); pg.wait_for_selector('#hd th[data-i]')
-            ck(pg.evaluate("document.querySelector('#view').value")=='table','legacy v=dsk not mapped to table')
-            pg.select_option('#view','table')
+            if alt:
+                pg.select_option('#view','stacked'); pg.reload(); pg.wait_for_selector('#hd th[data-i]')
+                ck(pg.evaluate("document.querySelector('#view').value")=='stacked','view not restored from hash')
+                pg.goto(url+'#v=dsk'); pg.reload(); pg.wait_for_selector('#hd th[data-i]')
+                ck(pg.evaluate("document.querySelector('#view').value")=='table','legacy v=dsk not mapped to table')
+                pg.select_option('#view','table')
+            else:
+                pg.goto(url+'#v=s'); pg.reload(); pg.wait_for_selector('#hd th[data-i]')
+                ck(pg.evaluate("document.body.classList.contains('vtable')&&!document.body.classList.contains('vstacked')"),'old #v=s link did not fall back to table')
             # expand/collapse
             pg.click('#call'); ck(pg.evaluate("[...document.querySelectorAll('#bd tr[data-sec]')].every(t=>t.hidden)"),f'{w}px collapse all')
             pg.click('#xall'); ck(pg.evaluate("[...document.querySelectorAll('#bd tr[data-sec]')].every(t=>!t.hidden)"),f'{w}px expand all')
@@ -76,10 +84,14 @@ try:
             pg.click('#xb'); ck(pg.is_visible('#xin'),f'{w}px decoder'); pg.fill('#xin','ETBF'); pg.wait_for_timeout(200)
             ck(pg.locator('#xo .xc').count()>0,f'{w}px decoder result'); pg.click('#xb')
             # compact floating bar
-            pg.select_option('#cat','AAA main body'); pg.select_option('#view','compact'); pg.wait_for_timeout(200)
-            pg.evaluate("scrollTo(0,document.querySelector('#bd').getBoundingClientRect().top+scrollY+300)"); pg.wait_for_timeout(300)
-            ck(pg.evaluate("document.querySelector('#mini').classList.contains('on')"),f'{w}px mini bar not shown in compact')
-            pg.select_option('#view','table'); pg.wait_for_timeout(200)
+            pg.select_option('#cat','AAA main body')
+            if alt:
+                pg.select_option('#view','compact'); pg.wait_for_timeout(200)
+                pg.evaluate("scrollTo(0,document.querySelector('#bd').getBoundingClientRect().top+scrollY+300)"); pg.wait_for_timeout(300)
+                ck(pg.evaluate("document.querySelector('#mini').classList.contains('on')"),f'{w}px mini bar not shown in compact')
+                pg.select_option('#view','table'); pg.wait_for_timeout(200)
+            else:
+                pg.evaluate("scrollTo(0,document.querySelector('#bd').getBoundingClientRect().top+scrollY+300)"); pg.wait_for_timeout(300)
             ck(not pg.evaluate("document.querySelector('#mini').classList.contains('on')"),f'{w}px mini bar shown in table view')
             ck(not errs,f'{w}px JS errors {errs[:3]}')
             ctx.close()
