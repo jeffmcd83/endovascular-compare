@@ -44,7 +44,7 @@ C={'AAA main body':['mdt-endurant-ii','mdt-endurant-iis','mdt-endurant-ii-aui','
 CAT={i:c for c,L in C.items() for i in L}
 # Internal research notes reworded for public display (facts unchanged)
 NOTE={
- 'cook-zenith-flex':'Indications, sizes, fixation and materials are left blank: the FDA summary for P020018 names "Zenith AAA", not "Zenith Flex", so its facts are not applied to this model.',
+ 'cook-zenith-flex':'Pass 07: indication, neck/iliac criteria, sizes, Fr, fixation and materials now come from the Cook Zenith Flex AAA IFU (T_ZAAAF_REV5), main body and iliac legs only. The original Zenith AAA SSED is not used for this model.',
  'elx-ovation-ix':'The original Ovation FDA summary (2012) names "Ovation", not "Ovation iX"; its indications are not applied to this model.',
  'ta-thoraflex':'Open surgical (frozen elephant trunk) device, listed in its own category.',
  'art-evita-open-neo':'Open surgical (frozen elephant trunk) device, listed in its own category.',

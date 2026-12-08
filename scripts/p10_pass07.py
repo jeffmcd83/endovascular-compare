@@ -159,5 +159,18 @@ put('art-amds', 'scalar', {'mri_status': 'MR Conditional (1.5 T or 3 T; max spat
 # ================= Endospan NEXUS =================
 put('endospan-nexus', 'scalar', {'fixation': 'Thunderbolt-shaped Arch Stent Graft designed for stability and fixation; Ascending Curved Arch Stent secured by a Locking Stent (fixation system)'}, [SSED('P250033', '25', 'NEXUS')])
 
+
+# ================= Cook Spiral-Z / Renu converter (Cook US product pages) =================
+COOK_ZSLE = S('cook:ai_zsle_webds', 'Cook Medical US product page: Zenith Spiral-Z AAA Iliac Leg Graft (order table, indication)', 'https://www.cookmedical.com/products/ai_zsle_webds')
+COOK_RENUC = S('cook:ndo_renuconv_webds', 'Cook Medical US product page: Zenith Renu AAA Ancillary Graft Converter (order table, indication)', 'https://www.cookmedical.com/products/ndo_renuconv_webds/')
+put('cook-zenith-spiral-z', 'scalar', {'indication': 'For use with the Zenith AAA Endovascular Graft family (Zenith Flex, Renu, Fenestrated, Branch Iliac) during a primary or secondary procedure in patients with adequate iliac/femoral access compatible with the required introduction systems.'}, [COOK_ZSLE])
+put('cook-zenith-spiral-z', 'anatomy', {'access': 'adequate iliac/femoral access compatible with the required introduction systems'}, [COOK_ZSLE])
+put('cook-zenith-spiral-z', 'sizes', {'distal_diameter_mm': '9, 11, 13, 16, 20, 24', 'iliac_limb_length_mm': '39, 56, 74, 90, 107, 122 (working length; 107 and 122 mm offered for 9-13 mm diameters only)',
+  'delivery_profile_fr': {'9-16 mm legs': 14, '20-24 mm legs': 16}}, [COOK_ZSLE])
+put('cook-zenith-renu', 'scalar', {'indication': 'Secondary endovascular intervention in patients with prior endovascular repair of infrarenal abdominal aortic or aorto-iliac aneurysm in which there is inadequate proximal fixation or seal (Renu Ancillary Graft with Z-Trak; converter page).'}, [COOK_RENUC])
+put('cook-zenith-renu', 'sizes', {'proximal_diameter_mm': '22, 24, 26, 28, 30, 32, 36 (converter)', 'distal_diameter_mm': '12 (converter)',
+  'body_length_mm': '113 (converter 22-32 mm); 127 (converter 36 mm)', 'delivery_profile_fr': {'converter 22-26 mm': 18, 'converter 28-32 mm': 20, 'converter 36 mm': 22}}, [COOK_RENUC])
+P['cook-zenith-renu']['notes'] = 'Indication and sizes from the Cook US converter product page only; main body extension (RX) specs not yet verified from a Cook page or IFU.'
+
 json.dump(D, open(F, 'w'), indent=1, ensure_ascii=False)
 print('patched', F)

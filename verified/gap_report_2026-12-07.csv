@@ -1,0 +1,617 @@
+product_id,product,vendor,category,market,attribute,applies,blank_before,blank_after
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Indication,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Neck / landing-zone length,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Neck angulation,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Diameters (sizes),yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Lengths (sizes),yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Fixation,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Materials,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,MRI status,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,FDA approval (PMA),yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,Catalog prefixes,yes,filled,filled
+mdt-endurant-ii,Endurant II Stent Graft System (bifurcated),Medtronic,AAA main body,US,GUDID record,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Indication,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Neck / landing-zone length,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Neck angulation,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Diameters (sizes),yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Lengths (sizes),yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Fixation,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Materials,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,MRI status,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,FDA approval (PMA),yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,Catalog prefixes,yes,filled,filled
+mdt-endurant-iis,"Endurant IIs Stent Graft System (short bifurcated, aortic)",Medtronic,AAA main body,US,GUDID record,yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Indication,yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Neck / landing-zone length,yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Neck angulation,yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Diameters (sizes),yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Lengths (sizes),yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Fixation,yes,blank,blank
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Materials,yes,blank,blank
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,MRI status,yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,FDA approval (PMA),yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,Catalog prefixes,yes,filled,filled
+mdt-endurant-ii-aui,Endurant II Aorto-Uni-Iliac (AUI) Stent Graft,Medtronic,AAA main body,US,GUDID record,yes,blank,blank
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Indication,yes,blank,blank
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Neck / landing-zone length,no,,
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Neck / aortic diameter,no,,
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Neck angulation,no,,
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Iliac / access anatomy,yes,blank,blank
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Diameters (sizes),yes,filled,filled
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Lengths (sizes),yes,filled,filled
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Sheath / delivery profile (Fr),yes,filled,filled
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Fixation,no,,
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Materials,yes,blank,blank
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,MRI status,yes,filled,filled
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,FDA approval (PMA),yes,filled,filled
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,Catalog prefixes,yes,filled,filled
+mdt-endurant-ii-limb,Endurant II/IIs Limbs,Medtronic,Iliac limbs & extensions,US,GUDID record,yes,blank,blank
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Indication,yes,blank,blank
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Neck / landing-zone length,no,,
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Neck / aortic diameter,no,,
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Neck angulation,no,,
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Iliac / access anatomy,yes,blank,blank
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Diameters (sizes),yes,filled,filled
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Lengths (sizes),yes,filled,filled
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Sheath / delivery profile (Fr),yes,filled,filled
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Fixation,no,,
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Materials,yes,blank,blank
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,MRI status,yes,filled,filled
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,FDA approval (PMA),yes,filled,filled
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,Catalog prefixes,yes,filled,filled
+mdt-endurant-ii-iliac-ext,Endurant II Iliac Extensions,Medtronic,Iliac limbs & extensions,US,GUDID record,yes,blank,blank
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Indication,yes,blank,blank
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Neck / landing-zone length,yes,blank,blank
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Neck / aortic diameter,yes,blank,blank
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Neck angulation,yes,blank,blank
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Iliac / access anatomy,no,,
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Diameters (sizes),yes,filled,filled
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Lengths (sizes),yes,filled,filled
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Sheath / delivery profile (Fr),yes,filled,filled
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Fixation,yes,blank,blank
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Materials,yes,blank,blank
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,MRI status,yes,filled,filled
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,FDA approval (PMA),yes,filled,filled
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,Catalog prefixes,yes,filled,filled
+mdt-endurant-ii-aortic-ext,Endurant II Aortic Extensions (cuffs),Medtronic,Aortic cuffs,US,GUDID record,yes,blank,blank
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Indication,yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Neck / landing-zone length,yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Neck / aortic diameter,yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Neck angulation,no,,
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Iliac / access anatomy,no,,
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Diameters (sizes),yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Lengths (sizes),yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Sheath / delivery profile (Fr),yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Fixation,yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Materials,yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,MRI status,yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,FDA approval (PMA),yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,Catalog prefixes,yes,filled,filled
+mdt-valiant-captivia,Valiant Thoracic Stent Graft with Captivia Delivery System,Medtronic,Thoracic (TEVAR),US,GUDID record,yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Indication,yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Neck / landing-zone length,yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Neck / aortic diameter,yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Neck angulation,no,,
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Iliac / access anatomy,no,,
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Diameters (sizes),yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Lengths (sizes),yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Sheath / delivery profile (Fr),yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Fixation,yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Materials,yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,MRI status,yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,FDA approval (PMA),yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,Catalog prefixes,yes,filled,filled
+mdt-valiant-navion,Valiant Navion Thoracic Stent Graft System,Medtronic,Thoracic (TEVAR),US,GUDID record,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Indication,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Neck / landing-zone length,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Neck angulation,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Diameters (sizes),yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Lengths (sizes),yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Sheath / delivery profile (Fr),yes,blank,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Fixation,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Materials,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,MRI status,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,FDA approval (PMA),yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,Catalog prefixes,yes,filled,filled
+gore-excluder,GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System),Gore,AAA main body,US,GUDID record,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Indication,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Neck / landing-zone length,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Neck angulation,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Diameters (sizes),yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Lengths (sizes),yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Fixation,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Materials,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,MRI status,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,FDA approval (PMA),yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,Catalog prefixes,yes,filled,filled
+gore-cexc,GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System,Gore,AAA main body,US,GUDID record,yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Indication,yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Neck / landing-zone length,no,,
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Neck / aortic diameter,no,,
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Neck angulation,no,,
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Iliac / access anatomy,yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Diameters (sizes),yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Lengths (sizes),yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Sheath / delivery profile (Fr),yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Fixation,yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Materials,yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,MRI status,yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,FDA approval (PMA),yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,Catalog prefixes,yes,filled,filled
+gore-ibe,GORE EXCLUDER Iliac Branch Endoprosthesis (IBE),Gore,Iliac branch,US,GUDID record,yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Indication,yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Neck / landing-zone length,yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Neck / aortic diameter,yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Neck angulation,no,,
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Iliac / access anatomy,no,,
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Diameters (sizes),yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Lengths (sizes),yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Sheath / delivery profile (Fr),yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Fixation,yes,blank,blank
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Materials,yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,MRI status,yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,FDA approval (PMA),yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,Catalog prefixes,yes,filled,filled
+gore-ctag,"Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System",Gore,Thoracic (TEVAR),US,GUDID record,yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Indication,yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Neck / landing-zone length,yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Neck / aortic diameter,yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Neck angulation,no,,
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Iliac / access anatomy,no,,
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Diameters (sizes),yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Lengths (sizes),yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Sheath / delivery profile (Fr),yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Fixation,yes,blank,blank
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Materials,yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,MRI status,yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,FDA approval (PMA),yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,Catalog prefixes,yes,filled,filled
+gore-tbe,GORE TAG Thoracic Branch Endoprosthesis (TBE),Gore,Branched (arch & TAAA),US,GUDID record,yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Indication,yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Neck / landing-zone length,yes,blank,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Neck / aortic diameter,yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Neck angulation,no,,
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Iliac / access anatomy,no,,
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Diameters (sizes),yes,blank,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Lengths (sizes),yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Sheath / delivery profile (Fr),yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Fixation,yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Materials,yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,MRI status,yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,FDA approval (PMA),yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,Catalog prefixes,yes,filled,filled
+gore-tambe,GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE),Gore,Branched (arch & TAAA),US,GUDID record,yes,filled,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Indication,yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Neck / landing-zone length,yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Neck / aortic diameter,yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Neck angulation,yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Iliac / access anatomy,yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Diameters (sizes),yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Lengths (sizes),yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Sheath / delivery profile (Fr),yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Fixation,yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Materials,yes,blank,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,MRI status,yes,filled,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,FDA approval (PMA),yes,filled,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,Catalog prefixes,yes,filled,filled
+cook-zenith-flex,Zenith Flex AAA Endovascular Graft,Cook,AAA main body,US,GUDID record,yes,filled,filled
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Indication,yes,blank,blank
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Neck / landing-zone length,no,,
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Neck / aortic diameter,no,,
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Neck angulation,no,,
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Iliac / access anatomy,yes,blank,blank
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Diameters (sizes),yes,blank,blank
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Lengths (sizes),yes,blank,blank
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Sheath / delivery profile (Fr),yes,blank,blank
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Fixation,no,,
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Materials,yes,blank,blank
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,MRI status,yes,filled,filled
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,FDA approval (PMA),yes,filled,filled
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,Catalog prefixes,yes,filled,filled
+cook-zenith-aaa-legs,Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug,Cook,Iliac limbs & extensions,US,GUDID record,yes,blank,blank
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Indication,yes,blank,filled
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Neck / landing-zone length,no,,
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Neck / aortic diameter,no,,
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Neck angulation,no,,
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Iliac / access anatomy,yes,blank,filled
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Diameters (sizes),yes,blank,filled
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Lengths (sizes),yes,blank,filled
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Sheath / delivery profile (Fr),yes,blank,filled
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Fixation,no,,
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Materials,yes,blank,blank
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,MRI status,yes,filled,filled
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,FDA approval (PMA),yes,blank,blank
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,Catalog prefixes,yes,filled,filled
+cook-zenith-spiral-z,Zenith Spiral-Z AAA Iliac Leg,Cook,Iliac limbs & extensions,US,GUDID record,yes,filled,filled
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Indication,yes,blank,filled
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Neck / landing-zone length,yes,blank,blank
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Neck / aortic diameter,yes,blank,blank
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Neck angulation,yes,blank,blank
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Iliac / access anatomy,no,,
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Diameters (sizes),yes,blank,filled
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Lengths (sizes),yes,blank,filled
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Sheath / delivery profile (Fr),yes,blank,filled
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Fixation,yes,blank,blank
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Materials,yes,blank,blank
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,MRI status,yes,filled,filled
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,FDA approval (PMA),yes,blank,blank
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,Catalog prefixes,yes,filled,filled
+cook-zenith-renu,Zenith Renu AAA Ancillary Graft (main body extension / converter),Cook,Aortic cuffs,US,GUDID record,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Indication,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Neck / landing-zone length,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Neck / aortic diameter,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Neck angulation,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Iliac / access anatomy,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Diameters (sizes),yes,blank,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Lengths (sizes),yes,blank,blank
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Sheath / delivery profile (Fr),yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Fixation,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Materials,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,MRI status,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,FDA approval (PMA),yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,Catalog prefixes,yes,filled,filled
+cook-zfen,Zenith Fenestrated AAA Endovascular Graft (ZFEN),Cook,Fenestrated,US,GUDID record,yes,filled,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Indication,yes,filled,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Neck / landing-zone length,no,,
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Neck / aortic diameter,no,,
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Neck angulation,no,,
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Iliac / access anatomy,yes,filled,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Diameters (sizes),yes,blank,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Lengths (sizes),yes,blank,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Sheath / delivery profile (Fr),yes,filled,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Fixation,yes,blank,blank
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Materials,yes,filled,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,MRI status,yes,filled,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,FDA approval (PMA),yes,filled,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,Catalog prefixes,yes,filled,filled
+cook-zbis,Zenith Iliac Branch (ZBIS),Cook,Iliac branch,US,GUDID record,yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Indication,yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Neck / landing-zone length,yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Neck / aortic diameter,yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Neck angulation,no,,
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Iliac / access anatomy,no,,
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Diameters (sizes),yes,blank,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Lengths (sizes),yes,blank,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Sheath / delivery profile (Fr),yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Fixation,yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Materials,yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,MRI status,yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,FDA approval (PMA),yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,Catalog prefixes,yes,filled,filled
+cook-zenith-alpha-thoracic,Zenith Alpha Thoracic Endovascular Graft,Cook,Thoracic (TEVAR),US,GUDID record,yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Indication,yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Neck / landing-zone length,yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Neck / aortic diameter,yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Neck angulation,no,,
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Iliac / access anatomy,no,,
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Diameters (sizes),yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Lengths (sizes),yes,blank,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Sheath / delivery profile (Fr),yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Fixation,yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Materials,yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,MRI status,yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,FDA approval (PMA),yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,Catalog prefixes,yes,filled,filled
+cook-zenith-tx2,Zenith TX2 TAA Endovascular Graft (Pro-Form),Cook,Thoracic (TEVAR),US,GUDID record,yes,filled,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Indication,yes,filled,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Neck / landing-zone length,yes,blank,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Neck / aortic diameter,yes,blank,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Neck angulation,no,,
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Iliac / access anatomy,no,,
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Diameters (sizes),yes,blank,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Lengths (sizes),yes,blank,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Sheath / delivery profile (Fr),yes,filled,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Fixation,yes,blank,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Materials,yes,filled,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,MRI status,yes,filled,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,FDA approval (PMA),yes,filled,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,Catalog prefixes,yes,filled,filled
+cook-zenith-dissection,Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent),Cook,Thoracic (TEVAR),US,GUDID record,yes,filled,filled
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Indication,yes,filled,filled
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Neck / landing-zone length,yes,blank,blank
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Neck / aortic diameter,yes,blank,blank
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Neck angulation,yes,blank,blank
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Iliac / access anatomy,yes,blank,blank
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Diameters (sizes),yes,filled,filled
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Lengths (sizes),yes,blank,blank
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Sheath / delivery profile (Fr),yes,filled,filled
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Fixation,yes,blank,blank
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Materials,yes,blank,blank
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,MRI status,yes,blank,blank
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,FDA approval (PMA),no,,
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,Catalog prefixes,no,,
+cook-zenith-alpha-aaa,Zenith Alpha Abdominal Endovascular Graft,Cook,AAA main body,non-US,GUDID record,no,,
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Indication,yes,filled,filled
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Neck / landing-zone length,yes,filled,filled
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Neck / aortic diameter,yes,filled,filled
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Neck angulation,no,,
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Iliac / access anatomy,no,,
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Diameters (sizes),yes,filled,filled
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Lengths (sizes),yes,filled,filled
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Sheath / delivery profile (Fr),yes,filled,filled
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Fixation,yes,blank,blank
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Materials,yes,blank,blank
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,MRI status,yes,blank,blank
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,FDA approval (PMA),no,,
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,Catalog prefixes,no,,
+cook-tbranch,Zenith t-Branch Thoracoabdominal Endovascular Graft,Cook,Branched (arch & TAAA),non-US,GUDID record,no,,
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Indication,yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Neck / landing-zone length,yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Neck / aortic diameter,yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Neck angulation,yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Iliac / access anatomy,yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Diameters (sizes),yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Lengths (sizes),yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Sheath / delivery profile (Fr),yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Fixation,yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Materials,yes,blank,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,MRI status,yes,filled,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,FDA approval (PMA),yes,filled,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,Catalog prefixes,yes,filled,filled
+elx-afx2,AFX2 Bifurcated Endograft System,Endologix,AAA main body,US,GUDID record,yes,filled,filled
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Indication,yes,blank,blank
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Neck / landing-zone length,yes,blank,blank
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Neck / aortic diameter,yes,blank,blank
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Neck angulation,yes,blank,blank
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Iliac / access anatomy,no,,
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Diameters (sizes),yes,blank,filled
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Lengths (sizes),yes,blank,filled
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Sheath / delivery profile (Fr),yes,blank,filled
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Fixation,yes,blank,filled
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Materials,yes,blank,blank
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,MRI status,yes,filled,filled
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,FDA approval (PMA),yes,filled,filled
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,Catalog prefixes,yes,blank,blank
+elx-vela,Vela Proximal Endograft System (AFX platform),Endologix,Aortic cuffs,US,GUDID record,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Indication,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Neck / landing-zone length,yes,blank,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Neck angulation,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Diameters (sizes),yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Lengths (sizes),yes,blank,blank
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Fixation,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Materials,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,MRI status,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,FDA approval (PMA),yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,Catalog prefixes,yes,filled,filled
+elx-alto,Alto Abdominal Stent Graft System,Endologix,AAA main body,US,GUDID record,yes,filled,filled
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Indication,yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Neck / landing-zone length,yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Neck / aortic diameter,yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Neck angulation,yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Iliac / access anatomy,yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Diameters (sizes),yes,filled,filled
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Lengths (sizes),yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Fixation,yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Materials,yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,MRI status,yes,filled,filled
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,FDA approval (PMA),yes,filled,filled
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,Catalog prefixes,yes,blank,blank
+elx-ovation-ix,Ovation iX Abdominal Stent Graft System,Endologix,AAA main body,US,GUDID record,yes,filled,filled
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Indication,yes,blank,blank
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Neck / landing-zone length,no,,
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Neck / aortic diameter,no,,
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Neck angulation,no,,
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Iliac / access anatomy,yes,blank,blank
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Diameters (sizes),yes,filled,filled
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Lengths (sizes),yes,filled,filled
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Sheath / delivery profile (Fr),yes,filled,filled
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Fixation,no,,
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Materials,yes,blank,blank
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,MRI status,yes,filled,filled
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,FDA approval (PMA),yes,filled,filled
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,Catalog prefixes,yes,blank,blank
+elx-ovation-ix-iliac,Ovation iX Iliac Stent Graft (limbs/extensions),Endologix,Iliac limbs & extensions,US,GUDID record,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Indication,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Neck / landing-zone length,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Neck angulation,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Diameters (sizes),yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Lengths (sizes),yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Fixation,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Materials,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,MRI status,yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,FDA approval (PMA),yes,filled,filled
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,Catalog prefixes,yes,blank,blank
+ta-treo,TREO Abdominal Stent-Graft System,Terumo Aortic,AAA main body,US,GUDID record,yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Indication,yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Neck / landing-zone length,yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Neck / aortic diameter,yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Neck angulation,no,,
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Iliac / access anatomy,no,,
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Diameters (sizes),yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Lengths (sizes),yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Sheath / delivery profile (Fr),yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Fixation,yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Materials,yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,MRI status,yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,FDA approval (PMA),yes,filled,filled
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,Catalog prefixes,yes,blank,blank
+ta-relaypro,RelayPro Thoracic Stent-Graft System (Bare Stent and NBS),Terumo Aortic,Thoracic (TEVAR),US,GUDID record,yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Indication,yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Neck / landing-zone length,yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Neck / aortic diameter,yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Neck angulation,no,,
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Iliac / access anatomy,no,,
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Diameters (sizes),yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Lengths (sizes),yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Sheath / delivery profile (Fr),yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Fixation,yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Materials,yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,MRI status,yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,FDA approval (PMA),yes,filled,filled
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,Catalog prefixes,yes,blank,blank
+ta-relayplus,Relay Plus Thoracic Stent-Graft System,Terumo Aortic,Thoracic (TEVAR),US,GUDID record,yes,filled,filled
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Indication,yes,filled,filled
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Neck / landing-zone length,no,,
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Neck / aortic diameter,no,,
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Neck angulation,no,,
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Iliac / access anatomy,no,,
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Diameters (sizes),yes,blank,filled
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Lengths (sizes),yes,blank,filled
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Sheath / delivery profile (Fr),no,,
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Fixation,no,,
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Materials,yes,filled,filled
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,MRI status,yes,blank,filled
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,FDA approval (PMA),yes,filled,filled
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,Catalog prefixes,yes,blank,blank
+ta-thoraflex,Thoraflex Hybrid (Plexus 4 / Ante-Flo),Terumo Aortic,Open hybrid arch & AMDS,US,GUDID record,yes,blank,blank
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Indication,yes,filled,filled
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Neck / landing-zone length,yes,blank,blank
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Neck / aortic diameter,yes,filled,filled
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Neck angulation,yes,filled,filled
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Iliac / access anatomy,yes,filled,filled
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Diameters (sizes),yes,filled,filled
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Lengths (sizes),yes,blank,blank
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Sheath / delivery profile (Fr),yes,filled,filled
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Fixation,yes,filled,filled
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Materials,yes,filled,filled
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,MRI status,yes,blank,blank
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,FDA approval (PMA),no,,
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,Catalog prefixes,no,,
+ta-anaconda-cm,"Anaconda Stent-Graft System (Custom Made, incl. fenestrated)",Terumo Aortic,Fenestrated,non-US,GUDID record,no,,
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Indication,yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Neck / landing-zone length,yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Neck angulation,yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Diameters (sizes),yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Lengths (sizes),yes,blank,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Fixation,yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Materials,yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,MRI status,yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,FDA approval (PMA),yes,filled,filled
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,Catalog prefixes,yes,blank,blank
+cordis-incraft,INCRAFT AAA Stent Graft System,Cordis,AAA main body,US,GUDID record,yes,blank,blank
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Indication,yes,filled,filled
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Neck / landing-zone length,yes,filled,filled
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Neck / aortic diameter,yes,filled,filled
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Neck angulation,no,,
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Iliac / access anatomy,no,,
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Diameters (sizes),yes,blank,blank
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Lengths (sizes),yes,blank,blank
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Sheath / delivery profile (Fr),yes,filled,filled
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Fixation,yes,blank,filled
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Materials,yes,filled,filled
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,MRI status,yes,filled,filled
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,FDA approval (PMA),yes,filled,filled
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,Catalog prefixes,yes,blank,blank
+endospan-nexus,NEXUS Aortic Arch Stent Graft System,Artivion / Endospan,Branched (arch & TAAA),US,GUDID record,yes,filled,filled
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Indication,yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Neck / landing-zone length,yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Neck / aortic diameter,yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Neck angulation,yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Iliac / access anatomy,yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Diameters (sizes),yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Lengths (sizes),yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Sheath / delivery profile (Fr),yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Fixation,yes,filled,filled
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Materials,yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,MRI status,yes,blank,blank
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,FDA approval (PMA),no,,
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,Catalog prefixes,no,,
+art-etegra,E-tegra Stent Graft System,Artivion,AAA main body,non-US,GUDID record,no,,
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Indication,yes,filled,filled
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Neck / landing-zone length,no,,
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Neck / aortic diameter,no,,
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Neck angulation,no,,
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Iliac / access anatomy,yes,blank,blank
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Diameters (sizes),yes,blank,blank
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Lengths (sizes),yes,blank,blank
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Sheath / delivery profile (Fr),yes,blank,blank
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Fixation,yes,blank,blank
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Materials,yes,blank,blank
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,MRI status,yes,blank,blank
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,FDA approval (PMA),no,,
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,Catalog prefixes,no,,
+art-eliac,E-liac Stent Graft System,Artivion,Iliac branch,non-US,GUDID record,no,,
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Indication,yes,filled,filled
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Neck / landing-zone length,yes,blank,blank
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Neck / aortic diameter,yes,blank,blank
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Neck angulation,no,,
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Iliac / access anatomy,no,,
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Diameters (sizes),yes,blank,blank
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Lengths (sizes),yes,blank,blank
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Sheath / delivery profile (Fr),yes,blank,blank
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Fixation,yes,blank,blank
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Materials,yes,blank,blank
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,MRI status,yes,blank,blank
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,FDA approval (PMA),no,,
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Catalog prefixes,no,,
+art-enside,E-nside TAAA Multibranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,GUDID record,no,,
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Indication,yes,filled,filled
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Neck / landing-zone length,yes,blank,blank
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Neck / aortic diameter,yes,blank,blank
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Neck angulation,no,,
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Iliac / access anatomy,no,,
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Diameters (sizes),yes,blank,blank
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Lengths (sizes),yes,blank,blank
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Sheath / delivery profile (Fr),yes,blank,blank
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Fixation,yes,blank,blank
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Materials,yes,blank,blank
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,MRI status,yes,blank,blank
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,FDA approval (PMA),no,,
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,Catalog prefixes,no,,
+art-extra-design,E-xtra Design MultiBranch Stent Graft System,Artivion,Branched (arch & TAAA),non-US,GUDID record,no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Indication,yes,filled,filled
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Neck / landing-zone length,no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Neck / aortic diameter,no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Neck angulation,no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Iliac / access anatomy,no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Diameters (sizes),yes,blank,blank
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Lengths (sizes),yes,blank,blank
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Sheath / delivery profile (Fr),no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Fixation,no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Materials,yes,blank,blank
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,MRI status,yes,blank,blank
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,FDA approval (PMA),no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,Catalog prefixes,no,,
+art-evita-open-neo,E-vita Open Neo Hybrid Stent Graft System,Artivion,Open hybrid arch & AMDS,non-US,GUDID record,no,,
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Indication,yes,filled,filled
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Neck / landing-zone length,no,,
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Neck / aortic diameter,no,,
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Neck angulation,no,,
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Iliac / access anatomy,no,,
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Diameters (sizes),yes,blank,filled
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Lengths (sizes),yes,blank,filled
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Sheath / delivery profile (Fr),no,,
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Fixation,no,,
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Materials,yes,filled,filled
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,MRI status,yes,blank,filled
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,FDA approval (PMA),yes,filled,filled
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,Catalog prefixes,yes,blank,blank
+art-amds,AMDS Hybrid Prosthesis,Artivion,Open hybrid arch & AMDS,US,GUDID record,yes,blank,blank
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Indication,yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Neck / landing-zone length,yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Neck / aortic diameter,yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Neck angulation,yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Iliac / access anatomy,yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Diameters (sizes),yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Lengths (sizes),yes,blank,blank
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Sheath / delivery profile (Fr),yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Fixation,yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Materials,yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,MRI status,yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,FDA approval (PMA),yes,filled,filled
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,Catalog prefixes,yes,blank,blank
+lombard-aorfix,Aorfix AAA Flexible Stent Graft System,Lombard Medical,AAA main body,US,GUDID record,yes,filled,filled
