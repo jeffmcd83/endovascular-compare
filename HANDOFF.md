@@ -53,3 +53,9 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - No device data, dropdown options or filter logic changed.
 - Endovascular: flag `var FEATURES={altViews:false};` in the first `<script>` right after `<body>` in `app/template.html` (line 72), so the early body-class script and the main script both honor it. Wrapper `.wrap.xg-tw#cmp`. New `<footer class="xg-ft">` (this guide had none) on the comparison page and both subpages. `tools/view_gate.py` is flag-aware: with altViews off it checks Table only (240px columns, #view hidden, old `#v=s` links fall back to Table); with altViews on it runs the original three-view checks.
 - Rollback to v1.3: `git checkout v1.3 -- site app tools/view_gate.py && git commit -qm "Rollback to v1.3" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable`.
+
+## 2026-12-07 — Privacy Policy wording softened (Jeff: "Yes soften.")
+- Shared block (all five guides, identical) Privacy Policy updated to be accurate today: the sites currently have no accounts or logins and collect no personal data, set no cookies, and use only privacy-friendly, cookie-free performance analytics (Cloudflare Web Analytics). Future accounts/team access would collect only minimal account/subscription data (e.g. email). Unchanged: no patient PHI/HIPAA data; does not sell personal information. Terms of Use and footer text unchanged.
+- Source of the block: `/workspace/xguide-layout/shared/xg_shared.html` → `python3 /workspace/xguide-layout/reinject.py`. Previous block backup: `/workspace/xguide-layout/shared/xg_shared.pre-softprivacy.html`.
+
+- Rollback (privacy wording) to v1.4: `git checkout v1.4 -- site app tools/view_gate.py && git commit -qm "Rollback to v1.4" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable`.
