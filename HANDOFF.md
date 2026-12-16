@@ -68,3 +68,15 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - Source of the block: `/workspace/xguide-layout/shared/xg_shared.html` → `python3 /workspace/xguide-layout/reinject.py`. Previous block backup: `/workspace/xguide-layout/shared/xg_shared.pre-softprivacy.html`.
 
 - Rollback (privacy wording) to v1.4: `git checkout v1.4 -- site app tools/view_gate.py && git commit -qm "Rollback to v1.4" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable`.
+
+## 2026-12-16 pass 08 — fill pass from Jeff's 2026-12-15 Drive upload (feature branch `preview-pass08`, NOT released)
+- Sources: shared library `/workspace/cardio-sources` commit f8b7a58 (14 new Endovascular PDFs). Patch: `scripts/p11_pass08.py` (idempotent, over verified/products.json). Preview built with PASS='08'; root (v1.5, pass 07 data) untouched.
+- Fills (21 applicable cells, all US): Endurant II AUI fixation + materials; Endurant II/IIs limbs and Endurant II iliac extensions iliac diameter + materials; Endurant II aortic extensions neck/aortic diameter, fixation, materials (Medtronic Endurant II/IIs IFU M052195T001 AC, 2026-06-04, pp. 6-8); ZFEN lengths (Cook IFU-FU-V005 p. 33, = IFU-FU/3 p. 26); ALTO length 80 mm (ALTO QRG MM2534-ALL Rev 01 pp. 24, 26); Ovation iX indication, neck diameter, neck angulation, iliac anatomy, length, fixation, materials (Ovation iX US IFU 810-0017-01-01 Rev C, 2020, pp. 3, 6-7, 24); Ovation iX iliac limbs/extensions iliac anatomy, materials (same IFU) and catalog prefixes TV-IL/TV-EX (ALTO QRG US model numbers pp. 26-29).
+- Note updates: Endurant II aortic extensions note now states ETCF = 49 mm and ETTF = 70 mm covered length (Medtronic U.S. Aortic product catalog 2024, p. 9). Ovation iX display note (app/status.py) updated.
+- Citation fix: Gore Endovascular Aortic Configurations cited as 24VS4003-EN; the PDF prints 26VS4003-EN03 (October 2026). Fixed in 2 source titles + 1 value string, and in scripts/p10_pass07.py.
+- No existing device value was contradicted by the new documents; no corrections.
+- Not used: original Endurant IFU M720548B001 Rev AB (names "Endurant", not Endurant II/IIs); 2017 Endurant II/IIs IFU (older revision); clinical update and rupture-ready one-pager (no component specs); Ovation iX OUS brochure and ALTO/Ovation iX OUS sizing list (OUS-only, US devices); Renu slide deck (no region marking; would be sole source). ZBIS IFU does not state a fixation mechanism (barbs appear only in generic adverse-event lists) — left blank.
+- Still blank: limbs/extensions/cuffs indication (IFU indications name only the bifurcated and AUI stent grafts); Ovation iX neck length (not stated); ZBIS fixation; others unchanged.
+- Gap counts (tools/gap_report.py): blanks 122 -> 101 of 514 applicable; US-marketed 71 -> 50. Report: verified/gap_report_pass08.md/.csv.
+- Gates (local): site_gate PASSED, view_gate PASSED.
+- Deploy: branch only. Do NOT push/merge to main or master until Jeff says "push live" in this bot's own chat.

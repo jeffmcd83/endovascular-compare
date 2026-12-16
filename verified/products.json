@@ -364,8 +364,8 @@
      20
     ]
    },
-   "fixation": null,
-   "materials": null,
+   "fixation": "Suprarenal: suprarenal stent (not covered with fabric) with anchor pins",
+   "materials": "Nitinol stents sewn to polyester graft fabric with polyester and polyethylene suture; platinum-iridium and platinum radiopaque markers (IFU: all Endurant II/IIs stent graft configurations)",
    "mri_status": "MR Conditional (1.5T and 3.0T)",
    "approvals": {
     "fda_pma": "P100021"
@@ -417,6 +417,20 @@
       "title": "FDA PMA database record P100021 (Endurant)",
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
      }
+    ],
+    "fixation": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
+    ],
+    "materials": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
     ]
    }
   },
@@ -433,7 +447,9 @@
    ],
    "us_commercial_status": null,
    "indication": null,
-   "anatomy": {},
+   "anatomy": {
+    "iliac_diameter_mm": "8-25"
+   },
    "sizes": {
     "proximal_diameter_mm": [
      16
@@ -460,7 +476,7 @@
     ]
    },
    "fixation": null,
-   "materials": null,
+   "materials": "Nitinol stents sewn to polyester graft fabric with polyester and polyethylene suture; platinum-iridium and platinum radiopaque markers (IFU: all Endurant II/IIs stent graft configurations)",
    "mri_status": "MR Conditional (1.5T and 3.0T)",
    "approvals": {
     "fda_pma": "P100021"
@@ -503,6 +519,20 @@
       "title": "FDA PMA database record P100021 (Endurant)",
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
      }
+    ],
+    "anatomy": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
+    ],
+    "materials": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
     ]
    }
   },
@@ -519,7 +549,9 @@
    ],
    "us_commercial_status": null,
    "indication": null,
-   "anatomy": {},
+   "anatomy": {
+    "iliac_diameter_mm": "8-25"
+   },
    "sizes": {
     "diameter_mm": [
      10,
@@ -538,7 +570,7 @@
     ]
    },
    "fixation": null,
-   "materials": null,
+   "materials": "Nitinol stents sewn to polyester graft fabric with polyester and polyethylene suture; platinum-iridium and platinum radiopaque markers (IFU: all Endurant II/IIs stent graft configurations)",
    "mri_status": "MR Conditional (1.5T and 3.0T)",
    "approvals": {
     "fda_pma": "P100021"
@@ -576,6 +608,20 @@
       "title": "FDA PMA database record P100021 (Endurant)",
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
      }
+    ],
+    "anatomy": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
+    ],
+    "materials": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
     ]
    }
   },
@@ -592,7 +638,9 @@
    ],
    "us_commercial_status": null,
    "indication": null,
-   "anatomy": {},
+   "anatomy": {
+    "neck_diameter_mm": "19-32 (aortic diameter)"
+   },
    "sizes": {
     "diameter_mm": [
      23,
@@ -610,8 +658,8 @@
      20
     ]
    },
-   "fixation": null,
-   "materials": null,
+   "fixation": "Suprarenal: bare proximal suprarenal stent with anchor pins",
+   "materials": "Nitinol stents sewn to polyester graft fabric with polyester and polyethylene suture; platinum-iridium and platinum radiopaque markers (IFU: all Endurant II/IIs stent graft configurations)",
    "mri_status": "MR Conditional (1.5T and 3.0T)",
    "approvals": {
     "fda_pma": "P100021"
@@ -621,7 +669,7 @@
     "ETTF"
    ],
    "gudid": null,
-   "notes": "ETCF vs ETTF design difference not stated on the page; not inferred.",
+   "notes": "ETCF = 49 mm covered length and ETTF = 70 mm covered length (Medtronic U.S. Aortic product catalog 2024, p. 9); no other design difference is stated.",
    "sources": {
     "sizes": [
      {
@@ -649,6 +697,34 @@
       "id": "pma:P100021",
       "title": "FDA PMA database record P100021 (Endurant)",
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100021"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
+    ],
+    "fixation": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
+    ],
+    "materials": [
+     {
+      "id": "mdt:ifu-M052195T001-AC",
+      "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
+      "url": ""
+     }
+    ],
+    "notes": [
+     {
+      "id": "mdt:catalog-us-2024",
+      "title": "Medtronic U.S. Aortic product catalog 2024, p. 9 (Endurant II aortic extensions: ETCF 49 mm, ETTF 70 mm covered length) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_aortic-portfolio_catalog_US_Aortic_Product_Catalog_2024_US.pdf]",
+      "url": ""
      }
     ]
    }
@@ -995,7 +1071,7 @@
      18
     ],
     "trunk_proximal_diameter_mm": "23, 26, 28.5, 31, 35",
-    "trunk_ipsilateral_leg_diameter_mm": "14.5 (24VS4003 table; 12 mm variants appear in GUDID)",
+    "trunk_ipsilateral_leg_diameter_mm": "14.5 (26VS4003-EN03 table; 12 mm variants appear in GUDID)",
     "trunk_length_cm": "12, 13, 14, 16, 18",
     "contralateral_leg_diameter_mm": "12, 14.5, 16, 18, 20, 23, 27",
     "contralateral_leg_length_cm": "9.5, 10, 11.5, 12, 13.5, 14",
@@ -1070,7 +1146,7 @@
      },
      {
       "id": "gore:aortic-configurations",
-      "title": "Gore Endovascular Aortic Configurations (24VS4003-EN, Oct 2026): EXCLUDER AAA C3 and TAMBE catalogue / sheath tables",
+      "title": "Gore Endovascular Aortic Configurations (26VS4003-EN03, Oct 2026): EXCLUDER AAA C3 and TAMBE catalogue / sheath tables",
       "url": "https://aortic-sizing.goremedical.com/"
      }
     ],
@@ -1851,7 +1927,7 @@
      },
      {
       "id": "gore:aortic-configurations",
-      "title": "Gore Endovascular Aortic Configurations (24VS4003-EN, Oct 2026): EXCLUDER AAA C3 and TAMBE catalogue / sheath tables",
+      "title": "Gore Endovascular Aortic Configurations (26VS4003-EN03, Oct 2026): EXCLUDER AAA C3 and TAMBE catalogue / sheath tables",
       "url": "https://aortic-sizing.goremedical.com/"
      }
     ],
@@ -2293,7 +2369,10 @@
    },
    "sizes": {
     "delivery_system_fr": 20,
-    "main_body_diameter_mm": "24-36 (proximal body graft)"
+    "main_body_diameter_mm": "24-36 (proximal body graft)",
+    "proximal_body_length_mm": "24-32 mm diameter: 76, 91, 94, 106, 109, 121, 124; 34-36 mm diameter: 84, 99, 114, 129, 107, 122, 137",
+    "distal_body_length_mm": "76, 91, 106, 121",
+    "distal_body_ipsilateral_limb_length_mm": "28, 45, 62"
    },
    "fixation": "Suprarenal: bare barbed suprarenal stent on proximal body",
    "materials": "Woven polyester, stainless steel Cook-Z stents, polyester/polypropylene suture; nitinol fenestration rings; gold markers",
@@ -2332,6 +2411,16 @@
       "id": "ssed:P020018S040",
       "title": "FDA SSED P020018S040 (Zenith Fenestrated)",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/P020018S040B.pdf"
+     },
+     {
+      "id": "cook:ifu-zfen-v005",
+      "title": "Cook Zenith Fenestrated AAA Endovascular Graft, Instructions for Use, IFU-FU-V005 (2023-08), p. 33, Tables 10.6.1 and 10.6.2 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/cook/cook_zenith-fenestrated_ifu_IFU-FU-V005_US.pdf]",
+      "url": ""
+     },
+     {
+      "id": "cook:ifu-zfen-v3",
+      "title": "Cook Zenith Fenestrated AAA Endovascular Graft, Instructions for Use, IFU-FU/3 (2012), p. 26, Tables 10.6.1 and 10.6.2 (same length tables) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/cook/cook_zenith-fenestrated_ifu_IFU-FU-3_US.pdf]",
+      "url": ""
      }
     ],
     "fixation": [
@@ -3253,7 +3342,8 @@
      29,
      34
     ],
-    "delivery_od_fr_max": 15.4
+    "delivery_od_fr_max": 15.4,
+    "labeled_length_mm": "80 (aortic body, all diameters)"
    },
    "fixation": "Suprarenal: bare proximal stent with 8 anchors",
    "materials": "Low-permeability PTFE graft, nitinol stent, PEG-based polymer fill, FEP",
@@ -3302,6 +3392,11 @@
       "id": "ssed:P120006S031",
       "title": "FDA SSED P120006S031 (Alto)",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf12/P120006S031B.pdf"
+     },
+     {
+      "id": "elx:alto-qrg-MM2534",
+      "title": "Endologix ALTO Abdominal Stent Graft System Quick Reference Guide MM2534-ALL Rev 01 (2022), pp. 24, 26-29 (US model numbers) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_alto_qrg_MM2534-ALL_Rev_01_US.pdf]",
+      "url": ""
      }
     ],
     "fixation": [
@@ -3367,8 +3462,13 @@
     "US"
    ],
    "us_commercial_status": "In commercial distribution (GUDID 5/5)",
-   "indication": null,
-   "anatomy": {},
+   "indication": "Treatment of patients with abdominal aortic aneurysms having vascular morphology suitable for endovascular repair, including adequate iliac/femoral access, a proximal aortic landing zone with inner wall diameter 16-30 mm at 13 mm below the inferior renal artery and aortic angle <=60 degrees if proximal neck >=10 mm (<=45 degrees if proximal neck <10 mm), and a distal iliac landing zone >=10 mm long with inner wall diameter 8-25 mm.",
+   "anatomy": {
+    "neck_diameter_mm": "16-30 (inner wall, at 13 mm below the inferior renal artery)",
+    "neck_angulation_max_deg": "<=60 if proximal neck >=10 mm; <=45 if proximal neck <10 mm",
+    "iliac_diameter_mm": "8-25 (inner wall, distal iliac landing zone)",
+    "iliac_seal_length_min_mm": 10
+   },
    "sizes": {
     "aortic_body_diameter_mm": [
      20,
@@ -3380,10 +3480,11 @@
     "catheter_gauge_fr": [
      14,
      15
-    ]
+    ],
+    "covered_graft_length_mm": "80 (aortic body, all diameters)"
    },
-   "fixation": null,
-   "materials": null,
+   "fixation": "Suprarenal: proximal stent with integral anchors",
+   "materials": "Low-permeability PTFE graft; nitinol proximal stent; liquid polymer fill (sealing rings); device materials listed in contraindications: PTFE, PEG-based polymers, FEP, nitinol",
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
     "fda_pma": "P120006"
@@ -3394,13 +3495,18 @@
     "n_di": 5,
     "in_commercial_distribution": 5
    },
-   "notes": "Original Ovation SSED (2012) indications (neck >=7 mm, 16-30 mm, angle by neck length; iliac 8-20 mm) name 'Ovation', not 'Ovation iX' — not applied.",
+   "notes": "Values from the Ovation iX US IFU (2020), which names \"Ovation iX\". The original Ovation SSED (2012) names \"Ovation\" and is still not applied. Minimum neck length is not stated in the Ovation iX IFU, so neck length stays blank.",
    "sources": {
     "sizes": [
      {
       "id": "udi:Ovation iX Abdominal Stent Graft System",
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     },
+     {
+      "id": "elx:ifu-ovation-ix-2020",
+      "title": "TriVascular/Endologix Ovation iX Abdominal Stent Graft System, Instructions for Use, 810-0017-01-01 Rev C (July 2020), pp. 3, 6-7, 24 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_ovation-ix_ifu_IFU_PMA_Ovation_iX_AB_SGS_2020_US.pdf]",
+      "url": ""
      }
     ],
     "mri_status": [
@@ -3430,6 +3536,34 @@
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
      }
+    ],
+    "indication": [
+     {
+      "id": "elx:ifu-ovation-ix-2020",
+      "title": "TriVascular/Endologix Ovation iX Abdominal Stent Graft System, Instructions for Use, 810-0017-01-01 Rev C (July 2020), pp. 3, 6-7, 24 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_ovation-ix_ifu_IFU_PMA_Ovation_iX_AB_SGS_2020_US.pdf]",
+      "url": ""
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "elx:ifu-ovation-ix-2020",
+      "title": "TriVascular/Endologix Ovation iX Abdominal Stent Graft System, Instructions for Use, 810-0017-01-01 Rev C (July 2020), pp. 3, 6-7, 24 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_ovation-ix_ifu_IFU_PMA_Ovation_iX_AB_SGS_2020_US.pdf]",
+      "url": ""
+     }
+    ],
+    "fixation": [
+     {
+      "id": "elx:ifu-ovation-ix-2020",
+      "title": "TriVascular/Endologix Ovation iX Abdominal Stent Graft System, Instructions for Use, 810-0017-01-01 Rev C (July 2020), pp. 3, 6-7, 24 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_ovation-ix_ifu_IFU_PMA_Ovation_iX_AB_SGS_2020_US.pdf]",
+      "url": ""
+     }
+    ],
+    "materials": [
+     {
+      "id": "elx:ifu-ovation-ix-2020",
+      "title": "TriVascular/Endologix Ovation iX Abdominal Stent Graft System, Instructions for Use, 810-0017-01-01 Rev C (July 2020), pp. 3, 6-7, 24 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_ovation-ix_ifu_IFU_PMA_Ovation_iX_AB_SGS_2020_US.pdf]",
+      "url": ""
+     }
     ]
    }
   },
@@ -3446,7 +3580,10 @@
    ],
    "us_commercial_status": "In commercial distribution (GUDID 42 of 84)",
    "indication": null,
-   "anatomy": {},
+   "anatomy": {
+    "iliac_diameter_mm": "8-25 (inner wall, distal iliac landing zone)",
+    "iliac_seal_length_min_mm": "10 (distal iliac landing zone)"
+   },
    "sizes": {
     "stent_diameter_mm": [
      10,
@@ -3474,12 +3611,15 @@
     ]
    },
    "fixation": null,
-   "materials": null,
+   "materials": "Nitinol stent encapsulated in low-permeability PTFE",
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
     "fda_pma": "P120006"
    },
-   "catalog_prefixes": null,
+   "catalog_prefixes": [
+    "TV-IL",
+    "TV-EX"
+   ],
    "gudid": {
     "brand": "Ovation iX Iliac Stent Graft",
     "n_di": 84,
@@ -3520,6 +3660,27 @@
       "id": "udi:Ovation iX Iliac Stent Graft",
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Iliac Stent Graft\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Iliac%20Stent%20Graft%22&limit=100"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "elx:ifu-ovation-ix-2020",
+      "title": "TriVascular/Endologix Ovation iX Abdominal Stent Graft System, Instructions for Use, 810-0017-01-01 Rev C (July 2020), pp. 3, 6-7, 24 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_ovation-ix_ifu_IFU_PMA_Ovation_iX_AB_SGS_2020_US.pdf]",
+      "url": ""
+     }
+    ],
+    "materials": [
+     {
+      "id": "elx:ifu-ovation-ix-2020",
+      "title": "TriVascular/Endologix Ovation iX Abdominal Stent Graft System, Instructions for Use, 810-0017-01-01 Rev C (July 2020), pp. 3, 6-7, 24 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_ovation-ix_ifu_IFU_PMA_Ovation_iX_AB_SGS_2020_US.pdf]",
+      "url": ""
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "elx:alto-qrg-MM2534",
+      "title": "Endologix ALTO Abdominal Stent Graft System Quick Reference Guide MM2534-ALL Rev 01 (2022), pp. 24, 26-29 (US model numbers) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_alto_qrg_MM2534-ALL_Rev_01_US.pdf]",
+      "url": ""
      }
     ]
    }

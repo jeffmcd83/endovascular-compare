@@ -45,7 +45,7 @@ CAT={i:c for c,L in C.items() for i in L}
 # Internal research notes reworded for public display (facts unchanged)
 NOTE={
  'cook-zenith-flex':'Pass 07: indication, neck/iliac criteria, sizes, Fr, fixation and materials now come from the Cook Zenith Flex AAA IFU (T_ZAAAF_REV5), main body and iliac legs only. The original Zenith AAA SSED is not used for this model.',
- 'elx-ovation-ix':'The original Ovation FDA summary (2012) names "Ovation", not "Ovation iX"; its indications are not applied to this model.',
+ 'elx-ovation-ix':'Pass 08: indication, neck diameter/angulation, iliac landing zone, length, fixation and materials come from the Ovation iX US IFU (2020), which names Ovation iX. The original Ovation FDA summary (2012) names "Ovation", not "Ovation iX"; it is not applied. Minimum neck length is not stated in the Ovation iX IFU.',
  'ta-thoraflex':'Open surgical (frozen elephant trunk) device, listed in its own category.',
  'art-evita-open-neo':'Open surgical (frozen elephant trunk) device, listed in its own category.',
  'art-amds':'Uncovered stent, not a stent graft; listed with open hybrid arch devices.',

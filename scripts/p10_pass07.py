@@ -29,7 +29,7 @@ AFX_SPEC = S('endologix:afx2-spec', 'Endologix AFX2 Specification Sheet MM1111 R
 AFX_ACU = S('endologix:afx2-acu2024', 'Endologix AFX2 Endovascular AAA System Annual Clinical Update 2024 (device construction)', 'https://endologix.com/wp-content/uploads/2024/11/2024-AFX2-Annual-Clinical-Update.pdf')
 AFX_PAGE = S('endologix:aaa', 'Endologix AAA page (AFX2 unibody anatomical fixation; ALTO shortest neck indication 7 mm)', 'https://endologix.com/aaa/')
 AFX_OPENFDA = S('pma:P040002-afx2', 'openFDA PMA supplement records for P040002 (S070 AFX2 labeling 2022-12-06; S072 AFX2 design/components 2024-08-22)', 'https://api.fda.gov/device/pma.json?search=pma_number:P040002&limit=100')
-GORE_CFG = S('gore:aortic-configurations', 'Gore Endovascular Aortic Configurations (24VS4003-EN, Oct 2026): EXCLUDER AAA C3 and TAMBE catalogue / sheath tables', 'https://aortic-sizing.goremedical.com/')
+GORE_CFG = S('gore:aortic-configurations', 'Gore Endovascular Aortic Configurations (26VS4003-EN03, Oct 2026): EXCLUDER AAA C3 and TAMBE catalogue / sheath tables', 'https://aortic-sizing.goremedical.com/')
 COOK_FLEX_IFU = S('cook:ifu-zaaaf-rev5', 'Cook Zenith Flex AAA Endovascular Graft with Z-Trak Introduction System, Instructions for Use (T_ZAAAF_REV5)', 'https://ifu.cookmedical.com/data/IFU_PDF/T_ZAAAF_REV5.PDF')
 AMDS_IFU = S('fda:P250055D-ifu', 'AMDS Hybrid Prosthesis Instructions for Use (FDA PMA P250055 labeling)', 'https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250055D.pdf')
 AMDS_PIL = S('art:amds-pil', 'Artivion AMDS Hybrid Prosthesis Patient Information Leaflet (L09431.000)', 'https://artivion.com/wp-content/uploads/2026/07/L09431.000-Patient-Information-Leaflet-AMDS.pdf')
@@ -72,7 +72,7 @@ put('elx-alto', 'anatomy', {'neck_length_min_mm': '7 (sealing-ring landing zone 
 
 # ================= Gore EXCLUDER (C3) =================
 put('gore-excluder', 'sizes', {
-  'trunk_proximal_diameter_mm': '23, 26, 28.5, 31, 35', 'trunk_ipsilateral_leg_diameter_mm': '14.5 (24VS4003 table; 12 mm variants appear in GUDID)',
+  'trunk_proximal_diameter_mm': '23, 26, 28.5, 31, 35', 'trunk_ipsilateral_leg_diameter_mm': '14.5 (26VS4003-EN03 table; 12 mm variants appear in GUDID)',
   'trunk_length_cm': '12, 13, 14, 16, 18',
   'contralateral_leg_diameter_mm': '12, 14.5, 16, 18, 20, 23, 27', 'contralateral_leg_length_cm': '9.5, 10, 11.5, 12, 13.5, 14',
   'aortic_extender_diameter_mm': '23, 26, 28.5, 32, 36', 'aortic_extender_length_cm': '3.3, 4.5',
