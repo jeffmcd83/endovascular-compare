@@ -80,3 +80,8 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - Gap counts (tools/gap_report.py): blanks 122 -> 101 of 514 applicable; US-marketed 71 -> 50. Report: verified/gap_report_pass08.md/.csv.
 - Gates (local): site_gate PASSED, view_gate PASSED.
 - Deploy: branch only. Do NOT push/merge to main or master until Jeff says "push live" in this bot's own chat.
+
+## 2026-12-16 v1.6 release (pass 08)
+- Jeff approved in this bot's chat: "Live push" (pt19u). The release request named "v1.4", but v1.4 and v1.5 already exist (v1.5 was live), so this release is **v1.6** to keep tags sequential.
+- `master` fast-forwarded to preview-pass08 (27ed4f2), then `./release.sh v1.6` promoted preview pass 08 to root (site + view gates passed). Release commit e71634c, tags v1.6 + stable; main = master. gh-pages untouched.
+- Rollback to v1.5: `git checkout v1.5 -- site && git commit -qm "Rollback to v1.5" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable`.
