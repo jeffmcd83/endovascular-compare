@@ -96,3 +96,8 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - Gap counts (`tools/gap_report.py`): overall blanks 101 -> 81 of 514 applicable (80.4% -> 84.2%); US-marketed 50 -> 45 of 441 (88.7% -> 89.8%); non-US 51 -> 36 of 73 (30.1% -> 50.7%). Report: `verified/gap_report_pass09.md/.csv`.
 - Gates (local): `site_gate` PASSED, `view_gate` PASSED.
 - Deploy: branch `preview-pass09` only. Do NOT push/merge to `main` or `master` until Jeff says "push live" in this bot's own chat.
+
+## 2026-12-21 v1.7 release (pass 09)
+- Jeff approved in this bot's chat: "Push" (pt21u). `master` fast-forwarded to preview-pass09 (e015249), then `./release.sh v1.7` promoted preview pass 09 to root (site + view gates passed). Release commit 4effa8c, tags v1.7 + stable; main = master. gh-pages untouched.
+- Rollback to v1.6: `git checkout v1.6 -- site && git commit -qm "Rollback to v1.6" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable`.
+
