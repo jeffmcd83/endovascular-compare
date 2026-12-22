@@ -2130,7 +2130,7 @@
    "anatomy": {},
    "sizes": {},
    "fixation": null,
-   "materials": null,
+   "materials": "Individual stainless steel external stents (Zenith Flex Iliac Leg Graft; graft fabric and other ancillary components not stated in 2024 Annual Clinical Update)",
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
     "fda_pma": "P020018"
@@ -2172,6 +2172,13 @@
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Zenith\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=100"
      }
+    ],
+    "materials": [
+     {
+      "id": "cook:clinical-update-flex-2024",
+      "title": "Cook Medical, Zenith Flex AAA Endovascular Graft Annual Clinical Update - 2024 (2024), p. 1 [Jeff Drive upload 2026-12-20: 2024_Clinical_Update_for_Zenith_Flex_AAA_1725479290425.pdf]",
+      "url": ""
+     }
     ]
    }
   },
@@ -2200,9 +2207,12 @@
     }
    },
    "fixation": null,
-   "materials": null,
+   "materials": "Continuous nitinol spiral external stent (graft fabric not stated in 2024 Annual Clinical Update)",
    "mri_status": "MR Conditional (GUDID)",
-   "approvals": {},
+   "approvals": {
+    "fda_pma": "P020018",
+    "note": "Zenith Spiral-Z Iliac Leg Graft added to P020018 product line in 2011"
+   },
    "catalog_prefixes": [
     "ZSLE"
    ],
@@ -2261,6 +2271,20 @@
       "title": "Cook Medical US product page: Zenith Spiral-Z AAA Iliac Leg Graft (order table, indication)",
       "url": "https://www.cookmedical.com/products/ai_zsle_webds"
      }
+    ],
+    "materials": [
+     {
+      "id": "cook:clinical-update-flex-2024",
+      "title": "Cook Medical, Zenith Flex AAA Endovascular Graft Annual Clinical Update - 2024 (2024), p. 1 [Jeff Drive upload 2026-12-20: 2024_Clinical_Update_for_Zenith_Flex_AAA_1725479290425.pdf]",
+      "url": ""
+     }
+    ],
+    "approvals": [
+     {
+      "id": "cook:clinical-update-flex-2024",
+      "title": "Cook Medical, Zenith Flex AAA Endovascular Graft Annual Clinical Update - 2024 (2024), p. 1 [Jeff Drive upload 2026-12-20: 2024_Clinical_Update_for_Zenith_Flex_AAA_1725479290425.pdf]",
+      "url": ""
+     }
     ]
    }
   },
@@ -2277,7 +2301,9 @@
    ],
    "us_commercial_status": "In commercial distribution (GUDID 97/97)",
    "indication": "Secondary endovascular intervention in patients with prior endovascular repair of infrarenal abdominal aortic or aorto-iliac aneurysm in which there is inadequate proximal fixation or seal (Renu Ancillary Graft with Z-Trak; converter page).",
-   "anatomy": {},
+   "anatomy": {
+    "aortic_diameter_mm": "18-32 (intended aortic vessel diameter, outer wall to outer wall; preexisting graft diameter <=34 mm)"
+   },
    "sizes": {
     "proximal_diameter_mm": "22, 24, 26, 28, 30, 32, 36 (converter)",
     "distal_diameter_mm": "12 (converter)",
@@ -2291,7 +2317,10 @@
    "fixation": null,
    "materials": null,
    "mri_status": "MR Conditional (GUDID)",
-   "approvals": {},
+   "approvals": {
+    "fda_pma": "P020018",
+    "note": "Zenith Renu AAA Ancillary Components added to P020018 product line in 2005; 36 mm added in 2007"
+   },
    "catalog_prefixes": [
     "RX",
     "AX"
@@ -2343,6 +2372,20 @@
       "id": "cook:ndo_renuconv_webds",
       "title": "Cook Medical US product page: Zenith Renu AAA Ancillary Graft Converter (order table, indication)",
       "url": "https://www.cookmedical.com/products/ndo_renuconv_webds/"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "cook:renu-planning-ws-2011",
+      "title": "Cook Medical Incorporated (Bloomington, IN USA), Zenith Renu AAA Ancillary Graft Device Planning Worksheet, AI-BM-RSZPW-EN-201111 (2011), p. 1 [Jeff Drive upload 2026-12-20: AI-BM-RSZPW-EN-201111_Int_M3.pdf]",
+      "url": ""
+     }
+    ],
+    "approvals": [
+     {
+      "id": "cook:clinical-update-flex-2024",
+      "title": "Cook Medical, Zenith Flex AAA Endovascular Graft Annual Clinical Update - 2024 (2024), p. 1 [Jeff Drive upload 2026-12-20: 2024_Clinical_Update_for_Zenith_Flex_AAA_1725479290425.pdf]",
+      "url": ""
      }
     ]
    }
@@ -4512,7 +4555,17 @@
    "us_commercial_status": null,
    "indication": null,
    "anatomy": {},
-   "sizes": {},
+   "sizes": {
+    "diameter_mm": "Main body: proximal 23, 26, 29, 32, 36; distal 13, 16, 19. Contralateral leg: proximal 15; distal 10, 13, 16, 19, 22, 25. Iliac ext: proximal 13-27; distal 10-27. Aortic ext: 23-38. AUI: proximal 23-36; distal 13",
+    "length_mm": "Main body: trunk 85, 100; covered 100, 125, 135, 155, 160. Contralateral leg: usable 30-105; total 60-135. Iliac ext: usable 50; total 80. Aortic ext: covered 50. AUI: covered 105",
+    "delivery_profile_fr": {
+     "Main body / Aortic ext / AUI (23-29 mm)": "18 Fr (6.1 mm OD)",
+     "Main body / Aortic ext / AUI (32-38 mm)": "20 Fr (6.8 mm OD)",
+     "Contralateral leg": "16 Fr (5.7 mm OD)",
+     "Iliac ext (13-22 mm)": "16 Fr (5.7 mm OD)",
+     "Iliac ext (27 mm)": "18 Fr (6.4 mm OD)"
+    }
+   },
    "fixation": "Suprarenal: proximal laser-cut stent with hooks",
    "materials": null,
    "mri_status": null,
@@ -4526,6 +4579,13 @@
       "id": "art:etegra",
       "title": "Artivion product page: E-tegra",
       "url": "https://www.artivion.com/product/e-tegra/"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "art:etegra-ref-2024",
+      "title": "Artivion / JOTEC GmbH, E-tegra Stent Graft System Reference Sheet, JT-RS-0930200-EN V02 (02/2024), p. 2 [Jeff Drive upload 2026-12-20: Reference Sheet E-tegra.pdf]",
+      "url": ""
      }
     ]
    }
@@ -4544,7 +4604,11 @@
    "us_commercial_status": null,
    "indication": "Unilateral or bilateral aorto-iliac or isolated iliac aneurysms (hypogastric preservation).",
    "anatomy": {},
-   "sizes": {},
+   "sizes": {
+    "diameter_mm": "Proximal: 14 (aorto-iliac), 14, 16, 18 (isolated iliac); Distal: 10, 12, 14; Side branch: 8",
+    "length_mm": "Total: 97, 109, 121 (proximal 53, 65; distal 44, 56)",
+    "delivery_profile_fr": "18 Fr (6.25 mm OD, all sizes)"
+   },
    "fixation": null,
    "materials": null,
    "mri_status": null,
@@ -4564,6 +4628,18 @@
       "title": "Artivion products page (aortic portfolio; NEXUS distributed by Artivion, made by Endospan)",
       "url": "https://www.artivion.com/products/"
      }
+    ],
+    "sizes": [
+     {
+      "id": "art:eliac-ref-2024",
+      "title": "Artivion / JOTEC GmbH, E-liac Stent Graft System Reference Sheet, JT-RS-0720200-EN V02 (02/2024), p. 2 [Jeff Drive upload 2026-12-20: E-liac_Reference Sheet.pdf]",
+      "url": ""
+     },
+     {
+      "id": "art:etegra-brochure",
+      "title": "JOTEC GmbH / CryoLife, E-tegra Stent Graft System Brochure (undated), p. 2 (E-liac 8 mm side branch diameter) [Jeff Drive upload 2026-12-20: Brochure-E-tegra.pdf]",
+      "url": ""
+     }
     ]
    }
   },
@@ -4580,9 +4656,15 @@
    ],
    "us_commercial_status": null,
    "indication": "Thoracoabdominal aneurysms (pre-cannulated inner-branch off-the-shelf).",
-   "anatomy": {},
+   "anatomy": {
+    "landing_zone_length_min_mm": "30 (proximal landing zone in distal thoracic stent graft and distal landing zone in infrarenal aorta)",
+    "aortic_diameter_mm": "Proximal (distal thoracic stent graft): 27-34; Distal (infrarenal aorta): 21-27"
+   },
    "sizes": {
-    "precannulation": "four 0.018 in (ID) tubes to the inner branches"
+    "precannulation": "four 0.018 in (ID) tubes to the inner branches",
+    "diameter_mm": "Proximal: 33, 38; Central: 24; Distal: 26, 30; Branches: CT/SMA 8, LRA/RRA 6",
+    "length_mm": "222 (total length)",
+    "delivery_system_od_mm": "8.2 mm OD (Fr not printed)"
    },
    "fixation": null,
    "materials": null,
@@ -4604,6 +4686,23 @@
       "id": "art:enside",
       "title": "Artivion product page: E-nside TAAA",
       "url": "https://www.artivion.com/product/e-nside-taaa/"
+     },
+     {
+      "id": "art:enside-sizing-2025",
+      "title": "Artivion / JOTEC GmbH, E-nside TAAA Multibranch Stent Graft System Sizing Sheet, JT-SI-0650200-EN V05 (11/2025), p. 3 [Jeff Drive upload 2026-12-20: EMEA_E-nside_QRT_Sizing Sheet_2025.pdf]",
+      "url": ""
+     },
+     {
+      "id": "art:enside-brochure-2022",
+      "title": "Artivion / JOTEC GmbH, E-nside TAAA Multibranch Stent Graft System Brochure, JT-BR-0650200-EN V03 (05/2022), p. 5/5 (compiled PDF p. 22) [Jeff Drive upload 2026-12-20: artivion_jotec_brochure.pdf]",
+      "url": ""
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "art:enside-brochure-2022",
+      "title": "Artivion / JOTEC GmbH, E-nside TAAA Multibranch Stent Graft System Brochure, JT-BR-0650200-EN V03 (05/2022), p. 5/5 (compiled PDF p. 22) [Jeff Drive upload 2026-12-20: artivion_jotec_brochure.pdf]",
+      "url": ""
      }
     ]
    }
@@ -4622,7 +4721,10 @@
    "us_commercial_status": null,
    "indication": "Individual patient-tailored configurations in the thoracoabdominal aorta.",
    "anatomy": {},
-   "sizes": {},
+   "sizes": {
+    "diameter_mm": "Proximal: 28-40; Median: 16-26; Distal: bifurcated 10, 13 / tube 16-40 (2-5 patient-specific features: outer/inner/semi/twin branches, scallops)",
+    "length_mm": "105-235 (covered length)"
+   },
    "fixation": null,
    "materials": null,
    "mri_status": null,
@@ -4636,6 +4738,13 @@
       "id": "art:products",
       "title": "Artivion products page (aortic portfolio; NEXUS distributed by Artivion, made by Endospan)",
       "url": "https://www.artivion.com/products/"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "art:extra-design-brochure-2023",
+      "title": "Artivion / JOTEC GmbH, E-xtra Design MultiBranch Stent Graft System Brochure, JT-MBR-1000200-EN V01 (12/2023), pp. 2/6, 6/6 (compiled PDF pp. 24, 26) [Jeff Drive upload 2026-12-20: artivion_jotec_brochure.pdf]",
+      "url": ""
      }
     ]
    }
@@ -4654,7 +4763,10 @@
    "us_commercial_status": null,
    "indication": "Aortic arch and descending thoracic aorta repair with the frozen elephant trunk technique (straight, branched, trifurcated).",
    "anatomy": {},
-   "sizes": {},
+   "sizes": {
+    "diameter_mm": "Stent graft: 22, 24, 26, 28, 30, 33, 36, 40; Vascular graft: 26, 28, 30; Perfusion branch: 10; Arch branches: BCT 12, LCCA 8, LSA 10",
+    "length_mm": "Stent graft: 120, 130, 175, 180 (Straight: 120, 130, 180; Branched: 120, 130, 175, 180; Trifurcated: 175, 180); Vascular graft: 100 (without tension); Perfusion & arch branches: min. 100"
+   },
    "fixation": null,
    "materials": null,
    "mri_status": null,
@@ -4668,6 +4780,13 @@
       "id": "art:evita",
       "title": "Artivion product page: E-vita Open Neo",
       "url": "https://www.artivion.com/product/e-vita-open-neo/"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "art:evita-open-neo-ref-2024",
+      "title": "Artivion / JOTEC GmbH, E-vita Open Neo Hybrid Stent Graft System Reference Sheet, JT-RS-0950200-EN V03 (06/2024), p. 2 [Jeff Drive upload 2026-12-20: E-vita_Open_Neo_Reference-Sheet.pdf]",
+      "url": ""
      }
     ]
    }
