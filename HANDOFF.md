@@ -101,3 +101,20 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - Jeff approved in this bot's chat: "Push" (pt21u). `master` fast-forwarded to preview-pass09 (e015249), then `./release.sh v1.7` promoted preview pass 09 to root (site + view gates passed). Release commit 4effa8c, tags v1.7 + stable; main = master. gh-pages untouched.
 - Rollback to v1.6: `git checkout v1.6 -- site && git commit -qm "Rollback to v1.6" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable`.
 
+
+## 2026-12-23 pass 10 — US commercial blank-fill check (feature branch `preview-pass10`, NOT released)
+- Requested by Jeff in this bot's chat: "Do more blank fill checks against usa devices that are available commercially" (pt22u). Scope: the 45 US-marketed blanks left after pass 09. Patch: `scripts/p13_pass10.py` (idempotent, over `verified/products.json`). Preview built with `PASS='10'`; root (v1.7, pass 09 data) untouched.
+- Fills (25 applicable cells, all US-marketed; no existing values changed):
+  - `cook-zenith-aaa-legs` iliac/access anatomy, diameters, lengths, introducer Fr: Cook Zenith Flex IFU T_ZAAAF_REV5 (ifu.cookmedical.com; IFU covers "main body and iliac legs"), p. 31 Table 10.5.2 + Anatomical Requirements. Values labelled as Zenith Flex Iliac Leg Graft.
+  - `cook-zenith-aaa-legs` GUDID: brand "Zenith", 70 DIs (TFLE/ESLE/ESC/ZIP descriptions), 70 in distribution.
+  - `cook-zenith-renu` neck/sealing length, neck angulation, fixation, materials: Cook Zenith Renu IFU T_RAAAZ_REV3 (ifu.cookmedical.com, US), p. 18.
+  - `mdt-endurant-ii-aui` / `-limb` / `-iliac-ext` / `-aortic-ext` GUDID: brand "Endurant® II" component records (ETUF 10/10; ETLW 102, 74 in distribution; ETEW 10/10; ETCF+ETTF 20/20).
+  - `elx-vela` neck/aortic diameter 18-32: Endologix AFX2 QRG MM2612-ALL Rev 02 p. 17 and AFX2 spec sheet MM1111-ALL Rev 04 p. 1 (VELA selection tables).
+  - `elx-ovation-ix` catalog prefix TV-AB; `ta-treo` 28-B2/28-C2/28-L2/28-S2; `ta-relaypro` 28-M4/28-N4; `ta-relayplus` 28-M32/28-M33/28-M34 (GUDID catalog numbers).
+  - `ta-thoraflex` catalog prefixes THA/THP + GUDID 120/120; `art-amds` catalog prefix AMDS + GUDID 6/6 (live openFDA GUDID 2026-12-23).
+  - `endospan-nexus` diameters, lengths: FDA labeling P250033D (NEXUS IFU), pp. 7-8 Tables 3-5.
+  - `lombard-aorfix` main body lengths 81, 96, 111, 128, 142 mm: FDA SSED P110032 p. 5.
+- Gap counts: overall blanks 81 -> 56 of 514 (84.2% -> 89.1%); US-marketed 45 -> 20 of 441 (89.8% -> 95.5%); non-US unchanged 36 of 73.
+- Still blank (US, 20): Endurant II limb/iliac ext/aortic ext indication (IFU indications name only bifurcated and AUI); Endurant II aortic ext neck length & angulation (not stated for the cuff); CTAG, TBE, ZBIS fixation (sources describe stent design, not fixation features); Zenith AAA legs indication (no official US page for the TFLE legs; ancillary pages cover ESBE/ESC); Vela indication, neck length, neck angulation (US indication text names the AFX2 System), materials, catalog prefixes (GUDID has model numbers only); Ovation iX min neck length (not stated in IFU); Ovation iX iliac indication; INCRAFT catalog prefixes + GUDID (no GUDID records); NEXUS catalog prefixes (GUDID model M-A-ES-xxxx vs IFU example catalogue numbers AC-/A-B/D-); Aorfix catalog prefixes (GUDID has model numbers only).
+- Gates (local): site_gate PASSED, view_gate PASSED.
+- Deploy: branch `preview-pass10` only. Do NOT push/merge to `main` or `master` until Jeff says "push live" in this bot's own chat.

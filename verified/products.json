@@ -373,7 +373,12 @@
    "catalog_prefixes": [
     "ETUF"
    ],
-   "gudid": null,
+   "gudid": {
+    "brand": "Endurant® II",
+    "n_di": 10,
+    "in_commercial_distribution": 10,
+    "scope": "records with version/model ETUF and device description \"ENDUR II AUI\""
+   },
    "notes": null,
    "sources": {
     "indication": [
@@ -431,6 +436,13 @@
       "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
       "url": ""
      }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Endurant® II\"; records whose version/model number and device description name the component (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=1000"
+     }
     ]
    }
   },
@@ -484,7 +496,12 @@
    "catalog_prefixes": [
     "ETLW"
    ],
-   "gudid": null,
+   "gudid": {
+    "brand": "Endurant® II",
+    "n_di": 102,
+    "in_commercial_distribution": 74,
+    "scope": "records with version/model ETLW and device description \"ENDUR II LIMB\""
+   },
    "notes": null,
    "sources": {
     "sizes": [
@@ -533,6 +550,13 @@
       "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
       "url": ""
      }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Endurant® II\"; records whose version/model number and device description name the component (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=1000"
+     }
     ]
    }
   },
@@ -578,7 +602,12 @@
    "catalog_prefixes": [
     "ETEW"
    ],
-   "gudid": null,
+   "gudid": {
+    "brand": "Endurant® II",
+    "n_di": 10,
+    "in_commercial_distribution": 10,
+    "scope": "records with version/model ETEW and device description \"ENDUR II ILEXT\""
+   },
    "notes": null,
    "sources": {
     "sizes": [
@@ -621,6 +650,13 @@
       "id": "mdt:ifu-M052195T001-AC",
       "title": "Medtronic Endurant II/IIs Stent Graft System, Instructions for Use, M052195T001 AC (2026-06-04), pp. 6-8 (device description, Table 1 materials) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_endurant-ii-iis_ifu_M052195T001_AC_US.pdf]",
       "url": ""
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Endurant® II\"; records whose version/model number and device description name the component (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=1000"
      }
     ]
    }
@@ -668,7 +704,12 @@
     "ETCF",
     "ETTF"
    ],
-   "gudid": null,
+   "gudid": {
+    "brand": "Endurant® II",
+    "n_di": 20,
+    "in_commercial_distribution": 20,
+    "scope": "records with version/model ETCF/ETTF and device description \"ENDUR II AOEXT\""
+   },
    "notes": "ETCF = 49 mm covered length and ETTF = 70 mm covered length (Medtronic U.S. Aortic product catalog 2024, p. 9); no other design difference is stated.",
    "sources": {
     "sizes": [
@@ -725,6 +766,13 @@
       "id": "mdt:catalog-us-2024",
       "title": "Medtronic U.S. Aortic product catalog 2024, p. 9 (Endurant II aortic extensions: ETCF 49 mm, ETTF 70 mm covered length) [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/medtronic/medtronic_aortic-portfolio_catalog_US_Aortic_Product_Catalog_2024_US.pdf]",
       "url": ""
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Endurant® II",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Endurant® II\"; records whose version/model number and device description name the component (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Endurant%C2%AE%20II%22&limit=1000"
      }
     ]
    }
@@ -2127,8 +2175,17 @@
    ],
    "us_commercial_status": "In commercial distribution (GUDID brand 'Zenith')",
    "indication": null,
-   "anatomy": {},
-   "sizes": {},
+   "anatomy": {
+    "iliac_diameter_mm": "7.5-20 (iliac artery distal fixation site, outer wall to outer wall; length >10 mm) (Zenith Flex AAA Endovascular Graft, main body and iliac legs)"
+   },
+   "sizes": {
+    "iliac_leg_diameter_mm": "8, 10, 12, 14, 16, 18, 20, 22, 24 (Zenith Flex Iliac Leg Graft)",
+    "iliac_leg_length_mm": "37, 54, 71, 88, 105, 122 (8-10 mm legs); 39, 56, 73, 90, 107, 124 (12-14 mm legs); 39, 56, 73, 90 (16-24 mm legs) (working length; overall leg length = working length + 22 mm docking stent)",
+    "delivery_profile_fr": {
+     "iliac legs 8-10 mm": "14 Fr introducer sheath",
+     "iliac legs 12-24 mm": "16 Fr introducer sheath"
+    }
+   },
    "fixation": null,
    "materials": "Individual stainless steel external stents (Zenith Flex Iliac Leg Graft; graft fabric and other ancillary components not stated in 2024 Annual Clinical Update)",
    "mri_status": "MR Conditional (GUDID)",
@@ -2142,7 +2199,12 @@
     "ZIP",
     "TFB"
    ],
-   "gudid": null,
+   "gudid": {
+    "brand": "Zenith",
+    "n_di": 70,
+    "in_commercial_distribution": 70,
+    "scope": "GUDID brand \"Zenith\" records whose device description names Zenith AAA Iliac Leg Graft (TFLE), Iliac Leg Extension (ESLE), Converter (ESC) or Iliac Plug (ZIP)"
+   },
    "notes": null,
    "sources": {
     "mri_status": [
@@ -2178,6 +2240,27 @@
       "id": "cook:clinical-update-flex-2024",
       "title": "Cook Medical, Zenith Flex AAA Endovascular Graft Annual Clinical Update - 2024 (2024), p. 1 [Jeff Drive upload 2026-12-20: 2024_Clinical_Update_for_Zenith_Flex_AAA_1725479290425.pdf]",
       "url": ""
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "cook:ifu-zaaaf-rev5",
+      "title": "Cook Medical, Zenith Flex AAA Endovascular Graft with the Z-Trak Introduction System, Suggested Instructions for Use, T_ZAAAF_REV5 (US; IFU covers \"main body and iliac legs\"), p. 31 Table 10.5.2 Iliac Leg Graft Sizing Guide and Anatomical Requirements",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_ZAAAF_REV5.PDF"
+     }
+    ],
+    "sizes": [
+     {
+      "id": "cook:ifu-zaaaf-rev5",
+      "title": "Cook Medical, Zenith Flex AAA Endovascular Graft with the Z-Trak Introduction System, Suggested Instructions for Use, T_ZAAAF_REV5 (US; IFU covers \"main body and iliac legs\"), p. 31 Table 10.5.2 Iliac Leg Graft Sizing Guide and Anatomical Requirements",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_ZAAAF_REV5.PDF"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Zenith",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Zenith\"; records whose device description names AAA Iliac Leg Graft / Iliac Leg Extension / Converter / Iliac Plug (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=1000"
      }
     ]
    }
@@ -2302,7 +2385,9 @@
    "us_commercial_status": "In commercial distribution (GUDID 97/97)",
    "indication": "Secondary endovascular intervention in patients with prior endovascular repair of infrarenal abdominal aortic or aorto-iliac aneurysm in which there is inadequate proximal fixation or seal (Renu Ancillary Graft with Z-Trak; converter page).",
    "anatomy": {
-    "aortic_diameter_mm": "18-32 (intended aortic vessel diameter, outer wall to outer wall; preexisting graft diameter <=34 mm)"
+    "aortic_diameter_mm": "18-32 (intended aortic vessel diameter, outer wall to outer wall; preexisting graft diameter <=34 mm)",
+    "neck_length_min_mm": "Short proximal aortic sealing length (<15 mm) listed among key anatomical elements that may affect success",
+    "neck_angulation_max_deg": "<60 relative to the long axis of the aneurysm; <45 relative to the axis of the suprarenal aorta (adequate proximal fixation site)"
    },
    "sizes": {
     "proximal_diameter_mm": "22, 24, 26, 28, 30, 32, 36 (converter)",
@@ -2314,8 +2399,8 @@
      "converter 36 mm": 22
     }
    },
-   "fixation": null,
-   "materials": null,
+   "fixation": "Suprarenal: bare suprarenal stent at the proximal end with barbs placed at 3 mm increments; Cook-Z stents provide attachment and seal to the landing zones",
+   "materials": "Full-thickness woven polyester fabric sewn to self-expanding stainless steel Cook-Z stents with braided polyester and monofilament polypropylene suture; gold radiopaque markers",
    "mri_status": "MR Conditional (GUDID)",
    "approvals": {
     "fda_pma": "P020018",
@@ -2379,6 +2464,11 @@
       "id": "cook:renu-planning-ws-2011",
       "title": "Cook Medical Incorporated (Bloomington, IN USA), Zenith Renu AAA Ancillary Graft Device Planning Worksheet, AI-BM-RSZPW-EN-201111 (2011), p. 1 [Jeff Drive upload 2026-12-20: AI-BM-RSZPW-EN-201111_Int_M3.pdf]",
       "url": ""
+     },
+     {
+      "id": "cook:ifu-renu-T_RAAAZ_REV3",
+      "title": "Cook Medical, Zenith Renu AAA Ancillary Graft with the Z-Trak Introduction System, Instructions for Use, T_RAAAZ_REV3 (US; Federal (U.S.A.) caution), p. 18 sections 1.1 and 2",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_RAAAZ_REV3.PDF"
      }
     ],
     "approvals": [
@@ -2386,6 +2476,20 @@
       "id": "cook:clinical-update-flex-2024",
       "title": "Cook Medical, Zenith Flex AAA Endovascular Graft Annual Clinical Update - 2024 (2024), p. 1 [Jeff Drive upload 2026-12-20: 2024_Clinical_Update_for_Zenith_Flex_AAA_1725479290425.pdf]",
       "url": ""
+     }
+    ],
+    "fixation": [
+     {
+      "id": "cook:ifu-renu-T_RAAAZ_REV3",
+      "title": "Cook Medical, Zenith Renu AAA Ancillary Graft with the Z-Trak Introduction System, Instructions for Use, T_RAAAZ_REV3 (US; Federal (U.S.A.) caution), p. 18 sections 1.1 and 2",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_RAAAZ_REV3.PDF"
+     }
+    ],
+    "materials": [
+     {
+      "id": "cook:ifu-renu-T_RAAAZ_REV3",
+      "title": "Cook Medical, Zenith Renu AAA Ancillary Graft with the Z-Trak Introduction System, Instructions for Use, T_RAAAZ_REV3 (US; Federal (U.S.A.) caution), p. 18 sections 1.1 and 2",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_RAAAZ_REV3.PDF"
      }
     ]
    }
@@ -3273,7 +3377,9 @@
    ],
    "us_commercial_status": "In commercial distribution (GUDID 20/20)",
    "indication": null,
-   "anatomy": {},
+   "anatomy": {
+    "aortic_diameter_mm": "18-32 (aortic vessel diameter for VELA proximal endograft selection: 18-23 -> 25 mm, 20-26 -> 28 mm, 23-32 -> 34 mm device)"
+   },
    "sizes": {
     "proximal_diameter_mm": "22, 25, 28, 31, 34",
     "distal_diameter_mm": "22, 25, 28, 31, 34",
@@ -3350,6 +3456,18 @@
       "id": "endologix:afx2-spec",
       "title": "Endologix AFX2 Specification Sheet MM1111 Rev 04 (stent graft selection guide, model numbers, US indications)",
       "url": "https://endologix.com/wp-content/uploads/2024/05/AFX2-Specification-Sheet-MM1111-ALL-Rev-04.pdf"
+     }
+    ],
+    "anatomy": [
+     {
+      "id": "endologix:afx2-qrg",
+      "title": "Endologix, AFX2 System Quick Reference Guide with ActiveSeal, MM2612-ALL Rev 02 (2024, US indications), p. 17 AFX2 System Graft Selection Step 1 \"Choose VELA Proximal Endograft\"",
+      "url": ""
+     },
+     {
+      "id": "endologix:afx2-spec",
+      "title": "Endologix, AFX2 Stent Graft with ActiveSeal Selection Guide / Stent Graft Specifications, MM1111-ALL Rev 04 (2024), p. 1 VELA Suprarenal / Infrarenal Endograft selection tables",
+      "url": ""
      }
     ]
    }
@@ -3532,7 +3650,9 @@
    "approvals": {
     "fda_pma": "P120006"
    },
-   "catalog_prefixes": null,
+   "catalog_prefixes": [
+    "TV-AB"
+   ],
    "gudid": {
     "brand": "Ovation iX Abdominal Stent Graft System",
     "n_di": 5,
@@ -3606,6 +3726,13 @@
       "id": "elx:ifu-ovation-ix-2020",
       "title": "TriVascular/Endologix Ovation iX Abdominal Stent Graft System, Instructions for Use, 810-0017-01-01 Rev C (July 2020), pp. 3, 6-7, 24 [Jeff Drive upload 2026-12-15, source library cardio-sources: endovascular/endologix/endologix_ovation-ix_ifu_IFU_PMA_Ovation_iX_AB_SGS_2020_US.pdf]",
       "url": ""
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Ovation iX Abdominal Stent Graft System",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Ovation iX Abdominal Stent Graft System\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
      }
     ]
    }
@@ -3804,7 +3931,12 @@
     "fda_pma": "P190015",
     "fda_original_date": "2020-05-04"
    },
-   "catalog_prefixes": null,
+   "catalog_prefixes": [
+    "28-B2",
+    "28-C2",
+    "28-L2",
+    "28-S2"
+   ],
    "gudid": {
     "brand": "TREO Abdominal Stent-Graft System",
     "n_di": 172,
@@ -3884,6 +4016,13 @@
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"TREO Abdominal Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=100"
      }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:TREO Abdominal Stent-Graft System",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"TREO Abdominal Stent-Graft System\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22TREO%20Abdominal%20Stent-Graft%20System%22&limit=1000"
+     }
     ]
    }
   },
@@ -3945,7 +4084,10 @@
     "fda_original_date": "2021-08-05",
     "fda_indication_expansion": "S002 (2023-03-07): all descending thoracic aorta lesions incl. Type B dissection and traumatic injury; adds 22 mm device; NBS distal extension of Thoraflex Hybrid"
    },
-   "catalog_prefixes": null,
+   "catalog_prefixes": [
+    "28-M4",
+    "28-N4"
+   ],
    "gudid": {
     "brand": [
      "RelayPro Thoracic Stent-Graft System",
@@ -4042,6 +4184,18 @@
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"RelayPro Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=100"
      }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:RelayPro Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"RelayPro Thoracic Stent-Graft System\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20Thoracic%20Stent-Graft%20System%22&limit=1000"
+     },
+     {
+      "id": "udi:RelayPro NBS Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"RelayPro NBS Thoracic Stent-Graft System\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22RelayPro%20NBS%20Thoracic%20Stent-Graft%20System%22&limit=1000"
+     }
     ]
    }
   },
@@ -4089,7 +4243,11 @@
     "fda_pma": "P110038",
     "fda_original_date": "2012-09-21"
    },
-   "catalog_prefixes": null,
+   "catalog_prefixes": [
+    "28-M32",
+    "28-M33",
+    "28-M34"
+   ],
    "gudid": {
     "brand": "Relay Plus Thoracic Stent-Graft System",
     "n_di": 164,
@@ -4164,6 +4322,13 @@
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Relay Plus Thoracic Stent-Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=100"
      }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Relay Plus Thoracic Stent-Graft System",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Relay Plus Thoracic Stent-Graft System\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Relay%20Plus%20Thoracic%20Stent-Graft%20System%22&limit=1000"
+     }
     ]
    }
   },
@@ -4194,8 +4359,15 @@
     "fda_original_date": "2022-04-19",
     "product_code": "QSK"
    },
-   "catalog_prefixes": null,
-   "gudid": null,
+   "catalog_prefixes": [
+    "THA",
+    "THP"
+   ],
+   "gudid": {
+    "brand": "Thoraflex™ Hybrid",
+    "n_di": 120,
+    "in_commercial_distribution": 120
+   },
    "notes": "Open-surgery device; scope decision for Jeff.",
    "sources": {
     "indication": [
@@ -4238,6 +4410,20 @@
       "id": "ssed:P210006",
       "title": "FDA SSED P210006 (Thoraflex Hybrid)",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/P210006B.pdf"
+     }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:Thoraflex™ Hybrid",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Thoraflex™ Hybrid\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name:Thoraflex&limit=200"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:Thoraflex™ Hybrid",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"Thoraflex™ Hybrid\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name:Thoraflex&limit=200"
      }
     ]
    }
@@ -4451,7 +4637,9 @@
     "descending_landing": "28-42 mm diameter, >=30 mm length"
    },
    "sizes": {
-    "delivery_od_fr": 20
+    "delivery_od_fr": 20,
+    "diameter_mm": "Arch Stent Graft: branch 14, 17, 20; descending aorta 32, 36, 40, 44. Ascending Curved Stent Graft: 36, 40, 43. Descending Extension: straight 31, 36, 40, 43; tapered 36x31, 40x36, 43x40",
+    "length_mm": "Arch Stent Graft: branch 20, 30, 40; descending aorta 180. Ascending Curved Stent Graft: 40, 55, 70. Descending Extension: straight 125, 157, 189 (31/36/40 mm) or 132, 166, 200 (43 mm); tapered 125, 157, 189 (36x31, 40x36) or 130, 162, 194 (43x40)"
    },
    "fixation": "Thunderbolt-shaped Arch Stent Graft designed for stability and fixation; Ascending Curved Arch Stent secured by a Locking Stent (fixation system)",
    "materials": "Nitinol stents sewn to polyester fabric; tantalum markers",
@@ -4488,6 +4676,11 @@
       "id": "ssed:P250033",
       "title": "FDA SSED P250033 (NEXUS)",
       "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250033B.pdf"
+     },
+     {
+      "id": "fda:P250033D-ifu",
+      "title": "FDA labeling P250033D: Endospan, NEXUS Aortic Arch Stent Graft System Instructions for Use (FDA approval 2026-04-02), pp. 7-8 Tables 3-5 (section 2.2 Device size)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250033D.pdf"
      }
     ],
     "materials": [
@@ -4818,8 +5011,14 @@
     "fda_original_date": "2026-06-26",
     "product_code": "QSK"
    },
-   "catalog_prefixes": null,
-   "gudid": null,
+   "catalog_prefixes": [
+    "AMDS"
+   ],
+   "gudid": {
+    "brand": "AMDS Hybrid Prosthesis (\"AMDS\")",
+    "n_di": 6,
+    "in_commercial_distribution": 6
+   },
    "notes": "Uncovered stent, not a stent graft; scope decision for Jeff.",
    "sources": {
     "indication": [
@@ -4871,6 +5070,20 @@
       "title": "Artivion AMDS Hybrid Prosthesis Patient Information Leaflet (L09431.000)",
       "url": "https://artivion.com/wp-content/uploads/2026/07/L09431.000-Patient-Information-Leaflet-AMDS.pdf"
      }
+    ],
+    "catalog_prefixes": [
+     {
+      "id": "udi:AMDS Hybrid Prosthesis (\"AMDS\")",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"AMDS Hybrid Prosthesis (\"AMDS\")\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name:AMDS&limit=100"
+     }
+    ],
+    "gudid": [
+     {
+      "id": "udi:AMDS Hybrid Prosthesis (\"AMDS\")",
+      "title": "FDA AccessGUDID (openFDA UDI), brand \"AMDS Hybrid Prosthesis (\"AMDS\")\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
+      "url": "https://api.fda.gov/device/udi.json?search=brand_name:AMDS&limit=100"
+     }
     ]
    }
   },
@@ -4900,7 +5113,8 @@
     "delivery_fr": {
      "main body": 22,
      "contralateral leg": 20
-    }
+    },
+    "main_body_length_mm": "81, 96, 111, 128, 142 (main body lengths)"
    },
    "fixation": "Infrarenal: four pairs of hooks at proximal end",
    "materials": "Nitinol stent rings and hooks, polyester graft and sutures, tantalum markers",
