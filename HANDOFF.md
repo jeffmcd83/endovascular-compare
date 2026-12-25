@@ -135,3 +135,9 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - **Aorfix**: "not available for use in the USA" per Lombard Medical Aorfix page; PMA P110032 kept.
 - Gap counts: overall blanks 56 -> 55 of 514 (89.1% -> 89.3%); US-marketed 20 -> 19 of 441 (95.5% -> 95.7%); non-US unchanged 36 of 73.
 - Gates (preview): site_gate PASSED, view_gate PASSED; recalls render in Table/Compact/Stacked at 390/1280 with no console errors or 404s.
+
+## 2026-12-24 v1.9 release (pass 11)
+- Jeff approved in this bot's chat: "Make it like other guides for recalls the. Push live ." (t29u), after "2 yes" (t27u) and "3 yes if already confirmed" (t28u).
+- `master` fast-forwarded to preview-pass11 (99c3937), then `./release.sh v1.9` promoted preview pass 11 to root (site + view gates passed on root). Release commit 10aa753, tags v1.9 + stable; main = master. gh-pages untouched (1974e07).
+- Live check (2026-12-24 ~22:22 CT): https://evar.cardiocrossreference.com shows "v1.9 · pass 11"; /data/recalls.json returns 200 and matches the repo; Recalls row renders in Table/Compact/Stacked at 390/1280 with no console errors or 404s.
+- Rollback to v1.8: `git checkout v1.8 -- site && git commit -qm "Rollback to v1.8" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable` (v1.8 release commit 4c451cc).
