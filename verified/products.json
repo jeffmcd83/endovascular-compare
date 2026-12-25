@@ -2174,7 +2174,7 @@
     "US"
    ],
    "us_commercial_status": "In commercial distribution (GUDID brand 'Zenith')",
-   "indication": null,
+   "indication": "The Zenith AAA Ancillary Components with the Z-Trak Introduction System are indicated for use with the Zenith AAA graft during either a primary or a secondary procedure in patients who have adequate iliac/femoral access compatible with the required introduction systems.",
    "anatomy": {
     "iliac_diameter_mm": "7.5-20 (iliac artery distal fixation site, outer wall to outer wall; length >10 mm) (Zenith Flex AAA Endovascular Graft, main body and iliac legs)"
    },
@@ -2261,6 +2261,13 @@
       "id": "udi:Zenith",
       "title": "FDA AccessGUDID (openFDA UDI), brand \"Zenith\"; records whose device description names AAA Iliac Leg Graft / Iliac Leg Extension / Converter / Iliac Plug (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Zenith%22&limit=1000"
+     }
+    ],
+    "indication": [
+     {
+      "id": "cook:ifu-eaaaz-rev2",
+      "title": "Cook Medical, Zenith AAA Ancillary Components with the Z-Trak Introduction System, Instructions for Use, T_EAAAZ_REV2 (US; IFU covers main body extension, iliac leg, iliac leg extension, converter and iliac plug), p. 20 section 2 Indications for Use",
+      "url": "https://ifu.cookmedical.com/data/IFU_PDF/T_EAAAZ_REV2.PDF"
      }
     ]
    }
@@ -3620,9 +3627,9 @@
    "subcategory": "AAA main body (polymer sealing ring)",
    "configuration": "off-the-shelf",
    "markets": [
-    "US"
+    "US (discontinued 2020)"
    ],
-   "us_commercial_status": "In commercial distribution (GUDID 5/5)",
+   "us_commercial_status": "Discontinued in the US on October 31, 2020 (Endologix 2025 Annual Clinical Update); GUDID still lists 5 of 5 Ovation iX aortic body DIs in commercial distribution",
    "indication": "Treatment of patients with abdominal aortic aneurysms having vascular morphology suitable for endovascular repair, including adequate iliac/femoral access, a proximal aortic landing zone with inner wall diameter 16-30 mm at 13 mm below the inferior renal artery and aortic angle <=60 degrees if proximal neck >=10 mm (<=45 degrees if proximal neck <10 mm), and a distal iliac landing zone >=10 mm long with inner wall diameter 8-25 mm.",
    "anatomy": {
     "neck_diameter_mm": "16-30 (inner wall, at 13 mm below the inferior renal artery)",
@@ -3698,6 +3705,11 @@
       "id": "udi:Ovation iX Abdominal Stent Graft System",
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Ovation iX Abdominal Stent Graft System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     },
+     {
+      "id": "endologix:ovation-acu-2025",
+      "title": "Endologix, Ovation Platform / Alto Abdominal Stent Graft System, 2025 Annual Clinical Update, P120006/R057 (October 3, 2025), footnote to Summary of Commercial Experience and section 4: \"The Ovation iX Abdominal Stent Graft System was discontinued in the United States on 31 October, 2020\"; \"the CustomSeal Kit and Ovation iX iliac limb and extension were still sold during the reporting period\"",
+      "url": "https://endologix.com/wp-content/uploads/2026/02/2025_Ovation_Annual_Clinical_Update_FDA-Response-1-8-2026-CLEAN.pdf"
      }
     ],
     "indication": [
@@ -3733,6 +3745,13 @@
       "id": "udi:Ovation iX Abdominal Stent Graft System",
       "title": "FDA AccessGUDID (openFDA UDI), brand \"Ovation iX Abdominal Stent Graft System\" (catalog numbers, device descriptions, commercial distribution status), queried 2026-12-23",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Ovation%20iX%20Abdominal%20Stent%20Graft%20System%22&limit=100"
+     }
+    ],
+    "markets": [
+     {
+      "id": "endologix:ovation-acu-2025",
+      "title": "Endologix, Ovation Platform / Alto Abdominal Stent Graft System, 2025 Annual Clinical Update, P120006/R057 (October 3, 2025), footnote to Summary of Commercial Experience and section 4: \"The Ovation iX Abdominal Stent Graft System was discontinued in the United States on 31 October, 2020\"; \"the CustomSeal Kit and Ovation iX iliac limb and extension were still sold during the reporting period\"",
+      "url": "https://endologix.com/wp-content/uploads/2026/02/2025_Ovation_Annual_Clinical_Update_FDA-Response-1-8-2026-CLEAN.pdf"
      }
     ]
    }
@@ -5096,9 +5115,9 @@
    "subcategory": "AAA main body (high neck angulation)",
    "configuration": "off-the-shelf",
    "markets": [
-    "US (status uncertain)"
+    "US (not available per manufacturer)"
    ],
-   "us_commercial_status": "GUDID still lists In Commercial Distribution (602 body DIs) — company status needs checking",
+   "us_commercial_status": "Not available for use in the USA (Lombard Medical product page); FDA approved (P110032); GUDID still lists In Commercial Distribution (602 body DIs)",
    "indication": "Abdominal aortic and aorto-iliac aneurysms incl. neck angulation up to and including 90°.",
    "anatomy": {
     "neck_diameter_mm": "19-29",
@@ -5196,6 +5215,18 @@
       "id": "udi:Aorfix AAA Stent Graft Body with Aorflex Delivery System",
       "title": "FDA AccessGUDID (openFDA UDI / AccessGUDID search), brand \"Aorfix AAA Stent Graft Body with Aorflex Delivery System\" (device_sizes, mri_safety, distribution status, catalog numbers)",
       "url": "https://api.fda.gov/device/udi.json?search=brand_name.exact:%22Aorfix%20AAA%20Stent%20Graft%20Body%20with%20Aorflex%20Delivery%20System%22&limit=100"
+     },
+     {
+      "id": "lombard:aorfix-page",
+      "title": "Lombard Medical, Aorfix product page: \"The Aorfix Endovascular Stent Graft is not available for use in the USA.\"",
+      "url": "https://www.lombardmedical.com/products/aorfix------evar"
+     }
+    ],
+    "markets": [
+     {
+      "id": "lombard:aorfix-page",
+      "title": "Lombard Medical, Aorfix product page: \"The Aorfix Endovascular Stent Graft is not available for use in the USA.\"",
+      "url": "https://www.lombardmedical.com/products/aorfix------evar"
      }
     ]
    }

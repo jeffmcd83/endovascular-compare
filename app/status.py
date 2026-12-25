@@ -16,7 +16,7 @@ S={
  'cook-zenith-dissection':DIST,
  'cook-zenith-alpha-aaa':'Not FDA approved (no US PMA found); outside US',
  'cook-tbranch':'Not FDA approved (no US PMA found); outside US',
- 'elx-afx2':DIST,'elx-vela':DIST,'elx-alto':DIST,'elx-ovation-ix':DIST,'elx-ovation-ix-iliac':DIST,
+ 'elx-afx2':DIST,'elx-vela':DIST,'elx-alto':DIST,'elx-ovation-ix':'Discontinued in the US (Oct 31, 2020, per Endologix 2025 Annual Clinical Update); GUDID still lists in distribution','elx-ovation-ix-iliac':DIST,
  'ta-treo':DIST,'ta-relaypro':DIST,
  'ta-relayplus':'US: partially in commercial distribution per GUDID (82 of 164 device IDs)',
  'ta-thoraflex':'FDA approved (P210006); open surgical device',
@@ -29,7 +29,7 @@ S={
  'art-extra-design':'Not FDA approved; custom-made, outside US only',
  'art-evita-open-neo':'Not FDA approved (no US PMA found); outside US; open surgical device',
  'art-amds':'FDA approved (P250055); open surgical adjunct (uncovered stent)',
- 'lombard-aorfix':'FDA approved (P110032); GUDID lists in distribution; manufacturer status unconfirmed',
+ 'lombard-aorfix':'Not available for use in the USA (per Lombard Medical); FDA approved (P110032)',
 }
 # Guide category (picker group). Original subcategory text is shown as "Device type".
 C={'AAA main body':['mdt-endurant-ii','mdt-endurant-iis','mdt-endurant-ii-aui','gore-excluder','gore-cexc','cook-zenith-flex','cook-zenith-alpha-aaa','elx-afx2','elx-alto','elx-ovation-ix','ta-treo','cordis-incraft','art-etegra','lombard-aorfix'],

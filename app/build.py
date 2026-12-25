@@ -2,8 +2,9 @@ import json,os,re,hashlib,datetime,sys,html
 R='/workspace/endovascular-specs/';OUT=R+'site/preview';sys.path.insert(0,R+'app')
 import status as ST
 os.makedirs(OUT+'/data',exist_ok=True)
-PASS='10'
+PASS='11'
 P=json.load(open(R+'verified/products.json'))['products']
+RC=json.load(open(R+'verified/recalls.json'))  # pass 11: FDA recalls, keyed by product name (same shape as Structural/Coronary)
 CODES=json.load(open(R+'verified/codes.json'));PPC=json.load(open(R+'verified/pieces_per_case.json'))
 SUPORDER=['Medtronic','Gore','Cook','Endologix','Terumo Aortic','Cordis','Artivion','Artivion / Endospan','Lombard Medical']
 PMA_SEARCH=['openFDA PMA API: product-code searches (MIH, PFV, QZK, SDZ) returned no PMA naming this device','https://api.fda.gov/device/pma.json?search=product_code:MIH&limit=1000']
@@ -25,7 +26,7 @@ def lab(k):
     return b+(f" ({UNIT[m.group(2)]})" if m.group(2) else '')
 LBL={'supplier':'Supplier','manufacturer':'Manufacturer (legal)','device_type':'Device type','procedure':'Procedure','configuration':'Configuration','status':'Status',
  'markets':'Markets','approvals':'FDA approval (PMA / supplement)','catalog_prefixes':'Catalog number prefixes','gudid':'GUDID brand / device IDs','indication':'Indication',
- 'fixation':'Fixation','materials':'Materials','mri_status':'MRI status','notes':'Notes'}
+ 'fixation':'Fixation','materials':'Materials','mri_status':'MRI status','recalls':'Recalls','notes':'Notes'}
 APL={'fda_pma':'PMA','fda_supplement':'Supplement','fda_supplement_date':'Supplement date','fda_original_date':'Original approval','product_code':'Product code'}
 rows=[];AN=[];SZ=[]
 for p in P:
@@ -52,6 +53,8 @@ for p in P:
         kk='an_'+k;put(kk,v,'anatomy');kk in AN or AN.append(kk);LBL.setdefault(kk,'Anatomy notes' if k=='notes' else lab(k))
     for k,v in (p['sizes'] or {}).items():
         kk='sz_'+k;put(kk,v,'sizes');kk in SZ or SZ.append(kk);LBL.setdefault(kk,lab(k))
+    f['recalls']=str(len(RC[p['product']])) if RC.get(p['product']) else '0 matched'
+    pp['recalls']=[ps('openFDA device recall API (device/recall), matched to this row by the model name or catalog prefix named in the FDA record; class from device/enforcement','https://open.fda.gov/apis/device/recall/')]
     put('fixation',p['fixation']);put('materials',p['materials']);put('mri_status',p['mri_status'])
     n=ST.NOTE.get(p['id'],p['notes'])
     if n and 'decision for Jeff' not in n and not n.startswith('DECISION'): f['notes']=n
@@ -59,7 +62,7 @@ for p in P:
       'pre':p['catalog_prefixes'] or [],'pma':[x for x in re.findall(r'P\d{6}',json.dumps(a))],'brand':(g or {}).get('brand','')})
 # Product rows are only shown when a picked product has a value, so per-category field lists can share all keys
 SECT=[['Identity & regulatory',['supplier','manufacturer','device_type','procedure','configuration','status','markets','approvals','catalog_prefixes','gudid']],
-      ['Indication & anatomy',['indication']+AN],['Sizes & delivery profile (labeling / GUDID)',SZ],['Design & MRI',['fixation','materials','mri_status']],['Notes',['notes']]]
+      ['Indication & anatomy',['indication']+AN],['Sizes & delivery profile (labeling / GUDID)',SZ],['Design & MRI',['fixation','materials','mri_status']],['Safety',['recalls']],['Notes',['notes']]]
 CATS=list(ST.C)
 core={'rows':rows,'sect':SECT,'cats':CATS,'labels':LBL,'ps':PS,'suporder':SUPORDER,'built':datetime.date.today().isoformat(),'pass':PASS}
 # Guides menu (CRM-style static markup): shared registry + this guide as li.cur (registry itself is NOT edited)
@@ -77,9 +80,9 @@ def guides_html():
 G=guides_html()
 def dump(n,o):
     s=json.dumps(o,ensure_ascii=False,separators=(',',':'));open(f'{OUT}/data/{n}','w').write(s);return s
-a=dump('core.json',core);b=dump('codes.json',CODES);c=dump('pieces.json',PPC)
+a=dump('core.json',core);b=dump('codes.json',CODES);c=dump('pieces.json',PPC);d=dump('recalls.json',RC)
 tpl=open(R+'app/template.html').read();sub=open(R+'app/subpage.html').read()
-ver=hashlib.md5((a+b+c+tpl+sub+G+open(R+'app/base.css').read()).encode()).hexdigest()[:8]
+ver=hashlib.md5((a+b+c+d+tpl+sub+G+open(R+'app/base.css').read()).encode()).hexdigest()[:8]
 CSS=open(R+'app/base.css').read()
 def nav(cur): return ''.join(f'<a href="{h}"'+(' class="on" aria-current="page"' if h==cur else '')+f'>{t}</a>' for h,t in [('./','Compare'),('pieces.html','Pieces per case'),('codes.html','Codes')])
 # Live site is https://evar.cardiocrossreference.com (domain root). Never use github.io or the long slugs (endovascular., coronary., structural.).
@@ -93,5 +96,5 @@ open(OUT+'/codes.html','w').write(fill(sub,'Coding reference — EVAR/TEVAR',pag
 open(OUT+'/pieces.html','w').write(fill(sub,'Pieces per case — EVAR/TEVAR',pages.pieces(PPC,E),'pieces.html'))
 open(OUT+'/favicon.svg','w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#111827"/><path d="M32 8v14M32 22l-10 34M32 22l10 34" fill="none" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/></svg>')
 open(OUT+'/manifest.webmanifest','w').write('{"name":"Endovascular Grafts (EVAR/TEVAR) Comparison Guide","short_name":"Endovascular","start_url":"/preview/","scope":"/preview/","display":"standalone","background_color":"#111827","theme_color":"#111827","icons":[{"src":"favicon.svg","sizes":"any","type":"image/svg+xml"}]}\n')
-open(OUT+'/sw.js','w').write(f"const P='ev-preview-',C=P+'{ver}';self.addEventListener('install',e=>{{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./codes.html','./pieces.html','./favicon.svg','./data/core.json?v={ver}'])))}});self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(P)&&x!==C).map(x=>caches.delete(x))))));self.addEventListener('fetch',e=>{{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin)return;e.respondWith(caches.open(C).then(c=>fetch(e.request,{{cache:'no-cache'}}).then(r=>{{if(r.ok)c.put(e.request,r.clone());return r}}).catch(()=>c.match(e.request,{{ignoreSearch:true}}))))}});")
+open(OUT+'/sw.js','w').write(f"const P='ev-preview-',C=P+'{ver}';self.addEventListener('install',e=>{{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./codes.html','./pieces.html','./favicon.svg','./data/core.json?v={ver}','./data/recalls.json?v={ver}'])))}});self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(P)&&x!==C).map(x=>caches.delete(x))))));self.addEventListener('fetch',e=>{{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin)return;e.respondWith(caches.open(C).then(c=>fetch(e.request,{{cache:'no-cache'}}).then(r=>{{if(r.ok)c.put(e.request,r.clone());return r}}).catch(()=>c.match(e.request,{{ignoreSearch:true}}))))}});")
 print('ver',ver,len(rows),'rows',len(PS),'sources',len(AN),'anatomy fields',len(SZ),'size fields')

@@ -143,7 +143,7 @@ window.XG={open:op,close:function(){cl(document.querySelector('dialog.xg-dlg[ope
 </footer>
 <div id="fdbg"></div><aside id="fd" role="dialog" aria-label="Product line" aria-hidden="true"><div id="fdh"><b id="fdt">Family</b><button id="fdx" type="button">Close ✕</button></div><div id="fdb"></div></aside>
 <script>
-const $=s=>document.querySelector(s);let D,sel=[],V=[],view=document.body.className.slice(1)||'table',viewX=FEATURES.altViews&&/(?:^|[#&])v=/.test(location.hash),closed={};
+const $=s=>document.querySelector(s);let RC=null;let D,sel=[],V=[],view=document.body.className.slice(1)||'table',viewX=FEATURES.altViews&&/(?:^|[#&])v=/.test(location.hash),closed={};
 try{closed=JSON.parse(localStorage.getItem('ev-closed')||'{}')||{}}catch(e){closed={}}
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const nz=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
@@ -155,7 +155,7 @@ const row=id=>id?D.rows.find(r=>r.id===id)||null:null;
 function defPick(c,v){const L=prods(c,v);return ((L.find(r=>/per GUDID$/.test(r.f.status||'')&&!/^Not|Recalled/.test(r.f.status))||L[0])||{}).id||''}
 function cols(){return sel.map(row)}
 function setCat(ids){const c=$('#cat').value;V=sups(c);sel=V.map(v=>{if(ids){const w=prods(c,v).find(r=>ids.includes(r.id));return w?w.id:''}return defPick(c,v)});refresh()}
-function quick(r){const b=[];if(r.f.status)b.push(badge(r.f.status));const pm=[...new Set(r.pma)];if(pm.length)b.push('PMA '+esc(pm.join(', ')));if(r.f.configuration)b.push(esc(r.f.configuration));return b.join(' · ')||'<span class="na">—</span>'}
+function quick(r){const b=[];if(r.f.status)b.push(badge(r.f.status));const pm=[...new Set(r.pma)];if(pm.length)b.push('PMA '+esc(pm.join(', ')));if(r.f.configuration)b.push(esc(r.f.configuration));if(r.f.recalls)b.push('Recalls: '+(/^\d/.test(r.f.recalls)&&r.f.recalls!=='0'?'<b>'+esc(r.f.recalls)+'</b>':esc(r.f.recalls)));return b.join(' · ')||'<span class="na">—</span>'}
 function header(){const c=$('#cat').value;
  $('#hd').innerHTML='<th class="attr">Attribute<div class="ce"><button id="xall" type="button">Expand all</button><button id="call" type="button">Collapse all</button></div></th>'+V.map((v,i)=>{const L=prods(c,v),r=row(sel[i]);
   return `<th data-v="${esc(v)}" data-i="${i}"><div class="vend"><span>${esc(v)}<span class="cnt">${L.length} product${L.length===1?'':'s'}</span></span>${r?`<button class="clr" data-i="${i}" type="button" aria-label="Clear ${esc(v)} column">Clear ✕</button>`:''}</div>`+
@@ -169,11 +169,11 @@ function saveClosed(){try{localStorage.setItem('ev-closed',JSON.stringify(closed
 function setAllSec(c){D.sect.forEach(([t])=>closed[t]=c);saveClosed();document.querySelectorAll('#bd tr.sec').forEach(t=>t.classList.toggle('closed',c));document.querySelectorAll('#bd tr[data-sec]').forEach(x=>x.hidden=c)}
 function table(){const C=cols(),A=C.filter(Boolean),n=V.length;let h='';
  if(!A.length){$('#bd').innerHTML=`<tr><td class="attr"></td><td colspan="${Math.max(1,n)}" class="empty">Pick a product in a column header above.</td></tr>`;return}
- D.sect.forEach(([t,fs])=>{const F=fs.filter(f=>A.some(r=>r.f[f]));if(!F.length)return;const cl=!!closed[t];
+ D.sect.forEach(([t,fs])=>{const F=fs.filter(f=>A.some(r=>r.f[f])||f==='recalls');if(!F.length)return;const cl=!!closed[t];
   h+=`<tr class="sec${cl?' closed':''}" data-s="${esc(t)}"><td class="attr">${esc(t)}</td><td colspan="${n}"><span class="cnt">${F.length} attribute${F.length===1?'':'s'}</span></td></tr>`;
   h+=F.map(f=>{const vals=A.map(r=>r.f[f]||''),diff=A.length>1&&!vals.every(x=>x===vals[0]);
    return `<tr class="${diff?'d':'same'}" data-sec="${esc(t)}"${cl?' hidden':''}><td class="attr">${esc(D.labels[f]||f)}</td>`+C.map((r,i)=>{if(!r)return `<td class="emp" data-v="${esc(V[i])}"></td>`;const v=r.f[f],p=r._p[f];
-    return `<td data-v="${esc(V[i])}" data-m="${esc(r.model)}">${v?esc(v)+(p?`<button class="src" type="button" data-p="${p.join(',')}" aria-label="Source">i</button>`:''):'<span class="na">—</span>'}</td>`}).join('')+'</tr>'}).join('')});
+    return `<td data-v="${esc(V[i])}" data-m="${esc(r.model)}">${v?esc(v)+(p?`<button class="src" type="button" data-p="${p.join(',')}" aria-label="Source">i</button>`:''):'<span class="na">—</span>'}${f==='recalls'&&RC&&RC[r.model]?RC[r.model].map(x=>`<div class="rc"><b>${esc(x[0])}</b> ${esc(x[1])} · ${esc(x[2])}<br>${esc(x[3])}<br><small>Catalogs: ${esc(x[4])}${x[5]?` · <a href="${esc(x[5])}" target="_blank" rel="noopener">Source</a>`:''}</small></div>`).join(''):''}</td>`}).join('')+'</tr>'}).join('')});
  $('#bd').innerHTML=h;
  $('#bd').querySelectorAll('tr.sec').forEach(t=>t.onclick=()=>{const s=t.dataset.s;closed[s]=!closed[s];saveClosed();t.classList.toggle('closed',closed[s]);document.querySelectorAll(`#bd tr[data-sec="${CSS.escape(s)}"]`).forEach(x=>x.hidden=!!closed[s])})}
 function hashStr(){return 'c='+encodeURIComponent($('#cat').value)+(sel.some(Boolean)?'&m='+sel.map(encodeURIComponent).join('~'):'')+(viewX?'&v='+view[0]:'')}
@@ -225,6 +225,7 @@ $('#view').onchange=e=>{view=e.target.value;viewX=true;applyView();setHash()};
 $('#cmp').addEventListener('scroll',dotSync,{passive:true});window.addEventListener('scroll',miniVis,{passive:true});
 window.addEventListener('resize',()=>{if(!viewX){const v=(FEATURES.altViews&&innerWidth<600)?'compact':'table';if(v!==view){view=v;applyView()}}miniVis()});
 $('#fdx').onclick=famClose;$('#fdbg').onclick=famClose;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#fd').classList.contains('open'))famClose()});
+fetch('data/recalls.json?v=__VER__').then(r=>r.json()).then(x=>{RC=x}).catch(()=>{RC={}}).finally(()=>D&&table());
 fetch('data/core.json?v=__VER__').then(r=>r.json()).then(d=>{D=d;document.querySelector('.pass').textContent='Preview · pass '+d.pass+' · built '+d.built;
  const cats=d.cats.filter(c=>d.rows.some(r=>r.category===c));$('#cat').innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join('');
  const h=new URLSearchParams(location.hash.slice(1));if(h.get('c')&&cats.includes(h.get('c')))$('#cat').value=h.get('c');

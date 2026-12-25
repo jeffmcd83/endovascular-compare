@@ -122,3 +122,16 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 ## 2026-12-23 v1.8 release (pass 10)
 - Jeff approved in this bot's chat: "Push live" (pt23u). `master` fast-forwarded to preview-pass10 (92cf1d8), then `./release.sh v1.8` promoted preview pass 10 to root (site + view gates passed). Release commit 4c451cc, tags v1.8 + stable; main = master. gh-pages untouched.
 - Rollback to v1.7: `git checkout v1.7 -- site && git commit -qm "Rollback to v1.7" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable` (v1.7 release commit 4effa8c).
+
+## 2026-12-24 pass 11 — FDA Recalls row + 3 approved updates (feature branch `preview-pass11`)
+- Jeff approved in this bot's chat (2026-12-24): recalls "1 yes should be included" (t26u), "Make it like other guides for recalls the. Push live ." (t29u); Zenith AAA legs indication "2 yes" (t27u); Ovation iX / Aorfix "3 yes if already confirmed" (t28u).
+- **Recalls (same pattern as Structural Heart / Coronary Compare):** new `verified/recalls.json` (built by `scripts/p14_pass11_recalls.py` from openFDA device/recall, class from device/enforcement), written by `app/build.py` to `site/preview/data/recalls.json`; `release.sh` copies `site/preview/data` so it is promoted to `site/data/recalls.json`. Keyed by product name; each entry = [Z-number, initiation date, "Class N · status" (status alone when FDA lists no class), FDA reason, affected catalogs/components, openFDA source URL]. Products with no matched recall have `[]` and show "0 matched".
+  - New "Safety" section with a "Recalls" row (`.rc` styling copied from the other guides); recall count also shown in the column Quick info. Nothing removed.
+  - 139 row entries, 132 unique FDA recall records, 20 of 44 products. Mapping is explicit per Z-number/component by the model name or catalog prefix in the FDA record.
+  - Not mapped (different model named): original GORE TAG (Z-1236-06, Z-1237-06; not Conformable), original Zenith AAA bifurcated main body TFB and rupture main body (2004), Powerlink, AFX (not AFX2), AFX/AFX2 proximal/limb extensions (not named Vela), Ovation Prime, Ovation fill polymer kit, original Endurant tube (ENTF), Zenith Alpha Spiral-Z (ZISL), introducers.
+  - 2011 Zenith Flex iliac-leg recalls (named "Zenith Flex AAA Endovascular Graft Iliac Leg", TFLE) are on the Zenith Flex row; 2004 "Zenith AAA Iliac leg graft" TFLE recalls are on the Zenith AAA legs row.
+- **Zenith AAA legs indication** filled from Cook US IFU T_EAAAZ_REV2 p. 20 section 2 (https://ifu.cookmedical.com/data/IFU_PDF/T_EAAAZ_REV2.PDF).
+- **Ovation iX** aortic body: discontinued in the US Oct 31, 2020 per Endologix 2025 Annual Clinical Update (Oct 3, 2025); GUDID still lists 5/5 in distribution. Iliac limb row unchanged (still sold with Alto).
+- **Aorfix**: "not available for use in the USA" per Lombard Medical Aorfix page; PMA P110032 kept.
+- Gap counts: overall blanks 56 -> 55 of 514 (89.1% -> 89.3%); US-marketed 20 -> 19 of 441 (95.5% -> 95.7%); non-US unchanged 36 of 73.
+- Gates (preview): site_gate PASSED, view_gate PASSED; recalls render in Table/Compact/Stacked at 390/1280 with no console errors or 404s.

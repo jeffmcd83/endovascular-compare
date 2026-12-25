@@ -1,0 +1,1178 @@
+{
+ "Endurant II Stent Graft System (bifurcated)": [
+  [
+   "Z-0657-2022",
+   "2021-12-21",
+   "Class II · Open, Classified",
+   "Stent Graft Systems built with specific batches of taper tip assemblies have the potential for the taper tip to detach from the delivery system. Detachment of the taper tip during the implant procedure may lead to a secondary intervention to attempt to remove the taper tip, either by endovascular retrieval or surgical conversion. There is also potential that the taper tip is intentionally left behind in the patient, at the physician's discretion, if not easily removable.",
+   "Endurant II/IIs ETBF, ESBF, ETUF, ETCF/ETTF models (also original Endurant ENBF/ENCF/ENTF)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0657-2022\""
+  ],
+  [
+   "Z-0291-2022",
+   "2021-10-15",
+   "Class II · Open, Classified",
+   "Due to, during stent graft deployment, the spindle may detach from the distal end of the spindle hypotube.",
+   "Endurant II ETBF (bifurcated), ETUF (AUI), ETCF/ETTF (cuff) models",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0291-2022\""
+  ],
+  [
+   "Z-2135-2021",
+   "2021-06-07",
+   "Class II · Open, Classified",
+   "During stent graft deployment, the radiopaque (RO) marker bond detached from the distal end of the graft cover.",
+   "ETBF3216C166EE; ETUF3214C102EE; ETUF3614C102E; ETCF3636C49EE",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2135-2021\""
+  ],
+  [
+   "Z-1976-2021",
+   "2021-04-28",
+   "Class II · Terminated",
+   "Incorrect stentstop assembly (18fr) was used to build the delivery system component of the device. Correct stentstop assembly is 20fr.",
+   "ETBF3216C145E",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1976-2021\""
+  ],
+  [
+   "Z-1543-2017",
+   "2017-02-27",
+   "Class II · Terminated",
+   "Medtronic is initiating a voluntary Urgent Medical Device Recall for a subset of Endurant/ Endurant II Bifurcated Stent Graft Systems of specific models and serial numbers as this specific subset of stent grafts has greater susceptibility to fabric permeability variations that may be associated with endoleaks observed during the initial implant procedure.",
+   "ETBF bifurcated models (23/25 mm)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1543-2017\""
+  ]
+ ],
+ "Endurant IIs Stent Graft System (short bifurcated, aortic)": [
+  [
+   "Z-0657-2022",
+   "2021-12-21",
+   "Class II · Open, Classified",
+   "Stent Graft Systems built with specific batches of taper tip assemblies have the potential for the taper tip to detach from the delivery system. Detachment of the taper tip during the implant procedure may lead to a secondary intervention to attempt to remove the taper tip, either by endovascular retrieval or surgical conversion. There is also potential that the taper tip is intentionally left behind in the patient, at the physician's discretion, if not easily removable.",
+   "Endurant II/IIs ETBF, ESBF, ETUF, ETCF/ETTF models (also original Endurant ENBF/ENCF/ENTF)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0657-2022\""
+  ],
+  [
+   "Z-0292-2022",
+   "2021-10-15",
+   "Class II · Open, Classified",
+   "Due to, during stent graft deployment, the spindle may detach from the distal end of the spindle hypotube.",
+   "Endurant IIs ESBF models",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0292-2022\""
+  ],
+  [
+   "Z-2136-2021",
+   "2021-06-07",
+   "Class II · Open, Classified",
+   "During product complaint investigation, it was determined that during stent graft deployment, the radiopaque (RO) marker bond detached from the distal end of the graft cover.",
+   "ESBF3614C103EE; ESBF3214C103E",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2136-2021\""
+  ]
+ ],
+ "Endurant II Aorto-Uni-Iliac (AUI) Stent Graft": [
+  [
+   "Z-0657-2022",
+   "2021-12-21",
+   "Class II · Open, Classified",
+   "Stent Graft Systems built with specific batches of taper tip assemblies have the potential for the taper tip to detach from the delivery system. Detachment of the taper tip during the implant procedure may lead to a secondary intervention to attempt to remove the taper tip, either by endovascular retrieval or surgical conversion. There is also potential that the taper tip is intentionally left behind in the patient, at the physician's discretion, if not easily removable.",
+   "Endurant II/IIs ETBF, ESBF, ETUF, ETCF/ETTF models (also original Endurant ENBF/ENCF/ENTF)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0657-2022\""
+  ],
+  [
+   "Z-0291-2022",
+   "2021-10-15",
+   "Class II · Open, Classified",
+   "Due to, during stent graft deployment, the spindle may detach from the distal end of the spindle hypotube.",
+   "Endurant II ETBF (bifurcated), ETUF (AUI), ETCF/ETTF (cuff) models",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0291-2022\""
+  ],
+  [
+   "Z-2135-2021",
+   "2021-06-07",
+   "Class II · Open, Classified",
+   "During stent graft deployment, the radiopaque (RO) marker bond detached from the distal end of the graft cover.",
+   "ETBF3216C166EE; ETUF3214C102EE; ETUF3614C102E; ETCF3636C49EE",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2135-2021\""
+  ]
+ ],
+ "Endurant II/IIs Limbs": [],
+ "Endurant II Iliac Extensions": [],
+ "Endurant II Aortic Extensions (cuffs)": [
+  [
+   "Z-0657-2022",
+   "2021-12-21",
+   "Class II · Open, Classified",
+   "Stent Graft Systems built with specific batches of taper tip assemblies have the potential for the taper tip to detach from the delivery system. Detachment of the taper tip during the implant procedure may lead to a secondary intervention to attempt to remove the taper tip, either by endovascular retrieval or surgical conversion. There is also potential that the taper tip is intentionally left behind in the patient, at the physician's discretion, if not easily removable.",
+   "Endurant II/IIs ETBF, ESBF, ETUF, ETCF/ETTF models (also original Endurant ENBF/ENCF/ENTF)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0657-2022\""
+  ],
+  [
+   "Z-0291-2022",
+   "2021-10-15",
+   "Class II · Open, Classified",
+   "Due to, during stent graft deployment, the spindle may detach from the distal end of the spindle hypotube.",
+   "Endurant II ETBF (bifurcated), ETUF (AUI), ETCF/ETTF (cuff) models",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0291-2022\""
+  ],
+  [
+   "Z-2135-2021",
+   "2021-06-07",
+   "Class II · Open, Classified",
+   "During stent graft deployment, the radiopaque (RO) marker bond detached from the distal end of the graft cover.",
+   "ETBF3216C166EE; ETUF3214C102EE; ETUF3614C102E; ETCF3636C49EE",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2135-2021\""
+  ]
+ ],
+ "Valiant Thoracic Stent Graft with Captivia Delivery System": [
+  [
+   "Z-0083-2014",
+   "2012-09-19",
+   "Class II · Terminated",
+   "Firm received reports of difficulty in flushing the graft cover of the delivery system during device preparation as required by IFU.",
+   "VAMF/VAMC models (also Talent Captivia)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0083-2014\""
+  ]
+ ],
+ "Valiant Navion Thoracic Stent Graft System": [
+  [
+   "Z-1201-2021",
+   "2021-02-12",
+   "Class I · Open, Classified",
+   "Due to the presence of type IIIb endoleaks, stent fractures, and stent ring enlargement.",
+   "VNMF/VNMC models",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1201-2021\""
+  ]
+ ],
+ "GORE EXCLUDER AAA Endoprosthesis (C3 Delivery System)": [
+  [
+   "Z-0995-2020",
+   "2020-01-06",
+   "Class II · Terminated",
+   "Firm has received reports of leading end catheter component separations.",
+   "PXT, PXC, PLC, PLA, PXA, PLL, PXL, RLT, RMT catalog families",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0995-2020\""
+  ]
+ ],
+ "GORE EXCLUDER Conformable AAA Endoprosthesis with ACTIVE CONTROL System": [],
+ "GORE EXCLUDER Iliac Branch Endoprosthesis (IBE)": [
+  [
+   "Z-0996-2020",
+   "2020-01-06",
+   "Class II · Terminated",
+   "Firm has received reports of leading end catheter component separations.",
+   "HGB, CEB catalog families",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0996-2020\""
+  ]
+ ],
+ "Conformable GORE TAG Thoracic Endoprosthesis (CTAG), incl. ACTIVE CONTROL System": [
+  [
+   "Z-0291-2021",
+   "2020-09-09",
+   "Class II · Open, Classified",
+   "When the delivery catheter was attempted to be removed, there was an observed connection between the stent graft and the delivery catheter that prevented the delivery catheter from being withdrawn.",
+   "TGM/TGMR catalog numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0291-2021\""
+  ],
+  [
+   "Z-0290-2021",
+   "2020-09-09",
+   "Class II · Open, Classified",
+   "Due to secondary deployment fiber being attached to secondary deployment handle, completion of deployment via the deployment line access hatch was not possible",
+   "TGM/TGMR catalog numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0290-2021\""
+  ],
+  [
+   "Z-2052-2020",
+   "2019-12-17",
+   "Class II · Terminated",
+   "The incorrect label was placed on both the primary and secondary package.",
+   "TGM343420J",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2052-2020\""
+  ],
+  [
+   "Z-0048-2018",
+   "2017-09-25",
+   "Class II · Terminated",
+   "Incomplete and/or partial deployment of the CTAG Device during the endovascular procedure.",
+   "TGU/TGE serial-numbered devices",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0048-2018\""
+  ]
+ ],
+ "GORE TAG Thoracic Branch Endoprosthesis (TBE)": [
+  [
+   "Z-2672-2026",
+   "2026-05-19",
+   "Class II · Open, Classified",
+   "Due to catheter separation",
+   "TSB side branch component catalog numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2672-2026\""
+  ]
+ ],
+ "GORE EXCLUDER Thoracoabdominal Branch Endoprosthesis (TAMBE)": [],
+ "Zenith Flex AAA Endovascular Graft": [
+  [
+   "Z-3158-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "ESBE-32-39",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3158-2011\""
+  ],
+  [
+   "Z-3157-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "ESBE-30-39",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3157-2011\""
+  ],
+  [
+   "Z-3156-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "ESBE-22-29",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3156-2011\""
+  ],
+  [
+   "Z-3155-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-24-90-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3155-2011\""
+  ],
+  [
+   "Z-3154-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-24-73-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3154-2011\""
+  ],
+  [
+   "Z-3153-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-20-56-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3153-2011\""
+  ],
+  [
+   "Z-3152-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-20-73-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3152-2011\""
+  ],
+  [
+   "Z-3151-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-22-73-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3151-2011\""
+  ],
+  [
+   "Z-3150-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-20-56-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3150-2011\""
+  ],
+  [
+   "Z-3149-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-20-90-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3149-2011\""
+  ],
+  [
+   "Z-3148-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-20-73-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3148-2011\""
+  ],
+  [
+   "Z-3147-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-20-56-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3147-2011\""
+  ],
+  [
+   "Z-3146-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-18-73-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3146-2011\""
+  ],
+  [
+   "Z-3145-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-18-56-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3145-2011\""
+  ],
+  [
+   "Z-3144-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-16-90-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3144-2011\""
+  ],
+  [
+   "Z-3143-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-16-73-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3143-2011\""
+  ],
+  [
+   "Z-3142-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-16-56-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3142-2011\""
+  ],
+  [
+   "Z-3141-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-14-56-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3141-2011\""
+  ],
+  [
+   "Z-3140-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-12-56-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3140-2011\""
+  ],
+  [
+   "Z-3139-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFLE-10-71-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3139-2011\""
+  ],
+  [
+   "Z-3138-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-36-95-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3138-2011\""
+  ],
+  [
+   "Z-3137-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-32-96-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3137-2011\""
+  ],
+  [
+   "Z-3136-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-32-82-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3136-2011\""
+  ],
+  [
+   "Z-3135-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-30-82-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3135-2011\""
+  ],
+  [
+   "Z-3134-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-28-96-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3134-2011\""
+  ],
+  [
+   "Z-3133-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-26-125-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3133-2011\""
+  ],
+  [
+   "Z-3132-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-26-96-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3132-2011\""
+  ],
+  [
+   "Z-3131-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-24-96-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3131-2011\""
+  ],
+  [
+   "Z-3130-2011",
+   "2011-04-15",
+   "Terminated",
+   "The firm initiated this action in response to information that there may be potential damage in the braided suture which is used to attach the external stents to the graft material.",
+   "TFFB-24-82-ZT",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-3130-2011\""
+  ],
+  [
+   "Z-0525-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-32-140",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0525-05\""
+  ],
+  [
+   "Z-0524-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-30-140",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0524-05\""
+  ],
+  [
+   "Z-0523-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-28-140",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0523-05\""
+  ],
+  [
+   "Z-0522-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-26-140",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0522-05\""
+  ],
+  [
+   "Z-0521-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-32-125",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0521-05\""
+  ],
+  [
+   "Z-0520-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-30-125",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0520-05\""
+  ],
+  [
+   "Z-0519-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-28-125",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0519-05\""
+  ],
+  [
+   "Z-0518-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-26-125",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0518-05\""
+  ],
+  [
+   "Z-0517-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-24-125",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0517-05\""
+  ],
+  [
+   "Z-0516-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-22-125",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0516-05\""
+  ],
+  [
+   "Z-0515-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-32-111",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0515-05\""
+  ],
+  [
+   "Z-0514-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-30-111",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0514-05\""
+  ],
+  [
+   "Z-0513-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-28-111",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0513-05\""
+  ],
+  [
+   "Z-0512-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-26-111",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0512-05\""
+  ],
+  [
+   "Z-0511-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-24-111",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0511-05\""
+  ],
+  [
+   "Z-0510-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-22-111",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0510-05\""
+  ],
+  [
+   "Z-0509-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-32-96",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0509-05\""
+  ],
+  [
+   "Z-0508-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-30-96",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0508-05\""
+  ],
+  [
+   "Z-0507-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-28-96",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0507-05\""
+  ],
+  [
+   "Z-0506-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-26-96",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0506-05\""
+  ],
+  [
+   "Z-0505-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-24-96",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0505-05\""
+  ],
+  [
+   "Z-0504-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-22-96",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0504-05\""
+  ],
+  [
+   "Z-0503-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-32-82",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0503-05\""
+  ],
+  [
+   "Z-0502-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-30-82",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0502-05\""
+  ],
+  [
+   "Z-0501-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-28-82",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0501-05\""
+  ],
+  [
+   "Z-0500-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-26-82",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0500-05\""
+  ],
+  [
+   "Z-0499-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-24-82",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0499-05\""
+  ],
+  [
+   "Z-0498-05",
+   "2004-12-20",
+   "Terminated",
+   "The firm has received complaints of difficulty in releasing the barbed suprarenal stent from the top cap that constrains it, which may result in misplacement of the graft.",
+   "TFBB-22-82",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0498-05\""
+  ]
+ ],
+ "Zenith AAA Iliac Leg / Leg Extension / Converter / Iliac Plug": [
+  [
+   "Z-1213-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-8-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1213-04\""
+  ],
+  [
+   "Z-1212-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-8-105",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1212-04\""
+  ],
+  [
+   "Z-1211-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-24-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1211-04\""
+  ],
+  [
+   "Z-1210-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-24-71",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1210-04\""
+  ],
+  [
+   "Z-1209-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-24-54",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1209-04\""
+  ],
+  [
+   "Z-1208-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-24-37",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1208-04\""
+  ],
+  [
+   "Z-1207-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-22-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1207-04\""
+  ],
+  [
+   "Z-1206-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-22-71",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1206-04\""
+  ],
+  [
+   "Z-1205-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-22-54",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1205-04\""
+  ],
+  [
+   "Z-1204-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-22-37",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1204-04\""
+  ],
+  [
+   "Z-1203-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-20-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1203-04\""
+  ],
+  [
+   "Z-1202-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-20-71",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1202-04\""
+  ],
+  [
+   "Z-1201-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-20-54",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1201-04\""
+  ],
+  [
+   "Z-1200-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-20-37",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1200-04\""
+  ],
+  [
+   "Z-1199-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-18-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1199-04\""
+  ],
+  [
+   "Z-1198-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-18-71",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1198-04\""
+  ],
+  [
+   "Z-1197-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-18-54",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1197-04\""
+  ],
+  [
+   "Z-1196-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-18-37",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1196-04\""
+  ],
+  [
+   "Z-1195-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-16-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1195-04\""
+  ],
+  [
+   "Z-1194-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-16-71",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1194-04\""
+  ],
+  [
+   "Z-1193-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-16-54",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1193-04\""
+  ],
+  [
+   "Z-1192-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-16-37",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1192-04\""
+  ],
+  [
+   "Z-1191-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-14-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1191-04\""
+  ],
+  [
+   "Z-1190-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-14-71",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1190-04\""
+  ],
+  [
+   "Z-1189-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-14-54",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1189-04\""
+  ],
+  [
+   "Z-1188-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-14-37",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1188-04\""
+  ],
+  [
+   "Z-1187-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-12-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1187-04\""
+  ],
+  [
+   "Z-1186-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-12-71",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1186-04\""
+  ],
+  [
+   "Z-1185-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-12-54",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1185-04\""
+  ],
+  [
+   "Z-1184-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-12-37",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1184-04\""
+  ],
+  [
+   "Z-1183-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-12-122",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1183-04\""
+  ],
+  [
+   "Z-1182-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-12-105",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1182-04\""
+  ],
+  [
+   "Z-1181-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-10-88",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1181-04\""
+  ],
+  [
+   "Z-1180-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-10-71",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1180-04\""
+  ],
+  [
+   "Z-1179-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-10-54",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1179-04\""
+  ],
+  [
+   "Z-1178-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-10-37",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1178-04\""
+  ],
+  [
+   "Z-1177-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-10-122",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1177-04\""
+  ],
+  [
+   "Z-1176-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "TFLE-10-105",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1176-04\""
+  ],
+  [
+   "Z-1161-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "ESLE-14-55-TAG",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1161-04\""
+  ],
+  [
+   "Z-1160-04",
+   "2004-06-10",
+   "Terminated",
+   "Introducer tubing may contain a vein of unextruded material and carbon black or a strand of tubing material may be displaced from the introducer during use.",
+   "ESC-24-12-80",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1160-04\""
+  ]
+ ],
+ "Zenith Spiral-Z AAA Iliac Leg": [],
+ "Zenith Renu AAA Ancillary Graft (main body extension / converter)": [],
+ "Zenith Fenestrated AAA Endovascular Graft (ZFEN)": [],
+ "Zenith Iliac Branch (ZBIS)": [],
+ "Zenith Alpha Thoracic Endovascular Graft": [
+  [
+   "Z-0043-2026",
+   "2025-09-18",
+   "Class I · Open, Classified",
+   "Affected devices may contain PTFE coating scrapings. Scrapings could be released during device deployment, potentially causing intravascular embolization.",
+   "ZTA2-P / ZTA2-PT reference part numbers (Zenith Alpha 2 Thoracic)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0043-2026\""
+  ],
+  [
+   "Z-2099-2017",
+   "2017-03-22",
+   "Class I · Terminated",
+   "There have been five reports of graft thrombosis/occlusion during global commercial use, each following treatment for BTAI. One case resulted in patient death, and three cases resulted in reintervention.",
+   "ZTA-D catalog numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2099-2017\""
+  ]
+ ],
+ "Zenith TX2 TAA Endovascular Graft (Pro-Form)": [],
+ "Zenith Dissection Endovascular System (TX2 Dissection Graft with Pro-Form + Dissection Stent)": [],
+ "Zenith Alpha Abdominal Endovascular Graft": [
+  [
+   "Z-2964-2020",
+   "2020-08-11",
+   "Class II · Terminated",
+   "May contain excess glue within the handle of the delivery system, resulting in an inability to fully deploy the graft via the standard method or troubleshooting deployment method provided in the IFU",
+   "ZIMB reference part numbers (distributed OUS only)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2964-2020\""
+  ],
+  [
+   "Z-2546-2020",
+   "2020-06-02",
+   "Class II · Terminated",
+   "Identified products may contain a damaged bushing within the delivery system, which could potentially result in difficulty or an inability to fully deploy the graft via the standard method provided in the IFU.",
+   "Catalog prefix ZIMB",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2546-2020\""
+  ],
+  [
+   "Z-1844-2019",
+   "2019-04-26",
+   "Class II · Terminated",
+   "may contain a damaged gray safety lock knob, which could potentially result in difficulty or an inability to fully deploy the graft via the standard or troubleshooting method provided in the Instructions for Use (IFU). Potential adverse events that may occur if an affected product is used include a prolonged procedure and open surgical intervention.",
+   "ZIMB reference part numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1844-2019\""
+  ]
+ ],
+ "Zenith t-Branch Thoracoabdominal Endovascular Graft": [],
+ "AFX2 Bifurcated Endograft System": [
+  [
+   "Z-0007-2019",
+   "2018-07-31",
+   "Class I · Terminated",
+   "Endologix is notifying physicians of patient tailored surveillance recommendations as well as general warnings/precautions for interventions to or through an existing AFX device. This is a follow-up notification to the one that was sent out in December 2016. The updates are related to the observation of Type III endoleaks.",
+   "BEA models",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0007-2019\""
+  ],
+  [
+   "Z-1049-2017",
+   "2017-01-04",
+   "Class II · Terminated",
+   "Endologix updated information on the rates of Type III endoleaks and suggestions for patient surveillance and treatment.",
+   "BEA models",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1049-2017\""
+  ]
+ ],
+ "Vela Proximal Endograft System (AFX platform)": [],
+ "Alto Abdominal Stent Graft System": [],
+ "Ovation iX Abdominal Stent Graft System": [
+  [
+   "Z-2263-2020",
+   "2020-05-06",
+   "Class I · Terminated",
+   "A material weakness adjacent to the polymer fill channel may become compromised during pressurization with liquid polymer. Polymer leaks may occur during implantation of abdominal stent graft system. Clinical events related to polymer leaks may be systemic and/or aneurysm related.",
+   "TV-AB2080-I/J, TV-AB2380-I/J, TV-AB2680-I/J, TV-AB2980-I/J, TV-AB3480-I/J",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2263-2020\""
+  ]
+ ],
+ "Ovation iX Iliac Stent Graft (limbs/extensions)": [],
+ "TREO Abdominal Stent-Graft System": [
+  [
+   "Z-0611-2027",
+   "2026-11-03",
+   "Class II · Open, Classified",
+   "Due to elevated endotoxin levels on the delivery system",
+   "TREO catalog numbers (e.g. 28-B2, 28-L2)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0611-2027\""
+  ],
+  [
+   "Z-1689-2023",
+   "2023-05-03",
+   "Class II · Open, Classified",
+   "Potential for the incorrect size stent-graft than the printed carton label.",
+   "TREO catalog numbers (e.g. 28-S2, 28-L2)",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1689-2023\""
+  ]
+ ],
+ "RelayPro Thoracic Stent-Graft System (Bare Stent and NBS)": [
+  [
+   "Z-0612-2027",
+   "2026-11-03",
+   "Class II · Open, Classified",
+   "Due to elevated endotoxin levels on the delivery system",
+   "RelayPro Thoracic Stent-Graft System",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0612-2027\""
+  ],
+  [
+   "Z-2160-2026",
+   "2026-04-22",
+   "Class I · Open, Classified",
+   "Labeling update concerning proximal clasp disconnection from the outer control tube which may prevent stent graft from being released from the delivery system.",
+   "28-N4 reference numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-2160-2026\""
+  ],
+  [
+   "Z-1383-2024",
+   "2024-02-22",
+   "Class II · Completed",
+   "The stent-graft inside the delivery system was the incorrect size.",
+   "28-M4 / 28-N4 part numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-1383-2024\""
+  ],
+  [
+   "Z-0998-2023",
+   "2022-12-20",
+   "Class II · Open, Classified",
+   "The product may be shorter than packaging indicates",
+   "REF 28-N4-XX-XXX-XXX",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0998-2023\""
+  ],
+  [
+   "Z-0997-2023",
+   "2022-12-20",
+   "Class II · Open, Classified",
+   "The product may be shorter than packaging indicates",
+   "REF 28-M4-XX-XXX-XXX",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0997-2023\""
+  ]
+ ],
+ "Relay Plus Thoracic Stent-Graft System": [
+  [
+   "Z-0613-2027",
+   "2026-11-03",
+   "Class II · Open, Classified",
+   "Due to elevated endotoxin levels on the delivery system",
+   "Relay Thoracic Stent-Graft with Plus Delivery System",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0613-2027\""
+  ]
+ ],
+ "Thoraflex Hybrid (Plexus 4 / Ante-Flo)": [],
+ "Anaconda Stent-Graft System (Custom Made, incl. fenestrated)": [],
+ "INCRAFT AAA Stent Graft System": [],
+ "NEXUS Aortic Arch Stent Graft System": [
+  [
+   "Z-0687-2027",
+   "2026-11-10",
+   "Open, Classified",
+   "User may experience difficulty releasing the stent graft deployment wires of the Aortic Arch stent Graft system which could result in incomplete release wire removal.",
+   "NEXUS Aortic Descending Extension DE- REF numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0687-2027\""
+  ],
+  [
+   "Z-0686-2027",
+   "2026-11-10",
+   "Open, Classified",
+   "User may experience difficulty releasing the stent graft deployment wires of the Aortic Arch stent Graft system which could result in incomplete release wire removal.",
+   "NEXUS Aortic Ascending Curved Stent Graft AC- REF numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0686-2027\""
+  ],
+  [
+   "Z-0685-2027",
+   "2026-11-10",
+   "Open, Classified",
+   "User may experience difficulty releasing the stent graft deployment wires of the Aortic Arch stent Graft system which could result in incomplete release wire removal.",
+   "NEXUS Aortic Arch Stent Graft A-B REF numbers",
+   "https://api.fda.gov/device/recall.json?search=product_res_number:\"Z-0685-2027\""
+  ]
+ ],
+ "E-tegra Stent Graft System": [],
+ "E-liac Stent Graft System": [],
+ "E-nside TAAA Multibranch Stent Graft System": [],
+ "E-xtra Design MultiBranch Stent Graft System": [],
+ "E-vita Open Neo Hybrid Stent Graft System": [],
+ "AMDS Hybrid Prosthesis": [],
+ "Aorfix AAA Flexible Stent Graft System": []
+}
