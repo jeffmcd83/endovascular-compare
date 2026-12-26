@@ -21,7 +21,7 @@ S={
  'ta-relayplus':'US: partially in commercial distribution per GUDID (82 of 164 device IDs)',
  'ta-thoraflex':'FDA approved (P210006); open surgical device',
  'ta-anaconda-cm':'Not FDA approved; custom-made, outside US only',
- 'cordis-incraft':'FDA approved (P150002); no GUDID records, US distribution unconfirmed',
+ 'cordis-incraft':'FDA PMA P150002 withdrawn (Oct 16, 2025); no GUDID records found',
  'endospan-nexus':DIST,
  'art-etegra':'Not FDA approved (no US PMA found); outside US',
  'art-eliac':'Not FDA approved (no US PMA found); outside US',
