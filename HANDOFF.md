@@ -141,3 +141,22 @@ See STANDING_DECISIONS.md. Official sources naming the exact model only; blank =
 - `master` fast-forwarded to preview-pass11 (99c3937), then `./release.sh v1.9` promoted preview pass 11 to root (site + view gates passed on root). Release commit 10aa753, tags v1.9 + stable; main = master. gh-pages untouched (1974e07).
 - Live check (2026-12-24 ~22:22 CT): https://evar.cardiocrossreference.com shows "v1.9 · pass 11"; /data/recalls.json returns 200 and matches the repo; Recalls row renders in Table/Compact/Stacked at 390/1280 with no console errors or 404s.
 - Rollback to v1.8: `git checkout v1.8 -- site && git commit -qm "Rollback to v1.8" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable` (v1.8 release commit 4c451cc).
+
+## 2026-12-25 pass 12 — Jeff's answers to the 17 blank questions (feature branch `preview-pass12`)
+- Jeff supplied answers for the 17 remaining current-US blanks (t32u). Each was checked independently against official sources before staging. Patch: `scripts/p15_pass12.py` (idempotent, over `verified/products.json`). Gap report: `verified/gap_report_pass12.md/.csv`.
+- Staged (16 of 17 items):
+  - Vela Proximal Endograft: indication, neck length >= 15 mm, neck angulation <= 60°, all stated as covered under the parent AFX2 Endovascular AAA System US indications (Endologix AFX2 QRG MM2612-ALL Rev 02 p. 2; VELA listed as an AFX2 system component p. 4). Catalog prefixes A22-/A25-/A28-/A31-/A34- with trailing " V" (GUDID brand "Vela Proximal Endograft System", 20 DIs; AFX2 QRG p. 22 and spec sheet list A25/A28/A34 only).
+  - Ovation iX iliac limbs indication: covered under the Alto US IFU (FDA P120006/S031C, p. 4 components; pp. 13-14 section 2) + Endologix Oct 2025 Annual Clinical Update.
+  - Endurant II/IIs limbs, Endurant II iliac extensions, Endurant II aortic extensions indications, and aortic extensions neck length/angulation: covered under the Endurant II/IIs US IFU M052195T001 Rev AC, p. 8 sections 1.1.3-1.1.5 and p. 10 section 2.
+  - Fixation, official wording only (no source states "no hooks or barbs", so that claim was not added): CTAG (FDA SSED P040043/S051 p. 3 + Gore CTAG product page 6-33% oversizing/radial force); TBE (FDA P210032/S015D IFU p. 4; Aortic Component partially uncovered apices at the leading end only, Aortic Extender both ends); ZBIS (Cook IFU-IBU-V005 pp. 6-7).
+  - INCRAFT: row kept; FDA PMA database P150002 shows Withdrawal Date 10/16/2025; status/markets updated; legacy prefixes AB, IL from FDA IFU P150002C pp. 59-60 labelled legacy/PMA withdrawn. GUDID still has no INCRAFT records (left blank).
+  - NEXUS catalog prefixes A- (Arch), AC- (Ascending Curved), DE- (Descending Extension) from openFDA recall records Z-0685/0686/0687-2027 REF lists; NEXUS IFU P250033D pp. 9-10 examples are inconsistent (M-B.../D-...); GUDID version/model M-A-ES-1020/1021/1022.
+- Held back: Vela materials (no official source names Vela with cobalt-chromium, DuraPly or the Pt/W marker).
+- Gap counts: current US commercially sold 15 -> 1 blank of 375 (96.0% -> 99.7%); all US-approved 19 -> 4 of 441 (95.7% -> 99.1%); overall 55 -> 40 of 514 (89.3% -> 92.2%); non-US unchanged 36 of 73.
+
+## 2026-12-25 v1.10 release (pass 12)
+- Jeff approved in this bot's chat: "Push" (pt33u).
+- `master` fast-forwarded to preview-pass12 (22fa27e), then `./release.sh v1.10` promoted preview pass 12 to root (site + view gates passed on root). Release commit 3eae7e3, tags v1.10 + stable; main = master. gh-pages untouched (1974e07).
+- Fill rates: current US commercially sold 99.7% (1 of 375 blank: Vela materials); all US-approved 99.1% (4 of 441 blank); overall 92.2% (40 of 514 blank).
+- INCRAFT: FDA PMA P150002 withdrawn Oct 16, 2025 (row kept, labelled).
+- Rollback to v1.9: `git checkout v1.9 -- site && git commit -qm "Rollback to v1.9" && git tag -f stable && git push -q origin HEAD:main HEAD:master && git push -q -f origin stable` (v1.9 release commit 10aa753).
